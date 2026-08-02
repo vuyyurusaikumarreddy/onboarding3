@@ -4,17 +4,17 @@ Buffalo, NY · 716-578-8538 · mahmudulkhan61@gmail.com · linkedin.com/in/mhkha
 
 ## Professional Summary
 
-Senior Software Engineer with 4+ years building secure, high-concurrency distributed systems and REST APIs (Representational State Transfer) across financial services. Strong in Java/Spring (Boot, WebFlux, Batch), Python, SQL (Structured Query Language), and JavaScript (JS), with cloud computing delivery on Amazon Web Services (AWS) and Microsoft Azure using full Continuous Integration/Continuous Delivery (CI/CD) automation. Deep domain knowledge in core banking, real-time payments, and Financial Data Exchange (FDX) API standards, grounded in strong data structures and algorithms. Effective technical lead and mentor recognized for problem-solving, communication, and cross-functional collaboration.
+Senior Software Engineer with 4+ years building secure, high-concurrency distributed systems and REST APIs (Representational State Transfer) in financial services. Strong in Java, Spring (Boot, WebFlux, Batch), Python, SQL (Structured Query Language), and JavaScript (JS), with cloud computing delivery on Amazon Web Services (AWS) and Microsoft Azure via Continuous Integration/Continuous Delivery (CI/CD) automation. Technical lead and mentor with domain depth in core banking, real-time payments, and Financial Data Exchange (FDX) standards, grounded in data structures and algorithms, problem-solving, communication, and cross-functional collaboration.
 
 ## Work Experience
 
 **Senior Software Engineer, M&T Bank, Buffalo, NY — 07/2025 – Present**
 
-- Lead a team of 4 engineers and 2 business analysts for Digital and Business Banking, translating business requirements into scalable system designs and driving cross-functional issue resolution to deliver on schedule.
-- Drive the core digital transformation initiative for Business Banking, migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2's next-generation platform.
-- Architect and scale Financial Data Exchange (FDX) APIs and real-time commercial payment capabilities (Zelle, QR-code payments) that securely share standardized financial data with multiple third-party aggregators serving 400,000+ users.
-- Develop a regulatory technology (RegTech) Retrieval-Augmented Generation (RAG) pipeline and agentic workflow that parses live regulatory feeds (Know Your Customer [KYC], Anti-Money Laundering [AML], Basel III), flags compliance gaps, and drafts procedural updates.
-- Design scalable cloud computing infrastructure on Microsoft Azure (Azure Kubernetes Service [AKS], App Service), pairing automated GitLab CI/CD pipelines with Dockerized deployments to remove manual release bottlenecks and sustain high availability.
+- Technically lead a team of 4 engineers and 2 business analysts for Digital and Business Banking, translating business requirements into scalable system designs and driving cross-functional issue resolution to deliver on schedule.
+- As technical lead, drive the team's delivery of the core Business Banking digital transformation, migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2's next-generation platform.
+- Architect and scale Financial Data Exchange (FDX) APIs and real-time commercial payment capabilities (Zelle, QR-code payments) that sustain 200K+ requests/minute, securely sharing standardized financial data with 10+ third-party aggregators and data providers (e.g., Q2, AFS, Yodlee, Intuit, DCX, TSYS) for 400,000+ users.
+- Develop and operate in production a regulatory technology (RegTech) Retrieval-Augmented Generation (RAG) pipeline and agentic workflow that continuously parses live regulatory feeds (Know Your Customer [KYC], Anti-Money Laundering [AML], Basel III), flags compliance gaps, and drafts procedural updates for compliance review.
+- Design scalable cloud computing infrastructure on Microsoft Azure (Azure Kubernetes Service [AKS], App Service), pairing automated GitLab CI/CD pipelines with Dockerized deployments to remove manual release bottlenecks and sustain 99.95% uptime in production.
 - Secure distributed microservices with OAuth 2.0 (Open Authorization) authentication via Strivacity, enabling unified single sign-on (SSO) across frontend, backend, and third-party platforms for the Business Banking product.
 
 **Software Engineer, M&T Bank, Buffalo, NY — 07/2024 – 07/2025**
