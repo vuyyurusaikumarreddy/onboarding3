@@ -1,0 +1,111 @@
+{
+  "verdict": "SHORTLIST",
+  "six_second_impression": {
+    "title_match": "Immediate. 'Data Engineer' is the first word of the summary and the current title at Capital One — no hunting required.",
+    "seniority_read": "Mid-level Data Engineer. '5 years of combined data and analytics experience' reads solid-mid; pure DE tenure is closer to ~3 years once you subtract the Wipro analyst stint. Correct band for a straight 'Data Engineer' req; a stretch for the Senior/top-tier reqs that dominate this market.",
+    "standout_on_skim": "Capital One current role + a tight must-have stack right in the summary (Python/PySpark, SQL, Spark, Airflow, Snowflake, Databricks, AWS) + quantified runtime/cost wins. AWS Certified Data Engineer visible.",
+    "red_flag_on_skim": "Two things a skimmer catches instantly: (1) 'Work Authorization: F-1 STEM OPT' pinned at the very top — a sponsorship signal that is a hard knockout for some reqs; (2) a very large three-tier Skills block, especially a long 'Familiar / Exposure' line, that still gives a faint 'lists everything' impression despite the honest tiering.",
+    "fit_visible_top_third": true,
+    "skim_notes": "A skimmer would keep reading. Fit for 'Data Engineer' is legible without scrolling. The OPT line and the skills volume are the only things that make a busy screener pause."
+  },
+  "red_flags": [
+    {
+      "id": "RS-1",
+      "flag": "F-1 STEM OPT work authorization stated at the top of page one",
+      "severity": "high",
+      "why": "This is the single biggest gate on the whole document — not a quality problem but a market one. Sponsorship-averse reqs (a large share of the market) auto-reject on sight regardless of how strong the resume is; sponsorship-open employers won't care. Honest to disclose, but it will decide the outcome before the bullets are read."
+    },
+    {
+      "id": "RS-2",
+      "flag": "Skills 'Familiar / Exposure' tier still reads slightly as keyword breadth-signaling",
+      "severity": "low",
+      "why": "The three-tier structure (Core / Working Knowledge / Familiar-Exposure) is a real improvement and mostly fixes the old 'everything = nothing mastered' problem — the honest labeling tells me what she can actually go deep on. But the 'Familiar / Exposure' line still packs ~15 trendy items (Terraform, CloudFormation, ARM/Bicep, Ansible, ArgoCD, K8s, Helm, Flink, GenAI/LLM/RAG/vector DB, semantic layer, Data Vault, Cassandra). To a skeptic that tail reads as 'I've heard of all of these.' It no longer looks stuffed, but the exposure line is where any residual stuffing signal lives."
+    },
+    {
+      "id": "RS-3",
+      "flag": "'5 years combined' blends analyst + engineer experience",
+      "severity": "medium",
+      "why": "Wipro (2.5 yrs) was a Data Analyst role; actual Data Engineer time (PharmEasy + Cigna + Capital One) is ~2.5-3 years. 'Combined data and analytics' is a fair, disclosed hedge — not inflation — but a recruiter reads the headline '5 years' and needs to reconcile it against true DE tenure. Fine for mid; thin for the Senior 5+ reqs this market skews toward."
+    },
+    {
+      "id": "RS-4",
+      "flag": "Short stints and a timeline gap in the middle of the history",
+      "severity": "medium",
+      "why": "PharmEasy is ~8 months (10/2022-06/2023), Cigna 'Graduate Data Engineer' is ~7 months (06/2024-12/2024), and there's a ~12-month gap between PharmEasy and Cigna that only makes sense once you infer the M.S. start (grad school isn't dated in the work timeline). The 'Graduate' title + duration reads like a co-op/internship. Not disqualifying — the master's explains it — but the story isn't self-evident from the work section alone."
+    },
+    {
+      "id": "RS-5",
+      "flag": "Uniform round-number improvement metrics across every role",
+      "severity": "low",
+      "why": "Nearly every role posts a 25-40% win (30%, 25%, 25%, 40%, 30%, 35%, 40%, 50%). Individually credible and on-theme (runtime, cost, throughput), but the consistency across four employers is a familiar resume-optimization tell that invites 'how was this measured?' on the screen."
+    },
+    {
+      "id": "RS-6",
+      "flag": "Heavy inline acronym-expansion reads mechanical to a human reviewer",
+      "severity": "low",
+      "why": "Spelling out 'Amazon Web Services (AWS)', 'Structured Query Language (SQL)', 'Not Only SQL', 'Directed Acyclic Graphs (DAGs)' etc. is smart for strict-tier parsers, but stacked this densely it reads as written-for-the-ATS to a person. Minor; a Lever/Ashby reviewer sees the original file and may find the summary slightly over-engineered."
+    },
+    {
+      "id": "RS-7",
+      "flag": "US employer locations listed only as 'USA' (no city/state)",
+      "severity": "low",
+      "why": "Capital One and Cigna show '— USA' with no city while India roles show a city. Slightly inconsistent and vaguely evasive on location; a Workday/Greenhouse profile builder prefers a concrete city/state. Cosmetic, easily fixed."
+    }
+  ],
+  "standout_strengths": [
+    "Current, brand-name Data Engineer role (Capital One) doing core DE work — pipelines, Airflow DAGs, Spark/Glue tuning, Snowflake cost optimization, Medallion lakehouse modeling. That alone earns the second look.",
+    "Near-complete must-have coverage: SQL, Python/PySpark, data pipelines, ETL/ELT, Apache Spark, cloud (AWS + Azure + GCP), data warehouse (Snowflake/Databricks/Redshift), Airflow, Kafka/CDC, and data modeling all appear with evidence, not just as a list.",
+    "Quantification is on the right themes for this title — runtime cut 30%, Spark/Glue perf +25%, Snowflake compute cost -25%, ~99% reliability across 50+ workflows, 100GB+ daily. These map cleanly to the market's quantification themes (cost, performance, reliability SLAs, scale).",
+    "AWS Certified Data Engineer – Associate directly backs the primary cloud claim — a real credibility anchor over pure keyword breadth.",
+    "Honest scoping language on stretch items ('Contribute to' IaC, 'help containerize ... in partnership with the platform team', 'prototyped a RAG pipeline') — signals self-awareness about depth vs. exposure rather than overclaiming.",
+    "Coverage of emerging terms (Flink, Trino/Presto, reverse ETL, GenAI/RAG/vector DB) is quarantined into a Projects section and the 'Familiar/Exposure' tier, so it adds keyword surface without pretending to production mastery."
+  ],
+  "likely_screen_questions": [
+    "Walk me through your work authorization timeline — how long does your F-1 STEM OPT run, and will you need sponsorship, and when? (This gates everything else for many reqs.)",
+    "Your summary says 5 years combined; how much of that is hands-on Data Engineering vs. analytics? Take me through a pipeline at Capital One you owned end-to-end.",
+    "The Cigna 'Graduate Data Engineer' role and the gap before it — was that a co-op/internship alongside your master's? Help me understand the PharmEasy-to-Cigna timeline.",
+    "You cite a 30% runtime cut and 25% Snowflake cost reduction — how did you baseline and measure those, and what specifically drove them (partitioning, warehouse right-sizing, query refactor)?",
+    "On the 'Familiar/Exposure' tools — Terraform, Kubernetes/Helm, Flink, RAG — which have you actually shipped in production versus prototyped or contributed to alongside a platform team?",
+    "Batch vs. streaming: how much of your production experience is real-time (Kafka/CDC/Flink) versus scheduled batch, and can you describe an end-to-end streaming pipeline you ran?"
+  ],
+  "truth_preserving_fixes": [
+    {
+      "id": "RS-8",
+      "fix": "Trim the 'Familiar / Exposure' tier to the 5-6 items most relevant to Data Engineer reqs (e.g., Terraform/IaC, K8s/Docker, Flink, Trino/Presto, GenAI/RAG) and drop the long tail (ARM/Bicep, Ansible, ArgoCD, Data Vault, Cassandra, semantic layer). Same honesty, less 'lists everything' noise.",
+      "severity": "low",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-9",
+      "fix": "Add a short, neutral authorization clarifier near the top (e.g., 'F-1 STEM OPT — eligible to work through <year>; open to sponsorship thereafter') so sponsorship-open recruiters get the timeline instead of guessing, and sponsorship-averse ones self-select fast rather than dropping you silently.",
+      "severity": "high",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-10",
+      "fix": "Make the master's timeline visible in the work chronology — e.g., label the Cigna role 'Graduate Data Engineer (co-op)' if that's accurate, and ensure the Education dates sit where a reader can see they fill the PharmEasy-to-Cigna gap. Reframing only; invents nothing.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-11",
+      "fix": "In the summary, distinguish DE tenure from analyst tenure (e.g., '~3 years in Data Engineering plus 2 years in analytics') so the '5 years combined' headline reconciles instantly instead of prompting a subtraction on the call.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-12",
+      "fix": "Attach a measurement basis to one or two of the round-number wins (e.g., 'runtime cut 30% — from ~50 to ~35 min on the nightly load') to convert a pattern that reads formulaic into a credible, specific claim. Use only figures the candidate can defend.",
+      "severity": "low",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-13",
+      "fix": "Replace bare '— USA' on the US roles with the actual city/state (matching the India roles' format) for consistent, cleanly parseable location fields.",
+      "severity": "low",
+      "truth_preserving": true
+    }
+  ],
+  "quarantine_ok": true,
+  "summary": "On its face this is a competitive mid-level Data Engineer resume: a current Capital One DE role, near-complete must-have stack coverage with evidence, an AWS Data Engineer cert, and quantification on the right themes (cost, runtime, reliability, scale). The old 'everything = nothing mastered' problem is largely solved by the three-tier Skills structure and honest scoping language — only the long 'Familiar/Exposure' tail carries a faint residual stuffing signal. SHORTLIST for a mid 'Data Engineer' req; the real gates are the F-1 STEM OPT sponsorship line and the analyst-padded '5 years,' which will decide the outcome at specific employers more than any resume flaw. Quarantine respected — only the optimized resume, market profile, and ATS standards were read."
+}

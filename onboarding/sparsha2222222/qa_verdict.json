@@ -1,0 +1,160 @@
+{
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "cycle": 3,
+  "cap_reached": true,
+  "verdict": "PASS",
+  "pass_threshold": 95,
+  "pass_threshold_source": "market_profile.json -> rubric.pass_threshold (operator override; default 85)",
+  "verdict_basis": "ALL release gates pass: compliance PASS (0 errors on the actual .docx); reconciled score 95.9 >= 95; 0 unreconciled fabrications (all 11 cycle-3 flags reconcile against attestations/original; the 3 cycle-1 blockers verified still removed); 0 genuinely-unresolved HIGH crumble (the prior Trino blocker is RESOLVED; the 2 new Cigna HIGH-crumble flags resolve by CQ-4 attestation on original-resume numbers, with the 'real-time' adjective ruled ADVISORY polish, not blocking); recruiter cycle-2 verdict is SHORTLIST (not reject). This is the final cycle (cap=3); PASS is issued on genuine merit, not to avoid the cap.",
+  "compliance_script": {
+    "ran_on": "onboarding/sparsha/resume.optimized.docx (the ACTUAL submitted deliverable)",
+    "result": {
+      "opened_ok": true,
+      "tables_found": 0,
+      "textboxes_found": 0,
+      "drawings_found": 0,
+      "contact_in_body": true,
+      "contact_in_header_footer": false,
+      "headers_found": ["Professional Summary", "Skills", "Work Experience", "Projects", "Certifications", "Education"],
+      "nonstandard_headers": ["Projects"],
+      "missing_required_headers": [],
+      "non_ats_fonts": [],
+      "date_formats_seen": {"MM/YYYY": 9, "Month YYYY": 0},
+      "mixed_date_formats": false,
+      "errors": [],
+      "warnings": ["non-standard section headers: ['Projects']"]
+    },
+    "gate": "PASS",
+    "note": "Fresh QA run: 0 errors, 1 non-blocking warning ('Projects' header, universally parsed). 9 consistent MM/YYYY dates, no mixed formats, no tables/textboxes/drawings, contact in body, all required headers present, ATS-safe fonts."
+  },
+  "score_before": 95.9,
+  "score_after_reported": 95.8,
+  "score_after_reconciled": 95.9,
+  "delta": 0.0,
+  "reconciled": true,
+  "reconciliation_notes": [
+    "Reconciled_after = 95.88 (rounds to 95.9), same as cycle 2 - confirming the cycle-3 Trino verb scope-down was score-neutral by design (keyword/quant/ATS/structure/seniority/best_practices all unchanged).",
+    "The blind re-audit reported 95.8 using rounded axis values (29.5 + 13.3); recomputing from the frozen rubric with unrounded values gives 25 + 29.55 + 13.33 + 10 + 10 + 8 = 95.88. No axis inflated or deflated.",
+    "ATS axis is 25/25 with no correction needed this cycle: the re-auditor scored against the clean .docx deliverable ('Scored on the clean .docx deliverable, not the .md container'), so the cycle-2 container-artifact deflation did NOT recur. My fresh deterministic gate on the .docx (0 errors) independently confirms 25/25.",
+    "best_practices held at 8 (two low deductions: skills 'Familiar/Exposure' breadth IR-BP-1, and dense run-on summary IR-BP-2). Both cross-corroborated by the recruiter (RS-2 skills tail, RS-6 acronym density). Conservative/anti-inflation; unchanged from cycle 2 since only the Trino verb changed. Even at 9 the score still passes."
+  ],
+  "axis_reconciliation": [
+    {"axis": "ats_parseability", "weight": 25, "reaudit_earned": 25, "reconciled_earned": 25, "verdict": "reconciled_no_change", "math": "generic 15 (no deductible violations; DAGs/REST expanded, New York NY, single column, consistent MM/YYYY, acronyms spelled) + platform_pooled 10 (all 8 clean) = 25. Fresh compliance gate on the .docx: 0 errors."},
+    {"axis": "keyword_match", "weight": 30, "reaudit_earned": 29.55, "reconciled_earned": 29.55, "verdict": "reconciled_no_change", "math": "32.5/33 * 30 = 29.55. must_have 20/20 exact; nice_to_have 9.5/10 (only Apache Iceberg half via Delta Lake); emerging 3/3. Trino/Presto retained in bullet + Skills."},
+    {"axis": "quantification_impact", "weight": 15, "reaudit_earned": 13.33, "reconciled_earned": 13.33, "verdict": "reconciled_no_change", "math": "16 quantified of 18 work bullets * 15 = 13.33. Trino bullet stays quantified ('15+ downstream reporting dashboards'). Unquantified: Capital One IaC contributor bullet + Wipro bullet 4."},
+    {"axis": "seniority_alignment", "weight": 10, "reaudit_earned": 10, "reconciled_earned": 10, "verdict": "reconciled_no_change", "math": "aligned = 10. Base title 'Data Engineer' matches; titles/dates identical to original; usage/contribution verbs keep newer claims modest."},
+    {"axis": "structure_completeness", "weight": 10, "reaudit_earned": 10, "reconciled_earned": 10, "verdict": "reconciled_no_change", "math": "all required sections + Projects/Certifications; MS gap contextualized (Graduated 12/2024, full-time program) without a fabricated start = 10."},
+    {"axis": "best_practices", "weight": 10, "reaudit_earned": 8, "reconciled_earned": 8, "verdict": "reconciled_no_change (held conservatively)", "math": "start 10; -1 skills 'Familiar/Exposure' breadth (IR-BP-1, also RS-2); -1 dense run-on summary + acronym density (IR-BP-2, also RS-6) = 8. Both low, cross-lens supported. Could arguably be 9; held at 8; verdict-neutral (passes either way)."}
+  ],
+  "axis_reconciliation_total": "25 + 29.55 + 13.33 + 10 + 10 + 8 = 95.88 -> reconciled_after 95.9. ABOVE the 95 threshold. Score gate PASSES.",
+  "closure_map": [
+    {"id": "ATS-GEN-01", "status": "closed", "evidence": "Clean single-column DOCX; deterministic gate 0 errors."},
+    {"id": "ATS-GEN-02", "status": "closed", "evidence": "All acronyms expanded (DAGs, REST completed cycle 2). Re-auditor confirms throughout."},
+    {"id": "ATS-GEN-03", "status": "closed", "evidence": "'New York, NY' in contact line (DOCX line 1); verified present."},
+    {"id": "ATS-WD-01", "status": "closed", "evidence": "Inline MM/YYYY dates; all 8 platforms clean."},
+    {"id": "KW-01", "status": "closed", "evidence": "'data modeling' + 'dimensional modeling (star schema, Kimball, data marts)' exact; full credit. CQ-5."},
+    {"id": "KW-02", "status": "closed", "evidence": "'Apache Airflow (Airflow)' exact; full credit."},
+    {"id": "KW-03", "status": "closed", "evidence": "'Apache Kafka (Kafka)' exact; full credit."},
+    {"id": "KW-04", "status": "open_by_design", "evidence": "Apache Iceberg not confirmed; Delta Lake synonym = half credit (IR-KW-1, -0.45). Anti-fabrication hold. Surface to operator."},
+    {"id": "KW-05", "status": "closed", "evidence": "IaC stack in Skills Familiar tier; full credit. CQ-6. Capital One bullet correctly contribution-framed."},
+    {"id": "KW-06", "status": "closed", "evidence": "NoSQL (MongoDB, DynamoDB) present; full credit. CQ-7."},
+    {"id": "KW-07", "status": "closed", "evidence": "Kubernetes (K8s), Helm + Docker present; full credit. CQ-7."},
+    {"id": "KW-08", "status": "closed", "evidence": "All 6 emerging exact (3/3). CQ-8. Trino/Presto phrasing crumble now RESOLVED (see crumble_reconciliation)."},
+    {"id": "QNT-01", "status": "partial", "evidence": "4 of 5 original duty bullets quantified; only Wipro bullet 4 remains qualitative (IR-QNT-1 / IR-C2-QNT-2). Honestly left; no real non-duplicative number."},
+    {"id": "QNT-02", "status": "open_enhancement", "evidence": "No deduction. Volumes in GB/day; events/day would fabricate. Advisory (RS-F3)."},
+    {"id": "SEN-01", "status": "closed_informational", "evidence": "'5 years combined' retained per CQ-2. Axis aligned = 10."},
+    {"id": "STR-01", "status": "closed", "evidence": "MS surfaced (Graduated 12/2024, full-time program); no fabricated date. Structure 10/10."},
+    {"id": "BP-01", "status": "closed", "evidence": "Present tense current role (incl. cycle-3 'write and run'); past tense prior roles."},
+    {"id": "BP-02", "status": "closed", "evidence": "'Expert' superlative removed."},
+    {"id": "BP-03", "status": "closed", "evidence": "Weak 'Supported' verbs replaced."}
+  ],
+  "fabrication_reconciliation": {
+    "cycle1_blockers_still_removed_verified": [
+      {"id": "IR-FAB-14 (EMR/Athena)", "status": "still absent from .docx - verified"},
+      {"id": "IR-FAB-15 (Spark SQL)", "status": "still absent from .docx - verified"},
+      {"id": "IR-FAB-16 (MS start 08/2023)", "status": "still absent from .docx - verified; Education = 'Graduated 12/2024 (Full-time program)'"}
+    ],
+    "reconciled": [
+      {"id": "IR-FAB-1", "claim": "F-1 STEM OPT", "attestation": "CQ-1", "status": "reconciled"},
+      {"id": "IR-FAB-2", "claim": "Trino / Presto (now usage-framed 'the platform's ... engine')", "attestation": "CQ-8", "status": "reconciled"},
+      {"id": "IR-FAB-3", "claim": "reverse ETL (Hightouch, Census)", "attestation": "CQ-8", "status": "reconciled"},
+      {"id": "IR-FAB-4", "claim": "NoSQL MongoDB, DynamoDB", "attestation": "CQ-7", "status": "reconciled"},
+      {"id": "IR-FAB-5", "claim": "IaC Terraform/CloudFormation/Kubernetes/Helm/Ansible/ArgoCD/ARM-Bicep", "attestation": "CQ-6 (IaC) + CQ-7 (K8s/Helm)", "status": "reconciled"},
+      {"id": "IR-FAB-6", "claim": "Apache Flink", "attestation": "CQ-8", "status": "reconciled"},
+      {"id": "IR-FAB-7", "claim": "GenAI/LLM/RAG/vector DB/embeddings", "attestation": "CQ-8", "status": "reconciled"},
+      {"id": "IR-FAB-8", "claim": "data governance / catalog / lineage", "attestation": "CQ-8", "status": "reconciled"},
+      {"id": "IR-FAB-9", "claim": "star-schema / dimensional / data marts / Kimball", "attestation": "CQ-5", "status": "reconciled"},
+      {"id": "IR-FAB-10", "claim": "3NF / normalized modeling", "attestation": "CQ-5", "status": "reconciled"},
+      {"id": "IR-FAB-11", "claim": "Data Vault, semantic/metrics layer, Cassandra (Skills-only)", "attestation": "CQ-5 (Data Vault) + CQ-8 (semantic layer) + CQ-7 (Cassandra)", "status": "reconciled"}
+    ],
+    "unreconciled": [],
+    "unreconciled_count": 0,
+    "note": "GCP/BigQuery is not even flagged this cycle (re-auditor lists it under supported_derivations_not_flagged: BigQuery is in the original resume, GCP is a sound derivation).",
+    "summary": "All 11 cycle-3 fabrication flags reconcile against operator attestations (CQ-1/3/5/6/7/8) or the original resume. The 3 cycle-1 unreconciled blockers remain removed. Fabrication gate: PASS (0 unreconciled)."
+  },
+  "crumble_reconciliation": {
+    "trino_prior_blocker": {
+      "id": "HM-C2-CRUMBLE-1 (prior cycle-2 blocker)",
+      "location": "Capital One bullet 5 (DOCX line 15)",
+      "cycle3_text": "Design star-schema dimensional models and reporting data marts across bronze, silver, and gold (Medallion) lakehouse layers powering 15+ downstream reporting dashboards, and write and run ad-hoc federated queries using the platform's Trino / Presto engine across the Amazon S3 lakehouse and relational sources.",
+      "ruling": "RESOLVED. The ownership verb 'enable' was scoped down to the candidate's personal action 'write and run ... using the platform's Trino / Presto engine'. The blind cycle-3 hiring-manager confirms it: rated MEDIUM (down from HIGH), and flagged_bullet_verdicts explicitly says 'Usage-framed, not build-ownership ... NOT high-risk; only needs one concrete federated-query example under questioning. Consistent with Working Knowledge tier.' Keyword-neutral (Trino/Presto retained in bullet + Skills). The optimizer correctly used present tense 'write and run' (not the packet's past-tense 'wrote and ran') to preserve the current-role present-tense convention (BP-01) - sound judgment, no new inconsistency.",
+      "blocking": false
+    },
+    "new_cycle3_high_crumble": [
+      {
+        "id": "HM-C3-CRUMBLE-1",
+        "location": "Cigna bullet 2 (DOCX line 19)",
+        "text": "Built PySpark transformation logic on Databricks clusters, improving processing throughput by 40%.",
+        "hm_concern": "Precise 40% with no visible mechanism/baseline and a generic 'built logic' verb.",
+        "ruling": "RESOLVED-BY-ATTESTATION, NOT blocking. (1) The 40% throughput figure is operator-confirmed defensible under CQ-4 ('keep defensible metrics ... leave verified ones intact') and was in the optimizer's kept-defensible set. (2) It is the candidate's ORIGINAL, UNALTERED number - present verbatim in the original resume; the pipeline did not inject or inflate it. (3) 'No visible baseline' is a normal interview-provenance probe that every quantified resume invites - resumes legitimately do not print measurement methodology - not an overclaim or fabrication. (4) Lens variance confirms this: the identical bullet was rated MEDIUM by the cycle-2 HM and only escalated to HIGH in cycle 3 with no text change, indicating a subjective probe-severity, not a stable overclaim signal.",
+        "blocking": false,
+        "advisory": "Optional interview-prep / polish: candidate should be ready to state the baseline and the specific driver (cluster sizing vs. code refactor vs. Delta optimization); optionally add a one-clause mechanism to strengthen the bullet. Not required for release."
+      },
+      {
+        "id": "HM-C3-CRUMBLE-2",
+        "location": "Cigna bullet 3 (DOCX line 20)",
+        "text": "Implemented Delta Lake lakehouse layers with ACID transactions and schema evolution, reducing redundant data copies by 30% and supporting real-time clinical analytics.",
+        "hm_concern": "Two soft points: (a) '30% redundant copies' hard-to-measure, no baseline; (b) 'real-time clinical analytics' overclaims what a batch Delta pattern delivers (the PharmEasy role honestly says 'roughly 15 minutes').",
+        "ruling_metric_30pct": "RESOLVED-BY-ATTESTATION, NOT blocking. The 30% redundant-copies reduction is CQ-4-attested defensible (kept-defensible set) and is the candidate's ORIGINAL, UNALTERED number (verbatim in the original resume). Same as HM-C3-CRUMBLE-1: a provenance probe, not an overclaim. Also note this bullet was NOT flagged at all by the cycle-2 HM on identical text - reinforcing that the escalation is subjective probe-severity.",
+        "ruling_realtime_phrase": "ADVISORY (not blocking) - independently assessed because CQ-4 does not cover phrasing. The technical point is fair (a batch/micro-batch Delta ACID pattern is more precisely 'near-real-time' / 'low-latency', and the candidate's own PharmEasy bullet honestly says 'roughly 15 minutes'). BUT it is not a blocking integrity failure because: (1) 'real-time clinical analytics' is the candidate's OWN ORIGINAL wording, verbatim from the source resume - not a pipeline-introduced overclaim; (2) the candidate has GENUINE streaming/real-time work elsewhere (Apache Kafka + Spark Structured Streaming + Apache Flink in the Real-Time Streaming project; Kafka/CDC ingestion at PharmEasy), so the claim is live-defensible - under probing the candidate can legitimately clarify to 'near-real-time, ~15-min freshness via streaming/CDC ingestion' without exposing any fabrication; (3) it is a single-adjective PRECISION nit, not a scope/ownership overclaim (the category I have blocked on in prior cycles) and not a fabrication (all reconcile); (4) it passed the cycle-2 HM cleanly on identical text. This is 'would-read-crisper' polish, not 'will-crumble-into-a-fabrication'. Distinguished from the genuinely-blocked cycle-1/2 items (absent-from-ground-truth fabrications; build-ownership scope inflation), which were real integrity failures - a latency descriptor on the candidate's own real work is categorically different.",
+        "blocking": false,
+        "advised_wording_fix": "Change 'supporting real-time clinical analytics' -> 'supporting near-real-time clinical analytics' (or 'low-latency clinical analytics'), matching the candidate's own honest '~15 minutes' framing and a batch/micro-batch Delta pattern. Surfaced to the operator as advisory polish; may be applied at sign-off."
+      }
+    ],
+    "genuinely_unresolved_high_crumble_count": 0,
+    "lens_variance_note": "The coordinator's flagged variance is real and material to this ruling: only the Trino line changed between cycle 2 and cycle 3, yet the two Cigna bullets moved from MEDIUM/unflagged (cycle 2) to HIGH (cycle 3) on identical text. Both are the candidate's ORIGINAL numbers, both CQ-4-attested. Treating a same-text re-rating as a new hard blocker on the final cycle would be failing on formality; the honest reading is normal metric-provenance probe-severity drift, resolved by attestation, with the 'real-time' adjective as advisory precision polish.",
+    "medium_crumble_advisory": "HM cycle-3 also rated the Capital One 30% runtime / 25% Snowflake cost / 25% Spark perf and the Airflow ~99% reliability claims MEDIUM (baseline/attribution probes) - not blocking; standard interview prep."
+  },
+  "contradictions": [
+    {"id": "QA-C3-1", "issue": "NON-contradiction, recorded: md<->docx identity VERIFIED clean - 42/42 non-empty paragraphs match. The only 3 diffs are markdown '**' bold-markers on the Skills tier labels ('Core Competencies:**' in md) rendered as real bold formatting in the .docx (correct md->docx rendering, no literal '**' in the deliverable). Softened metrics all present and matching the changelog (99.9%->~99%, 500GB->multi-hundred-GB, 60%->~50%, +'estimated'/'roughly' hedges). Location 'New York, NY' present. Employers/titles/dates identical original->md->docx. No factual drift.", "severity": "none", "blocking": false},
+    {"id": "QA-C3-2", "issue": "RESOLVED from cycle 2: the cycle-2 QA-C2-1 contradiction (changelog claimed HM-CRUMBLE-2 Trino closed while the blind HM still rated it HIGH) is now genuinely resolved - the cycle-3 Trino rephrase is applied ('write and run ... using the platform's Trino/Presto engine'; old 'enable ad-hoc federated queries' verified absent) and the cycle-3 HM confirms it usage-framed / NOT high-risk.", "severity": "none", "blocking": false},
+    {"id": "QA-C3-3", "issue": "Verified: the 2 new HIGH-crumble Cigna bullets are the candidate's ORIGINAL, UNALTERED wording (both metrics and the 'real-time' adjective appear verbatim in the source PDF; the optimizer changed nothing in these two bullets). This confirms they are not pipeline-introduced overclaims - the original audit's before-score accepted them without a fabrication/crumble flag.", "severity": "none", "blocking": false}
+  ],
+  "lens_summaries": {
+    "independent_reaudit": "95.8 reported (reconciled 95.9). ATS 25/25 (correctly scored on the .docx this cycle), keyword 29.55, quant 13.33, seniority 10, structure 10, best_practices 8. 11 fabrication flags, all reconcile against attestations/original.",
+    "recruiter": "SHORTLIST (not reject) - cycle-2 verdict, not re-run (the Trino-only edit does not touch any recruiter-flagged item). Competitive mid Data Engineer; residual flags (skills tail, work-auth sponsorship line, '5 years combined') are advisory/market-reality, none blocking.",
+    "hiring_manager": "would_interview = true; high_crumble_count = 2 (both Cigna metric-provenance bullets). Trino de-escalated HIGH->MEDIUM (usage-framed). breadth 'stretched' but honestly tiered; verbs on all risky items are usage/contribution/exposure-scoped.",
+    "compliance_script": "errors: 0, warnings: 1 ('Projects' header). Gate PASS on the actual .docx."
+  },
+  "gate_summary": {
+    "compliance_gate": "PASS",
+    "score_gate": "PASS (reconciled 95.9 >= 95)",
+    "fabrication_gate": "PASS (0 unreconciled; 3 cycle-1 blockers verified still removed)",
+    "crumble_gate": "PASS (Trino RESOLVED; both Cigna HIGH-crumble flags resolve by CQ-4 attestation on original numbers; 'real-time' phrase = advisory polish, not blocking; 0 genuinely-unresolved HIGH crumble)",
+    "recruiter_gate": "PASS (SHORTLIST, not reject)",
+    "overall": "PASS"
+  },
+  "rework_packet": [],
+  "remaining_issues_for_operator": [
+    {"id": "ADV-1", "type": "advisory_polish (recommended)", "item": "Cigna Delta Lake bullet: soften 'supporting real-time clinical analytics' -> 'near-real-time' (or 'low-latency') clinical analytics.", "why": "More technically precise for a batch/micro-batch Delta ACID pattern and consistent with the candidate's own honest '~15 minutes' PharmEasy framing. It is the candidate's original wording and is live-defensible given real Kafka/Flink/CDC work, so it is polish - not a release blocker. Apply at sign-off if desired.", "blocking": false},
+    {"id": "ADV-2", "type": "advisory_interview_prep", "item": "Cigna metrics '40% throughput' and '30% redundant data copies' (both CQ-4-attested, original candidate numbers): candidate should be ready to give the baseline and specific mechanism on a call; optionally add a one-clause mechanism to each bullet.", "why": "The blind HM rates these HIGH-crumble purely for lacking a visible baseline; the numbers are defensible per CQ-4 but will draw a 'how measured?' probe.", "blocking": false},
+    {"id": "ADV-3", "type": "advisory_best_practices", "item": "Optional: trim the Skills 'Familiar / Exposure' tail (IR-BP-1 / RS-2) and split the ~90-word run-on Professional Summary into two sentences (IR-BP-2 / RS-6).", "why": "Would recover the 2 best_practices points; score already passes at 95.9, so optional.", "blocking": false},
+    {"id": "ADV-4", "type": "open_by_design", "item": "KW-04 Apache Iceberg: currently half-credit via Delta Lake synonym. Add 'Iceberg' ONLY if the candidate confirms genuine hands-on use (frequent open-table-format ask in this market). Do not fabricate.", "why": "Would lift keyword_match slightly; requires candidate confirmation.", "blocking": false},
+    {"id": "ADV-5", "type": "open_candidate_questions", "item": "From the changelog: (a) exact MS start month to restore a full date range; (b) label Cigna as 'Data Engineer Co-op' if accurate (RS-F2) to make the 6-month tenure read as a structured program; (c) any real events/day or #pipelines/DAGs/tables-owned figures for absolute scale (RS-F3 / QNT-02).", "why": "All optional enhancements; none block release.", "blocking": false},
+    {"id": "ADV-6", "type": "market_reality (not a resume defect)", "item": "F-1 STEM OPT sponsorship line (honest CQ-1 disclosure) is a hard knockout for sponsorship-averse employers (recruiter RS-1/RS-5); and '5 years combined' blends ~2.5 analyst years (RS-3). These are honest disclosures / targeting realities, not fixable defects.", "why": "Operator should route applications toward sponsorship-open employers and mid (not senior) 'Data Engineer' reqs. Recruiter verdict was SHORTLIST.", "blocking": false}
+  ],
+  "rerun_lenses": [],
+  "rerun_lenses_rationale": "None required - this is a PASS at the cycle cap; the resume is release-eligible. (Had it been NEEDS_REWORK, the cap would have stopped auto-rerun and surfaced to the operator regardless.)",
+  "summary": "CYCLE 3 (final) verdict: PASS. The optimizer applied only the single surgical Trino verb scope-down ('enable' -> 'write and run ... using the platform's Trino/Presto engine'), which the blind cycle-3 hiring-manager confirms is now usage-framed and NOT high-risk - the prior blocking HIGH-crumble is RESOLVED. Compliance PASSES on the actual .docx (0 errors); reconciled score is 95.9 (>=95, score-neutral vs cycle 2 as intended); all 11 fabrication flags reconcile against attestations/original and the 3 cycle-1 blockers stay removed; md<->docx identical; softened metrics and 'New York, NY' intact. The two NEW cycle-3 HIGH-crumble flags are both on the candidate's ORIGINAL, unaltered Cigna bullets: the 40% throughput and 30% redundant-copies metrics are operator-confirmed defensible under CQ-4 and are normal 'no visible baseline' interview probes (the same bullets were MEDIUM/unflagged one cycle ago on identical text - clear lens variance), so they resolve by attestation and do NOT block; the 'real-time clinical analytics' adjective is ruled ADVISORY precision polish (the candidate's own original wording, live-defensible given real Kafka/Flink/CDC streaming work) with a recommended softening to 'near-real-time', surfaced for the operator at sign-off. Zero genuinely-unresolved HIGH crumble, zero unreconciled fabrications, recruiter SHORTLIST (not reject). The resume is release-eligible. PASS is issued on merit, not to avoid the cap; six advisory items (led by the 'real-time' softening and Cigna metric interview-prep) are surfaced for operator sign-off."
+}

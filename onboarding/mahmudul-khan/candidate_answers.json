@@ -1,0 +1,71 @@
+{
+  "candidate": "Mahmudul Khan",
+  "target_title": "Software Engineer",
+  "captured_on": "2026-08-02",
+  "source": "Operator answers to resume-auditor candidate_questions (F-01..F-18 gaps).",
+  "confirmed_truthful_keywords": [
+    {"term": "SQL", "note": "Direct SQL beyond ORMs; already evidence-backed. Safe to surface."},
+    {"term": "JavaScript", "note": "Vanilla JS/ES beyond TS/React; already evidence-backed. Safe to surface."},
+    {"term": "AWS", "note": "Operator confirmed genuine hands-on AWS experience (in addition to Azure). Safe to surface."},
+    {"term": "Data Structures & Algorithms", "note": "Operator confirmed comfortable stating DSA as a competency. Safe to surface."},
+    {"term": "Kubernetes (K8s)", "note": "Operator confirmed direct Kubernetes work beyond managed Azure AKS. Safe to surface."}
+  ],
+  "work_authorization": {
+    "status": "US citizen / Green Card",
+    "sponsorship_required": false,
+    "resume_action": "OMIT work-authorization statement from the resume. Knockout answers at application time = 'no sponsorship required'."
+  },
+  "confirmed_metrics_REAL_use_these": {
+    "q2_platform_migration": {
+      "small_businesses": 60000,
+      "users": "400,000+",
+      "accounts": "millions",
+      "phrasing_hint": "Led/drove Q2 platform migration serving 60,000 small businesses and 400,000+ users across millions of accounts."
+    },
+    "team_leadership": {
+      "engineers_led": 4,
+      "business_analysts_led": 2,
+      "phrasing_hint": "Technically lead a team of 4 engineers and 2 business analysts."
+    },
+    "interns_mentored": 2,
+    "wiremock_downstream_dependencies_simulated": "15-20"
+  },
+  "unmeasured_metrics_DO_NOT_FABRICATE": {
+    "instruction": "No confirmed measured value exists for these. Strengthen the bullets with strong action verbs + REAL scope only. Do NOT invent throughput, latency, uptime %, cost-savings %, coverage %, or improvement %. Where a real scope number legitimately belongs to the bullet (e.g. the 400,000+ users the API actually serves), attach it; otherwise use precise qualitative language.",
+    "items": [
+      {"item": "FDX API throughput/latency", "qualitative_guidance": "e.g. 'built high-throughput / low-latency FDX-compliant APIs' WITHOUT a fabricated req/s or ms figure; may cite the real 400,000+ user scale if the API genuinely serves it."},
+      {"item": "Third-party aggregator count", "operator_said": "Many", "qualitative_guidance": "Use 'multiple' third-party aggregators. Do NOT invent a specific count."},
+      {"item": "Azure uptime / cost savings", "qualitative_guidance": "Describe the Azure reliability/cost work qualitatively; NO invented uptime % or savings %."},
+      {"item": "Reliability / coverage gain", "qualitative_guidance": "The 15-20 simulated downstream dependencies is the concrete reliability metric; do NOT invent a coverage % or recovery-time reduction %."}
+    ],
+    "operator_note": "Operator asked to 'add answerable numbers the candidate can defend'; orchestrator held the non-waivable no-fabrication guardrail. Real figures may be supplied in a rework cycle and folded in then."
+  },
+  "dates": {
+    "ub_bs_computer_science_engineering": {"start": "01/2019", "end": "05/2022", "status": "completed", "format": "MM/YYYY"},
+    "ml_specialization_deeplearning_ai_stanford": {"completed": "12/2024", "format": "MM/YYYY"}
+  },
+  "title_confirmation": {
+    "official_title": "Senior Software Engineer",
+    "employer": "M&T Bank",
+    "senior_since": "~07/2025",
+    "confirmed": true,
+    "note": "Senior/technical-lead framing is defensible. '4+ years' total experience supportable; keep Expert-level intensity proportionate."
+  },
+  "cycle2_operator_confirmed": {
+    "captured_on": "2026-08-02",
+    "note": "Operator requested optional cycle 2 at sign-off and supplied REAL, defensible figures for the previously-unmeasured metrics. These are now operator-confirmed facts (no longer on the do-not-fabricate list) and may be injected truthfully.",
+    "confirmed_metrics_REAL": {
+      "fdx_api_throughput": {"value": "200K+ requests/minute", "raw": "200k req/min", "attach_to": "FDX API bullet"},
+      "azure_uptime": {"value": "99.95% uptime", "attach_to": "Azure infrastructure bullet"},
+      "aggregators_integrated": {"count": "10+", "examples": ["Q2", "AFS", "Yodlee", "Intuit", "DCX", "TSYS"], "note": "Replaces the earlier 'multiple'. FDX is a data-exchange STANDARD, not an aggregator — do not list FDX as an aggregator; it is already cited as the API standard.", "attach_to": "FDX API bullet"},
+      "downstreams_scope": {"value": "20+ downstreams across all applications", "note": "Scope/count context only. NO real coverage % or recovery-time reduction exists — do NOT invent one. Keep the WireMock suite bullet at its specific '15-20 downstream dependencies' figure."}
+    },
+    "rag_scope": {"value": "production (live)", "note": "RegTech RAG/agentic pipeline runs in production against live regulatory feeds. Frame as a shipped production system."},
+    "lead_role": {"value": "technical lead, no direct reports", "note": "Drives technical direction + mentorship; NOT a formal people-manager. Use 'technical lead' framing; do NOT add people-management/direct-report language."},
+    "python_aws_bullet": {"decision": "keep in Skills only", "note": "No standalone production Python/AWS accomplishment to cite as a bullet. Keep AWS + Python in the Skills section (truthful); do NOT fabricate a bullet."},
+    "autonomous_reframes": [
+      "Attribution: reframe the 60,000 businesses / 400,000+ users migration so the program scale is tied to the team the candidate technically leads (not presented as solo individual output). Truth-preserving.",
+      "Tighten the dense Professional Summary."
+    ]
+  }
+}

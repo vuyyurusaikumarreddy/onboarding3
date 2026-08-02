@@ -1,0 +1,98 @@
+{
+  "verdict": "MAYBE",
+  "six_second_impression": {
+    "title_match": "Immediate. 'Data Engineer' is the literal first line of the summary and the title on the top two roles (Capital One, then Cigna). No hunting required.",
+    "seniority_read": "Mid-level. '5 years combined data and analytics' + recognizable brands (Capital One, Cigna) reads as a solid mid Data Engineer, not senior. The 'combined ... and analytics' hedge quietly tells a skimmer that a chunk of the 5 years is analyst, not DE.",
+    "standout": "Brand names (Capital One, Cigna) and a tight keyword-perfect summary (PySpark, SQL, Spark, Airflow, Snowflake, Databricks, AWS) land in the first two seconds. AWS Certified Data Engineer visible.",
+    "red_flag": "The Skills block is a wall. By the time the eye leaves the top third it has already hit an 11-category, ~80-item tool dump spanning all three clouds, Flink, Trino, Data Vault, Ansible/ArgoCD, RAG/vector DBs. It reads as keyword-stuffed and triggers the 'everything listed = nothing mastered' reflex before I reach a single bullet.",
+    "fit_visible_top_third": true
+  },
+  "red_flags": [
+    {
+      "id": "RS-1",
+      "flag": "Kitchen-sink skills section — keyword stuffing / 'everything = nothing mastered'",
+      "severity": "high",
+      "why": "11 skill categories listing ~80 technologies: all three clouds (AWS+Azure+GCP), Spark, Flink, Trino/Presto, Kafka, Airflow, dbt, Snowflake, Redshift, Databricks, Delta Lake, Data Vault, SCD2, three NoSQL stores, five IaC/DevOps tools, three CI/CD tools, plus GenAI/RAG/vector DBs. No 5-year engineer has production depth across all of this. A skeptical recruiter reads it as padding and discounts the whole list, which paradoxically buries the skills that ARE backed by the bullets."
+    },
+    {
+      "id": "RS-2",
+      "flag": "Short, stacked recent tenures + a title that goes backwards",
+      "severity": "medium",
+      "why": "PharmEasy 'Data Engineer' 10/2022-06/2023 (~9 mo) is followed by 'Graduate Data Engineer' at Cigna 06/2024-12/2024 (~6 mo) — a senior-sounding title dropping to a 'Graduate' title. On a skim this looks like either title inflation at PharmEasy or a string of short stints. The MS (08/2023-12/2024) explains the gap and the Cigna role is almost certainly a co-op, but nothing on the page says so, so a recruiter has to guess."
+    },
+    {
+      "id": "RS-3",
+      "flag": "Scope-vs-tenure inflation at Capital One",
+      "severity": "medium",
+      "why": "In ~19 months the candidate claims ownership of IaC (Terraform + CloudFormation), Spark-on-Kubernetes with Helm, Trino/Presto federation, a semantic/metrics layer, medallion modeling, AND 50+ workflows at ~99% reliability. That is a platform-team's surface area attributed to one mid engineer; reads as breadth-claiming rather than deep ownership. Believable individually, suspicious all at once."
+    },
+    {
+      "id": "RS-4",
+      "flag": "Round-number metrics with no absolute scale",
+      "severity": "low",
+      "why": "Every improvement is a clean percentage (30%, 25%, 25%, 40%, 35%, 40%, 50%, ~99%). The market rewards volume/throughput (events/day, rows, #pipelines/tables/sources owned); the resume gives '100 GB daily' and 'multi-hundred-gigabyte' but no record/event counts or DAG/pipeline totals owned. Percentages without a denominator invite 'percent of what?' on the call."
+    },
+    {
+      "id": "RS-5",
+      "flag": "Work-authorization gate stated up front (F-1 STEM OPT)",
+      "severity": "low",
+      "why": "Honest and correctly placed, but it is a knockout filter for non-sponsoring employers and a timeline question (OPT window then H-1B) for everyone else. Not a resume defect — a real-world screening reality a recruiter will register immediately."
+    },
+    {
+      "id": "RS-6",
+      "flag": "GenAI/RAG over-weighted in skills vs. prototype-level evidence",
+      "severity": "low",
+      "why": "Skills headlines 'GenAI / LLM data infrastructure — vector databases, embeddings, RAG', but the only evidence is one project bullet that honestly says 'prototyped a RAG pipeline'. The skills framing over-promises relative to the prototype-level reality."
+    }
+  ],
+  "standout_strengths": [
+    "Near-complete coverage of the market must-haves in exact, acronym-paired phrasing: SQL, Python (PySpark), data pipelines, ETL/ELT, Apache Spark, AWS, data warehouse/Snowflake, Airflow, Kafka, data modeling. This resume will score high on any Data Engineer scorecard.",
+    "Recognizable, high-trust employers (Capital One, The Cigna Group) that survive a six-second brand check.",
+    "Most experience bullets are action-led and quantified (runtime -30%, Snowflake cost -25%, throughput +40%, ~99% reliability), which is exactly the quantification pattern this title rewards.",
+    "Genuine breadth across batch + streaming (Kafka/Flink/Structured Streaming), lakehouse/medallion, dimensional modeling, and cost/perf tuning — the full DE arc is represented.",
+    "AWS Certified Data Engineer - Associate directly matches the title; MS in Information Systems from a US university adds a clean education baseline.",
+    "Domain range (finance, healthcare/HIPAA, e-commerce) signals adaptability across regulated and high-volume environments."
+  ],
+  "likely_screen_questions": [
+    "Of everything in your skills list — all three clouds, Flink, Trino, Data Vault, RAG — which two or three have you actually run in production end-to-end, and which are project/exposure only? Be honest; I'm sorting depth from breadth.",
+    "Walk me through the Capital One pipeline where you cut runtime 30%. What was the actual bottleneck, and what did you change — partitioning, broadcast joins, incremental loads? What was the before/after runtime and data volume?",
+    "Give me hard numbers: the largest volume you've moved (events/day or rows), and the number of pipelines or Airflow DAGs you personally own versus inherited.",
+    "Talk me through your timeline: PharmEasy 'Data Engineer' then Cigna 'Graduate Data Engineer' during your MS. Was Cigna a co-op/internship, and how do the dates line up with the degree?",
+    "What is your current work-authorization status and STEM OPT end date, and will you need H-1B or other sponsorship, and when?",
+    "You list dimensional modeling, Data Vault, and 3NF — when would you pick Data Vault over a Kimball star schema, and did you build one of these in production or study it?"
+  ],
+  "truth_preserving_fixes": [
+    {
+      "id": "RS-F1",
+      "fix": "Cut the skills wall down and tier it (e.g., 'Core / Working / Familiar') so the tools actually demonstrated in the bullets sit at the top. Prune or demote low-evidence entries (three-cloud parity, Ansible/ArgoCD, Cassandra, Data Vault) that no bullet supports. This is reorder-and-prune, not invention, and it directly defuses the keyword-stuffing read.",
+      "severity": "high",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-F2",
+      "fix": "Label the Cigna role as a co-op/internship-during-MS if accurate (e.g., 'Data Engineer Co-op'), so the 6-month tenure reads as a structured program rather than a short stint, and the 'Data Engineer -> Graduate Data Engineer' title dip stops looking like a demotion.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-F3",
+      "fix": "Add absolute-scale numbers the market prizes — events or rows/day, and the count of pipelines/DAGs/tables/sources owned — alongside the existing percentages, drawing only on real figures the candidate can defend on a call.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-F4",
+      "fix": "Split the summary's '5 years combined data and analytics' into explicit DE years vs analyst years (e.g., '~3 yrs data engineering + ~2.5 yrs analytics') so the seniority read is unambiguous for a mid Data Engineer req and doesn't look like padding the DE tenure.",
+      "severity": "low",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-F5",
+      "fix": "Right-size the GenAI/RAG skills line to match the prototype-level evidence (e.g., move it under 'Familiar / project' rather than headlining 'GenAI / LLM data infrastructure'), keeping the honest project bullet as the anchor.",
+      "severity": "low",
+      "truth_preserving": true
+    }
+  ],
+  "quarantine_ok": true,
+  "summary": "On paper this is a strong, keyword-perfect mid-level Data Engineer: Capital One and Cigna brands, near-complete must-have coverage in exact phrasing, quantified impact, and a relevant AWS cert. But the human-eyes read raises two doubts a parser can't — an 80-item, all-three-clouds-plus-Flink-Trino-Data-Vault-RAG skills wall that smells keyword-stuffed, and a run of 6-9 month recent tenures with a 'Data Engineer' to 'Graduate Data Engineer' title dip. Verdict is MAYBE: the core fit is unmistakable and worth a 15-minute call to separate real production depth from resume polish, but the kitchen-sink skills and thin tenures keep it off an instant shortlist. Quarantine respected — only the optimized resume, market profile, and ATS standards were read."
+}

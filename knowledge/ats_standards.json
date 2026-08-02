@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "researched_on": "2026-08-01",
+  "refresh_after_days": 30,
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-07-07",
+      "note": "Initial seed: generic baseline, DOCX rendering rules, and 8 platform rulesets. Strict tier: Workday, iCIMS, Oracle Taleo/ORC, SAP SuccessFactors. Modern tier: Greenhouse, SmartRecruiters, Lever, Ashby."
+    },
+    {
+      "version": 2,
+      "date": "2026-08-01",
+      "note": "Full re-verification of all 8 platforms with citations (see per-platform and top-level `sources`). Tiering unchanged; no platforms added or removed (refresh scoped to the same 8 covered platforms; Workable/ADP/UKG/Jobvite considered but out of scope this cycle). Generic baseline: dates rule ADJUSTED to accept either MM/YYYY or Mon YYYY (both parse reliably per iCIMS and Lever guidance) while still requiring month+year and one consistent style; reverse-chronological rule ADJUSTED to warn against functional/skills-only layouts (Lever/Textkernel). docx_rules UNCHANGED — still in lockstep with strict-tier rules, so scripts/validate_docx.py needs NO update this cycle (docx canonical date style stays MM/YYYY; the broadened acceptance is parser-side only). Key 2026 findings ADDED: Workday HiredScore AI (skills inference + A-D grading on top of the parse); iCIMS Copilot two-pass Role Fit scoring (parser builds profile, Copilot scores/ranks vs JD, 'JS' != 'JavaScript'); SuccessFactors parses via embedded Textkernel and only fills standard (not custom/picklist) profile fields; Oracle Recruiting Cloud increasingly embeds Textkernel/RChilli parsing + OCR but still asks candidates to review parsed fields; Ashby AI cites JD-criteria evidence and never auto-rejects, reads full text so column count is irrelevant. Accepted-format/size specifics recorded for Greenhouse (doc/docx/pdf/rtf/txt, up to 100MB), SuccessFactors (~5MB, Textkernel), SmartRecruiters (PDF/DOC(X)/RTF/JPG/PNG, ~2MB, rejects image-only PDFs), Ashby (PDF/DOCX, ~2MB). Lever search confirmed to support stemming but NOT abbreviation expansion. Sources: official Greenhouse/SAP/Ashby/Workday/Oracle docs, Textkernel and RChilli engineering blogs, Jobscan, HR Dive, and well-sourced practitioner parser guides."
+    }
+  ],
+  "generic_baseline": [
+    "DOCX preferred as the submitted format; PDF acceptable only when text-selectable (never image-based or scanned) — DOCX exposes paragraph/heading structure that every parser in scope reads more reliably than PDF.",
+    "Single-column layout only; no multi-column sections anywhere.",
+    "Standard section headers only: Professional Summary, Work Experience, Skills, Education, Certifications.",
+    "No tables, text boxes, images, icons, skill bars, or drawing objects — the top cause of parse failures on strict-tier platforms.",
+    "Contact info (email, phone, LinkedIn) in the document body, never in a header or footer.",
+    "Name, email, phone, LinkedIn, and city/state present and plainly extractable as text.",
+    "One consistent date format throughout — either MM/YYYY or Mon YYYY (e.g., 03/2021 or Mar 2021); every date shows month + year (no bare years), and the same style appears on every role.",
+    "Abbreviations spelled out on first use with the acronym alongside, e.g. 'Customer Relationship Management (CRM)' — several parsers/search indexes do not expand acronyms.",
+    "Reverse-chronological work history with clear title / company / dates / description delineation per role; avoid pure functional (skills-only, no dated role history) layouts, which several parsers extract poorly."
+  ],
+  "docx_rules": {
+    "base_font": "Calibri or Arial, 11pt, set on the Normal style (applies document-wide)",
+    "name_line": "first line, 16-18pt, bold, centered",
+    "contact_line": "one paragraph directly under the name (email · phone · LinkedIn), in the body",
+    "section_headers": "13-14pt, bold, conventional names only",
+    "bullets": "built-in 'List Bullet' paragraph style, 1-2 lines each",
+    "layout": "single column; zero tables / text boxes / columns / images / drawing objects",
+    "margins": "0.75-1.0 inch all sides",
+    "spacing": "line spacing 1.0-1.15, ~6pt after each paragraph",
+    "dates": "inline with the role, e.g. 'Senior Backend Engineer, Acme — 03/2021–Present', one format throughout"
+  },
+  "platforms": [
+    {
+      "name": "Workday",
+      "id_prefix": "WD",
+      "tier": "strict",
+      "segment": "~Fortune 500 heavy",
+      "rules": [
+        "Dates right-aligned on the same line as a left-aligned job title get merged or misplaced — flag same-line split alignment; dates belong inline with the title/company. Workday reads the document as a linear text stream and cannot reconstruct tab-stop/column-split lines.",
+        "DOCX parses more reliably than PDF; flag design-tool PDFs.",
+        "No tables, text boxes, or header/footer content (contact info in header/footer is often dropped).",
+        "Abbreviations should appear with the full term + acronym.",
+        "Exact title/keyword phrasing from the JD scores higher than a semantic equivalent — flag where the candidate's term diverges from the posting's wording.",
+        "Many Workday tenants now run HiredScore AI on top of the parse: it infers skills from resume text and grades candidates A–D against the requisition before a recruiter reviews. Explicit, JD-aligned skills and titles in plain body text improve inference; skills implied only by context or hidden in graphics may be missed. Flag role-critical skills that appear only implicitly."
+      ],
+      "sources": [
+        "https://www.workday.com/en-us/products/talent-management/ai-recruiting.html",
+        "https://www.workday.com/content/dam/web/en-us/documents/datasheets/hiredscore-ai-recruiting.pdf",
+        "https://www.hrdive.com/news/workday-must-supply-list-of-employers-who-enabled-hiredscore-ai/756506/"
+      ]
+    },
+    {
+      "name": "Greenhouse",
+      "id_prefix": "GH",
+      "tier": "modern",
+      "segment": "tech / scale-up heavy; forgiving layout, strict field extraction",
+      "rules": [
+        "Clean, conventional section headers required — 'Work Experience' parses, 'My Journey' does not.",
+        "Must confidently extract Name, Email, Phone, LinkedIn, Current Title, Current Company, Education — flag anything blocking one of these fields.",
+        "File must be text-selectable (not an image-based / scanned PDF).",
+        "Recruiter scorecard mirrors JD nouns/verbs — flag missing role-critical terms that map to likely scorecard attributes.",
+        "Accepted upload formats: .doc, .docx, .pdf, .rtf, .txt (uploads up to 100 MB per Greenhouse Support). Parsing runs native PDF/DOCX text extraction plus a named-entity pipeline for contact/work-history/education/skills; DOCX yields cleaner extraction than PDF and multi-column PDFs merge into a garbled stream. Keep files lean and text-selectable — oversized or image-heavy files parse poorly."
+      ],
+      "sources": [
+        "https://support.greenhouse.io/hc/en-us/articles/360052218132-Supported-formats-for-resumes-cover-letters-and-other-candidate-uploads",
+        "https://resumeoptimizerpro.com/blog/greenhouse-ats-resume-guide"
+      ]
+    },
+    {
+      "name": "iCIMS",
+      "id_prefix": "IC",
+      "tier": "strict",
+      "segment": "retail / healthcare / manufacturing heavy; strictest legacy-class parser",
+      "rules": [
+        "Single column only — columns frequently break and scramble experience order.",
+        "Consistent date format (MM/YYYY or Mon YYYY); flag mixed US + international date styles.",
+        "All abbreviations spelled out on first use; flag bare acronyms.",
+        "DOCX strongly preferred — iCIMS historically had the weakest PDF engine in scope, though 2024+ versions parse simple single-column text-PDFs acceptably. Flag PDF-only design or multi-column files.",
+        "Clear delineation between job title, company, dates, and description — flag compressed single blocks.",
+        "iCIMS now evaluates each resume twice: the parser builds the candidate profile, then iCIMS Copilot scores that profile against the JD and ranks the candidate against others (Role Fit). Role Fit is exact-keyword heavy — 'JavaScript' vs 'JS' lowers the match. Flag abbreviations/synonyms where the posting uses a specific term, and any parse error that would corrupt the profile Copilot scores."
+      ],
+      "sources": [
+        "https://www.jobscan.co/blog/icims-ats/",
+        "https://integralrecruiting.com/ai-candidate-screening-how-does-icims-compare/",
+        "https://resumeoptimizerpro.com/blog/icims-resume-format-guide"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "id_prefix": "OR",
+      "tier": "strict",
+      "segment": "Taleo + Oracle Recruiting Cloud; large enterprise & government-contractor heavy",
+      "rules": [
+        "Taleo runs one of the oldest, strictest parsers still in wide use — a dictionary-based section-header engine; DOCX strongly preferred; flag PDF-only files.",
+        "Zero tolerance for tables, columns, text boxes, or graphics — Taleo-class parsers scramble these worse than iCIMS.",
+        "Taleo/ORC commonly ask the applicant to review/correct parsed fields after upload — every parse error becomes manual re-entry for the operator. Flag anything that would mis-populate name, title, company, or dates.",
+        "Requisition matching is exact-term heavy — flag phrasing that diverges from the posting's exact wording.",
+        "Strict chronological work-history builder — flag missing, ambiguous, or inconsistently formatted dates.",
+        "Oracle Recruiting Cloud (the newer product replacing Taleo) increasingly embeds third-party parsing (Textkernel/RChilli) that tolerates more formats and adds OCR, but ORC still asks candidates to review parsed fields and legacy Taleo tenants remain common — conservative, single-column formatting still applies. Record findings under one 'Oracle' verdict, noting the product where known."
+      ],
+      "sources": [
+        "https://www.textkernel.com/learn-support/blog/oracle-recruiting-cloud-resume-parsing/",
+        "https://www.rchilli.com/blog/move-from-taleo-to-oracle-recruiting-hire-with-rchilli-resume-parser",
+        "https://support.oracle.com/knowledge/Oracle%20Cloud/1045501_1.html",
+        "https://docs.oracle.com/en/cloud/saas/taleo-enterprise/21c/otrec/getting-started.html"
+      ]
+    },
+    {
+      "name": "SuccessFactors",
+      "id_prefix": "SF",
+      "tier": "strict",
+      "segment": "SAP shops; manufacturing / pharma / global corporates heavy",
+      "rules": [
+        "Legacy-class strictness comparable to Taleo: DOCX preferred, single column, no tables or graphics.",
+        "Parsed fields populate the candidate profile recruiters filter and search on — flag anything blocking clean extraction of name, contact, titles, companies, or education.",
+        "Global deployments mix locale conventions — flag any date ambiguity; one month+year format throughout.",
+        "Profile search is keyword-driven — flag bare acronyms and missing exact role-critical terms.",
+        "SF parses via an embedded Textkernel engine and only populates standard candidate-profile fields — custom fields and picklist-backed fields are NOT filled by parsing and require manual entry. Accepted formats include DOC/DOCX/RTF/PDF/TXT (plus some image types via OCR), default ~5 MB cap; parsing is supported only for a fixed set of languages. Keep to a clean single-column DOCX so the standard fields populate cleanly."
+      ],
+      "sources": [
+        "https://help.sap.com/docs/SAP_SUCCESSFACTORS_RECRUITING/8477193265ea4172a1dda118505ca631/07b6d03076a149b78f4f7a615e3025fd.html",
+        "https://userapps.support.sap.com/sap/support/knowledge/en/2081576",
+        "https://userapps.support.sap.com/sap/support/knowledge/en/2733185",
+        "https://resumeoptimizerpro.com/blog/successfactors-resume-format-guide"
+      ]
+    },
+    {
+      "name": "SmartRecruiters",
+      "id_prefix": "SR",
+      "tier": "modern",
+      "segment": "mid-market / enterprise; screening-question heavy",
+      "rules": [
+        "Modern parser — the generic baseline covers most parse risk; flag only true platform-specific violations here.",
+        "The real gate is knockout screening questions (work authorization, years of experience, certifications, licenses). Flag where the resume lacks or contradicts credentials those questions will demand, so the operator's application answers stay consistent with the resume.",
+        "Standard field extraction (contact, current title/company) still applies — flag blockers.",
+        "Accepted upload formats: PDF, DOC/DOCX, RTF, JPG, PNG, ~2 MB max per file; the parser is lenient with real text but still rejects image-only PDFs (no selectable text). Keep the file small and text-based; the original file is preserved and shown to reviewers."
+      ],
+      "sources": [
+        "https://developers.smartrecruiters.com/docs/post-an-application",
+        "https://www.getknit.dev/blog/smartrecruiters-ats-api-directory"
+      ]
+    },
+    {
+      "name": "Lever",
+      "id_prefix": "LV",
+      "tier": "modern",
+      "segment": "tech / startup heavy",
+      "rules": [
+        "Forgiving parser, and reviewers see the original file rendered as-is — visual clarity carries weight alongside parseability. Lever does not auto-score; individual recruiters assign scores.",
+        "Recruiters keyword-search the Lever candidate database long after submission; search supports word stemming (collaborate/collaborated/collaborative) but does NOT expand abbreviations — 'SEO' will not surface a search for 'Search Engine Optimization'. Flag missing exact must-have phrasing and bare acronyms; both hurt discoverability even post-application.",
+        "Contact and work-history extraction feed the candidate profile; standard extraction rules apply.",
+        "Tables reliably break Lever extraction — a skills list placed inside a table can yield zero extracted skills; keep skills and experience as plain text. Pure functional (skills-only, no dated chronological history) resumes parse poorly; use chronological or combination format."
+      ],
+      "sources": [
+        "https://www.jobscan.co/blog/lever-ats/",
+        "https://resumeoptimizerpro.com/blog/lever-ats-resume-guide",
+        "https://developer.textkernel.com/Parser/master/data_model/candidate-data-model/"
+      ]
+    },
+    {
+      "name": "Ashby",
+      "id_prefix": "AS",
+      "tier": "modern",
+      "segment": "startup / scale-up heavy; modern ML parsing",
+      "rules": [
+        "Most forgiving parser in scope — accepts PDF and DOCX; its AI reads the full document text and the recruiter sees the original file, so column count does not affect scoring. The generic baseline usually suffices; flag only true platform-specific violations here.",
+        "The original file renders to reviewers as-is — the top-third, six-second-skim impression carries the weight, not parse tricks. Flag weak top-third content (buried summary, skills below the fold).",
+        "Structured scorecards mirror JD attributes — flag missing role-critical terms likely to map to scorecard fields.",
+        "Ashby's AI marks which JD criteria a candidate meets with citations back to the resume and never auto-rejects — a recruiter decides. Because it cites specific evidence, make each must-have qualification explicit and locatable in plain text rather than implied. Keep the file text-selectable (PDF or DOCX, ~2 MB)."
+      ],
+      "sources": [
+        "https://enhancv.com/blog/how-does-ashby-work/",
+        "https://developers.ashbyhq.com/reference/candidateuploadresume",
+        "https://www.profileops.com/en/blog/ashby-ats-resume-formatting"
+      ]
+    }
+  ],
+  "sources": [
+    "https://support.greenhouse.io/hc/en-us/articles/360052218132-Supported-formats-for-resumes-cover-letters-and-other-candidate-uploads",
+    "https://help.sap.com/docs/SAP_SUCCESSFACTORS_RECRUITING/8477193265ea4172a1dda118505ca631/07b6d03076a149b78f4f7a615e3025fd.html",
+    "https://developers.ashbyhq.com/reference/candidateuploadresume",
+    "https://www.textkernel.com/learn-support/blog/oracle-recruiting-cloud-resume-parsing/",
+    "https://www.workday.com/en-us/products/talent-management/ai-recruiting.html",
+    "https://www.jobscan.co/blog/lever-ats/",
+    "https://www.jobscan.co/blog/icims-ats/",
+    "https://www.hrdive.com/news/workday-must-supply-list-of-employers-who-enabled-hiredscore-ai/756506/"
+  ]
+}

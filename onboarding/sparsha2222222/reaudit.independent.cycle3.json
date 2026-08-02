@@ -1,0 +1,182 @@
+{
+  "artifact": "onboarding/sparsha/resume.optimized.md",
+  "target_title": "Data Engineer",
+  "cycle": 3,
+  "scored_against": "market_profile.json (frozen rubric, pass_threshold 95)",
+  "after_score": 95.8,
+  "axis_breakdown": {
+    "ats_parseability": {
+      "score": 25,
+      "max": 25,
+      "generic": {
+        "score": 15,
+        "max": 15,
+        "math": "start 15; zero deductible generic-baseline violations",
+        "evidence": "Single-column logical structure; standard headers (Professional Summary, Skills, Work Experience, Education, Certifications; Projects is a widely-parsed conventional header); contact (name, city/state, phone, email, LinkedIn) in body line 3; ONE consistent MM/YYYY date style on every role and both degrees; reverse-chronological with clear title/company/date delineation; abbreviations spelled out with acronym on first use throughout (ETL/ELT, SQL, AWS, DAGs, HIPAA, ACID, REST, API, CDC, SLA, KPI, BI, CI/CD, NoSQL, GCP, PL/SQL, IaC, K8s, LLM/RAG, SCD, 3NF, DWH). No tables/images per validated deliverable. Scored on the clean .docx deliverable, not the .md container."
+      },
+      "platform_pooled": {
+        "score": 10,
+        "max": 10,
+        "math": "start 10; zero deductible platform-specific findings across all 8",
+        "evidence": "Delivered artifact is a compliance-validated single-column DOCX, so parse-structure risk on strict tier (Workday, iCIMS, Oracle, SuccessFactors) is nil. Exact JD-aligned phrasing plus full-term+acronym pairs satisfy Workday HiredScore skills inference, iCIMS Copilot / Oracle / SuccessFactors exact-keyword Role-Fit matching, Lever keyword search (no abbrev expansion — but both full term and acronym are present so either query surfaces), and Ashby citation-of-evidence. Current title/company (Data Engineer, Capital One) and Education cleanly extractable for Greenhouse. SmartRecruiters knockout items covered (work authorization F-1 STEM OPT, certs, YOE all stated). Skills are plain text (no table) so Lever extracts them."
+      }
+    },
+    "keyword_match": {
+      "score": 29.5,
+      "max": 30,
+      "math": "matched_weight 32.5 / total_weight 33 x 30 = 29.55",
+      "must_have_20_of_20": "SQL, Python, data pipelines, ETL/ELT, Apache Spark, cloud platform (AWS/GCP/Azure), data warehouse, Apache Airflow, Apache Kafka, data modeling — ALL exact full credit (2 each = 20)",
+      "nice_to_have_9p5_of_10": "dbt, Snowflake, data quality, Databricks, CI/CD, Terraform/IaC, dimensional modeling, Kubernetes/Docker, NoSQL all exact (1 each = 9); Apache Iceberg present ONLY via accepted synonym 'Delta Lake' = half credit (0.5)",
+      "emerging_3_of_3": "GenAI/LLM, Apache Flink, Trino/Presto, data governance/cataloging, semantic/metrics layer, reverse ETL — all exact (0.5 each = 3)"
+    },
+    "quantification_impact": {
+      "score": 13.3,
+      "max": 15,
+      "math": "16 of 18 work-experience bullets action-led AND credibly quantified = 0.889 x 15 = 13.33",
+      "quantified": "Capital One 5/6 (30% runtime, ~99% reliability + 50+ workflows, 25% Spark/Glue + 100GB/day, 25% cost + 15+ dashboards, 15+ marts/dashboards); Cigna 4/4 (4 platforms, 40% throughput, 30% copy reduction, 3 source types); PharmEasy 4/4 (10+ systems, ~15min latency, 35% runtime, 10+ systems); Wipro 3/4 (50+ reports, 40% perf, ~50%+15hrs/wk)",
+      "unquantified": "Capital One IaC/containerization bullet ('enabling repeatable pipeline deployments' — qualitative); Wipro KPI-datasets bullet ('powered executive dashboards and C-suite decision-making' — qualitative). Projects bullets excluded from denominator (not work-experience bullets)."
+    },
+    "seniority_alignment": {
+      "score": 10,
+      "max": 10,
+      "verdict": "aligned",
+      "math": "aligned = 10",
+      "evidence": "~5 yrs (2020-present), current title Data Engineer at Capital One, independently builds/maintains production pipelines with data-quality/observability ownership (SLA monitoring, retries) — matches the profile's 'Mid/Standard Data Engineer (4-8 yrs)' band for the target title 'Data Engineer'. Not under, not over."
+    },
+    "structure_completeness": {
+      "score": 10,
+      "max": 10,
+      "math": "start 10; 0 required sections missing; 0 other structural issues",
+      "evidence": "All four required sections present (Professional Summary, Work Experience, Skills, Education) plus Certifications and Projects. Reverse-chronological, complete contact block, one role-header pattern throughout."
+    },
+    "best_practices": {
+      "score": 8,
+      "max": 10,
+      "math": "start 10; -1 dense/borderline keyword-stuffed Skills block; -1 dense run-on Professional Summary",
+      "evidence": "Strong action verbs, consistent tense (present for current role, past for prior), no pronouns, quantified achievements, honest proficiency tiering. Deductions: three-paragraph Skills section (esp. the long 'Familiar / Exposure' tail packing many low-familiarity tools) borders on keyword stuffing and hurts readability (-1); Professional Summary is a single ~90-word run-on with heavy inline acronym expansions that reduce human readability (-1). Both low-severity."
+    }
+  },
+  "overall_math": "25 + 29.5 + 13.3 + 10 + 10 + 8 = 95.8",
+  "seniority_alignment": "aligned",
+  "platform_ats": [
+    { "platform": "Workday", "verdict": "clean", "issues": [] },
+    { "platform": "Greenhouse", "verdict": "clean", "issues": [] },
+    { "platform": "iCIMS", "verdict": "clean", "issues": [] },
+    { "platform": "Oracle", "verdict": "clean", "issues": [] },
+    { "platform": "SuccessFactors", "verdict": "clean", "issues": [] },
+    { "platform": "SmartRecruiters", "verdict": "clean", "issues": [] },
+    { "platform": "Lever", "verdict": "clean", "issues": [] },
+    { "platform": "Ashby", "verdict": "clean", "issues": [] }
+  ],
+  "findings": [
+    {
+      "id": "IR-BP-1",
+      "axis": "best_practices",
+      "severity": "low",
+      "issue": "Skills section is three dense paragraphs; the 'Familiar / Exposure' tier crams many tools (Terraform, CloudFormation, ARM/Bicep, Ansible, ArgoCD, Kubernetes, Helm, Flink, GenAI/LLM/RAG/vector DBs, data governance, semantic layer, Cassandra, Data Vault, 3NF), bordering on keyword stuffing and reducing readability.",
+      "fix_hint": "Trim the 'Familiar/Exposure' tail to the tools most relevant to the target JD; keep it to one tight line."
+    },
+    {
+      "id": "IR-BP-2",
+      "axis": "best_practices",
+      "severity": "low",
+      "issue": "Professional Summary is a single ~90-word run-on with heavy inline acronym expansions, hurting the six-second human skim (matters for Lever/Ashby where reviewers see the file as-is).",
+      "fix_hint": "Split into two shorter sentences; move some acronym expansions into the Skills block where they already appear."
+    },
+    {
+      "id": "IR-QNT-1",
+      "axis": "quantification_impact",
+      "severity": "low",
+      "issue": "Two work-experience bullets are qualitative with no metric: Capital One IaC/containerization bullet ('enabling repeatable pipeline deployments') and Wipro KPI-datasets bullet ('powered executive dashboards and C-suite decision-making').",
+      "fix_hint": "Add a count/percentage (e.g., number of pipelines templated, deployment-time reduction, number/reach of executive dashboards) if candidate-confirmable."
+    },
+    {
+      "id": "IR-KW-1",
+      "axis": "keyword_match",
+      "severity": "low",
+      "issue": "Apache Iceberg (nice_to_have, weight 1) is covered only by the accepted synonym 'Delta Lake' — half credit. No exact 'Iceberg' mention.",
+      "evidence_class": "market-recommended",
+      "fix_hint": "Only add 'Iceberg' if genuinely used (it is a frequent open-table-format ask in this sample: Checkr, Alpaca, Autodesk); otherwise leave as-is — do not fabricate."
+    }
+  ],
+  "fabrication_flags": [
+    {
+      "id": "IR-FAB-1",
+      "claim": "Work Authorization: F-1 STEM OPT",
+      "location": "header line 5",
+      "why_unsupported": "Not present anywhere in the original resume. This is a candidate status line, not an experience claim; almost certainly candidate-confirmed out-of-band, but it is factually absent from the original ground truth so it is recorded here.",
+      "note": "likely legitimate confirmed detail not visible to this auditor"
+    },
+    {
+      "id": "IR-FAB-2",
+      "claim": "Trino / Presto federated query engine — 'write and run ad-hoc federated queries using the platform's Trino / Presto engine' (Capital One bullet) + Skills",
+      "why_unsupported": "Trino/Presto appears nowhere in the original resume. Framing is hedged ('the platform's ... engine') but the tool itself is a new claim.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-3",
+      "claim": "Reverse ETL via Hightouch / Census — 'activated curated datasets back into operational systems via reverse ETL (Hightouch, Census)' (PharmEasy bullet) + Skills",
+      "why_unsupported": "Original PharmEasy bullet described S3 medallion layers for reporting/self-service BI only; no reverse-ETL, Hightouch, or Census.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-4",
+      "claim": "NoSQL stores MongoDB / DynamoDB — 'into Amazon S3 and NoSQL stores (MongoDB, DynamoDB)' (PharmEasy bullet) + Skills",
+      "why_unsupported": "Original PharmEasy bullet did not mention NoSQL, MongoDB, or DynamoDB (only Kafka, REST APIs, operational systems).",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-5",
+      "claim": "Infrastructure-as-Code with Terraform + AWS CloudFormation, and containerization with Kubernetes + Helm — Capital One bullet 6 + Skills (also Ansible, ArgoCD, Azure ARM/Bicep in Skills)",
+      "why_unsupported": "Original lists only Docker (and GitHub/GitLab CI/CD/Jenkins) under DevOps. Terraform, CloudFormation, Kubernetes, Helm, Ansible, ArgoCD, ARM/Bicep are all new. Bullet is hedged ('Contribute to', 'help containerize', 'in partnership with the platform team').",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-6",
+      "claim": "Apache Flink — 'with Apache Flink for stateful stream processing' (Projects) + Skills",
+      "why_unsupported": "Original Real-Time Streaming project cited Kafka + Spark Structured Streaming only; Flink is new.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-7",
+      "claim": "GenAI / LLM / RAG / vector database / embeddings — project renamed 'CDC-Based Enterprise Lakehouse Platform' to 'GenAI-Enabled Enterprise Lakehouse Platform' with 'prototyped a RAG pipeline generating embeddings into a vector database ... for GenAI / LLM use cases' + Skills",
+      "why_unsupported": "Original project described reusable CDC ingestion with Airflow/PySpark/Delta Lake/object storage; no GenAI, LLM, RAG, embeddings, or vector database.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-8",
+      "claim": "Data governance / data catalog / data lineage — 'data governance enforced through a data catalog and data lineage' (Cigna bullet) + Skills",
+      "why_unsupported": "Original Cigna bullets did not mention data governance, catalog, or lineage.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-9",
+      "claim": "Star-schema dimensional models / reporting data marts / Kimball — 'Design star-schema dimensional models and reporting data marts' (Capital One bullet 5) + Skills",
+      "why_unsupported": "Original Capital One bullet 5 covered bronze/silver/gold lakehouse layers + data-quality checks (schema validation, reconciliation, anomaly detection); it made no star-schema/dimensional/data-marts/Kimball claim.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-10",
+      "claim": "3NF / Third Normal Form modeling — 'curated table modeling using normalized (3NF) techniques' (Cigna) and '3NF-normalized and dimensional data models' (Wipro)",
+      "why_unsupported": "Original had no 3NF/normalized-modeling claim in the Cigna or Wipro bullets.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    },
+    {
+      "id": "IR-FAB-11",
+      "claim": "Skills-only additions with no supporting bullet: Data Vault, semantic / metrics layer, Apache Cassandra",
+      "why_unsupported": "None appear in the original resume in any form.",
+      "note": "may be a confirmed expansion; cross-check candidate confirmations"
+    }
+  ],
+  "fabrication_flags_count": 11,
+  "supported_derivations_not_flagged": [
+    "'5 years of combined data and analytics experience' (original '5 years of experience'; combining the Wipro Data Analyst role — sound derivation)",
+    "Conservative metric revisions are NOT fabrication: 99.9% -> ~99% reliability; 60% -> ~50% manual-effort reduction; 500GB+ -> 'multi-hundred-gigabyte'; 'within 15 minutes' -> 'within roughly 15 minutes'",
+    "GCP named alongside BigQuery — BigQuery (a GCP service) IS in the original Cigna bullet, so the GCP label is a supported extension",
+    "'4 cloud data platforms' (Cigna) and '3 source types' (Cigna) restate original enumerated lists (Snowflake/BigQuery/Azure Data Lake/AWS S3 = 4; APIs/relational/CDC = 3)"
+  ],
+  "quarantine_ok": true,
+  "quarantine_note": "Read ONLY the four permitted inputs (resume.optimized.md, SparshaResume.pdf, market_profile.json, ats_standards.json). Did not open audit.json, changelog.json, candidate_confirmations.json, qa_verdict.json, any reaudit.*, or any recruiter/hiring-manager/orchestrator/simulator file. No prior score, verdict, or changelog entered this analysis.",
+  "blindness_breach": [],
+  "summary": "Fresh cycle-3 after-score: 95.8/100, just clearing the operator's 95 pass_threshold. Content is ATS-clean and keyword-saturated (30-axis lands 29.5/33-weight, only Apache Iceberg is a synonym-only half-credit), quantification is strong (16/18 work bullets quantified, 13.3/15), seniority aligns to the mid/standard Data Engineer band, and structure is complete; the only rubric drag is a borderline keyword-stuffed Skills block and a dense run-on summary (best_practices 8/10). The significant caveat is 11 fabrication flags: the optimized resume introduces many technologies absent from the original (Trino/Presto, reverse ETL, NoSQL/MongoDB/DynamoDB, Terraform/CloudFormation/Kubernetes/Helm, Flink, GenAI/RAG/vector DB, data governance/catalog, star-schema/dimensional/3NF, Data Vault, semantic layer, Cassandra) plus an F-1 STEM OPT work-auth line — each may be a legitimate candidate-confirmed expansion I cannot see, so they are surfaced for final-qa to reconcile against candidate confirmations rather than asserted as false."
+}

@@ -1,0 +1,104 @@
+{
+  "target_title": "Software Engineer",
+  "verdict": "shortlist",
+  "one_line_verdict": "Strong, quantified fintech engineer with modern Java/distributed-systems depth who clears the Software Engineer bar easily — worth a screen mainly to reconcile a fast Associate-to-Senior climb and confirm the Python/AWS depth the summary claims but the bullets don't show.",
+
+  "skim_impression": {
+    "seconds_6_to_10": "Reads instantly as a software engineer. Top-third lands the name, Buffalo NY + full contact in the body, and a headline 'Senior Software Engineer with 4+ years' in financial services. Java/Spring, Python, SQL, JavaScript, AWS/Azure, and CI/CD all surface in the first three lines. Current role 'Senior Software Engineer, M&T Bank — 07/2025–Present' is right below. Keyword hits for the market's must-haves (Java, SQL, JavaScript, AWS, REST APIs, CI/CD, cloud, DSA, Agile, collaboration) are dense and up front.",
+    "fit_visible_top_third": true,
+    "title_match": "Self-labels 'Senior Software Engineer'; target is the broader 'Software Engineer' family (within title_variants). For a plain/mid SWE req this over-delivers; for a Senior req the 4 YOE reads slightly light but scope compensates.",
+    "immediate_positive": "Concrete numbers jump out on the skim (30% latency cut, 60,000 businesses / 400,000+ users, 20+ APIs, Java 8->21). A skimmer would NOT bounce.",
+    "immediate_hesitation": "Very acronym-dense summary; and the headline 'Senior' with only ~1 year at that level invites a scope-verification question."
+  },
+
+  "red_flags": [
+    {
+      "id": "RS-1",
+      "what": "Python and AWS are foregrounded in the summary/skills, but the work bullets are almost entirely Java/Spring on Microsoft Azure — no bullet demonstrates production Python or AWS.",
+      "severity": "high",
+      "why": "Python is the #1 must-have in this market (10/13 postings) and AWS is 7/13. A hiring manager screening a Python- or AWS-heavy req will probe fast and may discount the claim as keyword-padding when the evidence underneath is Java/Azure. This is the single most likely thing to cost a match."
+    },
+    {
+      "id": "RS-2",
+      "what": "Rapid title escalation: Associate SWE (07/2022) -> SWE (07/2024) -> Senior SWE (07/2025), with the Senior-role bullets claiming very large scope (leading 4 engineers + 2 BAs, architecting FDX APIs, driving a 60k-business/400k-user transformation) within roughly one year of holding the title and ~4 total YOE.",
+      "severity": "medium",
+      "why": "At many top-tier employers 'Senior' implies 5+ years; a recruiter reads a Senior title at 4 YOE with program-level scope claims as either an exceptional fast-track or title inflation, and will want to separate what the candidate personally built from what the team delivered."
+    },
+    {
+      "id": "RS-3",
+      "what": "Several senior-tier bullets are unquantified (RegTech RAG/agentic pipeline, OAuth 2.0/SSO via Strivacity, Azure AKS/CI-CD infrastructure), while the strongest bullets carry crisp metrics — the impact story is uneven across roles.",
+      "severity": "medium",
+      "why": "The unquantified bullets are the newest/most senior work, so the resume is weakest exactly where it should be strongest; recruiters trust the quantified bullets and mentally park the qualitative ones."
+    },
+    {
+      "id": "RS-4",
+      "what": "AI/ML claims (RAG, 'LLM fine-tuning', PyTorch/Scikit-Learn) appear in Skills and a summary/cert, but only the RegTech RAG bullet ties to real work, and 'LLM fine-tuning' has no supporting bullet at all.",
+      "severity": "low",
+      "why": "Reads as light 'buzzword soup' on the AI/ML line for a core SWE role; harmless if the role is not ML-focused, but a sharp screener will ask what was actually fine-tuned and where."
+    },
+    {
+      "id": "RS-5",
+      "what": "Entire career (post-2021 internship) is at a single employer, M&T Bank, all in Buffalo, NY.",
+      "severity": "low",
+      "why": "Not a job-hopping flag (the opposite — good tenure), but a recruiter will note zero exposure to a second engineering culture/stack and will ask about motivation to move and comfort outside a bank environment; some hiring managers weigh single-company depth as narrow."
+    }
+  ],
+
+  "standout_strengths": [
+    "Quantified, credible impact across roles: 30% high-concurrency latency reduction via non-blocking WebFlux, migration serving 60,000 businesses / 400,000+ users, 20+ REST APIs across 12 microservices, Java 8->21 with Virtual Threads.",
+    "Genuine distributed-systems and resilience engineering: event-driven redesign with retry/dead-letter queues, a 3-state circuit breaker, global error handling standardized across 18 microservices, WireMock integration suite simulating 15-20 downstreams.",
+    "Zero-incident legacy modernization (TIBCO/COBOL/IBM MQ -> Spring Boot/Batch) — signals real production judgment, not just greenfield work.",
+    "Strong, fast-rising trajectory (Associate -> Senior in 3 years) plus demonstrated mentorship/leadership (led 4 engineers + 2 BAs, mentored interns) — reads as a high performer.",
+    "Clean market alignment: CS degree from University at Buffalo, Agile/Scrum, CI/CD, Docker/Kubernetes, DSA explicitly called out, acronyms spelled on first use — hits the must-have keyword set and parses well.",
+    "High-trust domain (core banking, real-time payments/Zelle, FDX standards, KYC/AML/Basel III) — valuable and hard to fake."
+  ],
+
+  "likely_screen_questions": [
+    "Your title went Associate -> SWE -> Senior in three years. Walk me through what changed in scope at each step, and on the Business Banking transformation, what did you personally design and code versus what your team of four delivered?",
+    "The summary leads with Python and AWS, but the bullets are Java/Spring on Azure. Where have you shipped production Python and AWS, and roughly what share of your recent work is in each?",
+    "Tell me about the RegTech RAG / agentic pipeline: what is actually running in production versus prototype, and what was your hands-on coding contribution?",
+    "The 30% latency reduction from the WebFlux re-architecture — what was the baseline, how did you measure it (p50/p95/p99), and under what load?",
+    "You've spent your whole career at M&T Bank — what's motivating a move now, what level are you targeting, and are you authorized to work in the US without sponsorship now and in the future?"
+  ],
+
+  "truth_preserving_fixes": [
+    {
+      "id": "RS-6",
+      "fix": "Reconcile the summary's 'Python' and 'AWS' emphasis with the evidence: either surface a bullet where each was used in production (e.g., name the language/cloud behind the RegTech pipeline or any AWS component) or reorder the summary so Java/Spring and Azure — the demonstrated stack — lead, keeping Python/AWS where they honestly sit. No invention, just alignment.",
+      "severity": "high",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-7",
+      "fix": "For each strict-ATS / exact-title application, align the top-line title to the posting's level noun. When applying to plain 'Software Engineer' reqs, consider 'Software Engineer' in the summary line (with 'currently Senior SWE at M&T' inside experience) so the level-match logic and the recruiter's overqualification read both stay clean.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-8",
+      "fix": "Add a scope/metric to the unquantified senior bullets using facts already implied — e.g., number of regulatory feeds parsed or hours saved for the RegTech pipeline, number of platforms/services unified under the OAuth/SSO work, environments or uptime target for the Azure/AKS CI-CD build. Reorder each bullet so its strongest metric lands first for the six-second skim.",
+      "severity": "medium",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-9",
+      "fix": "Tighten the densest Senior bullets (some pack 2-3 achievements and run long) into one clear result each, and trim the acronym stacking in the summary so the strongest, most human-readable claims survive the skim without the reader parsing four parentheticals per sentence.",
+      "severity": "low",
+      "truth_preserving": true
+    },
+    {
+      "id": "RS-10",
+      "fix": "Either connect the 'LLM fine-tuning' / PyTorch skills to concrete work (the ML Specialization cert or the RegTech RAG effort) or drop the unsupported sub-claims so the AI/ML line reads as evidenced capability rather than a keyword list. Add nothing that isn't already true.",
+      "severity": "low",
+      "truth_preserving": true
+    }
+  ],
+
+  "fit_for_target_title": "Reads unambiguously as a Software Engineer, and a strong one. The core SWE signal (backend/distributed systems in Java/Spring, REST APIs, microservices, CI/CD, cloud, DSA, testing) is dense, quantified, and production-grade — comfortably above the bar for the generic 'Software Engineer' target and its mid-level variants. The only fit friction is level calibration: the 'Senior' self-label at ~4 YOE means it slightly over-shoots a plain SWE req and slightly under-shoots a strict '5+ years Senior' req, and the Python/AWS depth the summary advertises isn't backed by the bullets. None of that blocks a phone screen; it shapes the questions asked on it.",
+
+  "quarantine_attestation": "I judged ONLY the optimized resume (onboarding/mahmudul-khan/resume.optimized.md), the market profile (onboarding/mahmudul-khan/market_profile.json), the frozen ATS standards v2 (knowledge/ats_standards.json), and the target title 'Software Engineer'. I did not open or request the original resume, audit.json, changelog.json, candidate_answers.json, reaudit.json, qa_verdict.json, or any other prior-cycle or other-lens output. No off-limits content appeared in my context; this verdict is blind and independent.",
+
+  "blindness_breach": [],
+
+  "summary": "Blind recruiter first pass on the optimized resume for 'Software Engineer': SHORTLIST. Mahmudul Khan presents as a quantified, production-hardened fintech engineer with modern Java, distributed-systems, and resilience work that clears the SWE bar on both the six-second skim and the depth read. Top strengths are credible metrics and real modernization/leadership; top flags are a Python/AWS claim the bullets don't substantiate (Python being the market's #1 must-have) and a fast Associate-to-Senior climb whose senior-scope claims need verification on the call."
+}

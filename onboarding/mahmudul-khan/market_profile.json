@@ -1,0 +1,214 @@
+{
+  "target_title": "Software Engineer",
+  "researched_on": "2026-08-01",
+  "standards_version": 2,
+  "corpus_size": 13,
+  "methodology_note": "Corpus of 13 live 2026 postings pulled 2026-08-01, deliberately biased toward top-paying / reputable employers (FAANG-adjacent tech, F500 category leaders, top fintech/defense primes) plus mid-market contrast. Frequencies are expressed as X/13 against this corpus. Where a posting page was JavaScript-rendered and its full requirement text could not be extracted verbatim, the keyword was counted only when confirmed in the fetched/searched text OR unambiguously implied by role type (e.g., a 'Front End' SDE role => JavaScript). Comp is split into POSTED bands (taken from the actual posting) vs MARKET AGGREGATES (Levels.fyi / 6figr / Blind) and never conflated. No postings, comp figures, or citations were fabricated.",
+
+  "title_variants": [
+    "Software Engineer",
+    "Software Engineer I",
+    "Software Engineer II",
+    "Software Engineer III",
+    "Software Development Engineer (SDE)",
+    "Software Development Engineer I / II (SDE I / SDE II)",
+    "Associate Software Engineer",
+    "New Grad Software Engineer",
+    "Software Developer",
+    "Software Developer 2",
+    "Senior Software Engineer",
+    "Senior System Software Engineer",
+    "Staff Software Engineer",
+    "Lead Software Engineer",
+    "Principal Software Engineer",
+    "Backend Software Engineer / Front End Software Engineer / Full Stack Software Engineer"
+  ],
+
+  "seniority_signals": [
+    "Level ladder observed across corpus: Intern/New Grad -> SWE I / Associate -> SWE II / SDE II -> Senior SWE -> Staff -> Lead -> Principal -> Distinguished.",
+    "Years-of-experience bands: 0-2 yrs = entry/new-grad (Western Digital, GDMS, Secureframe, Cloudflare/Cohere interns); 3+ yrs = SWE II (EnergyHub); 4-5+ yrs = Senior (Oracle Principal req cites 3-5+, Jobgether Senior cites 4-5+); 7+ yrs Python + 1+ yr people-management = Lead (Capital One/TMS).",
+    "Scope verbs that mark seniority: 'design and develop' / 'build' (IC), 'own end-to-end' and 'operate production services' (mid), 'lead technology projects and developer teams', 'mentor', 'architect', 'drive convergence of stacks' (senior/staff/lead).",
+    "Leadership signal at Lead/Staff: explicit people-management years, mentoring 'engineering community members', cross-team technical direction.",
+    "Clearance as a seniority-adjacent gate in defense primes (GDMS Secret, Booz Allen Top Secret) — not a skill but a hard knockout for that segment.",
+    "Title-level exact-match matters on strict-tier ATS (Workday HiredScore, iCIMS Copilot, Taleo/ORC, SuccessFactors): the resume's stated level/title should align with the posting's level noun, not a semantic near-equivalent."
+  ],
+
+  "keywords": {
+    "must_have": [
+      { "term": "Python", "weight": 2, "frequency": "10/13", "category": "language", "acronym_pair": null, "accepted_synonyms": ["Py"] },
+      { "term": "Bachelor's degree in Computer Science", "weight": 2, "frequency": "11/13", "category": "concept", "acronym_pair": "Computer Science (CS)", "accepted_synonyms": ["BS in Computer Science", "B.S. CS", "degree in Computer Science or related field", "CS degree", "Software Engineering degree", "STEM degree"] },
+      { "term": "Cloud computing", "weight": 2, "frequency": "9/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["cloud-based systems", "cloud services", "cloud-native", "cloud infrastructure"] },
+      { "term": "Java", "weight": 2, "frequency": "8/13", "category": "language", "acronym_pair": null, "accepted_synonyms": ["Java/J2EE", "JVM", "Java EE"] },
+      { "term": "SQL", "weight": 2, "frequency": "8/13", "category": "language", "acronym_pair": "Structured Query Language (SQL)", "accepted_synonyms": ["Structured Query Language", "PL/SQL", "advanced SQL", "relational queries"] },
+      { "term": "Agile", "weight": 2, "frequency": "8/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["Scrum", "Agile/Scrum", "Agile methodologies", "Agile processes", "sprints"] },
+      { "term": "Collaboration / cross-functional", "weight": 2, "frequency": "8/13", "category": "soft-skill", "acronym_pair": null, "accepted_synonyms": ["cross-functional", "collaborate", "work collaboratively", "partner with product managers", "teamwork", "team environment"] },
+      { "term": "JavaScript", "weight": 2, "frequency": "7/13", "category": "language", "acronym_pair": "JavaScript (JS)", "accepted_synonyms": ["JS", "ECMAScript"] },
+      { "term": "Amazon Web Services (AWS)", "weight": 2, "frequency": "7/13", "category": "tool", "acronym_pair": "Amazon Web Services (AWS)", "accepted_synonyms": ["AWS", "AWS tools and services", "Amazon Web Services"] },
+      { "term": "REST APIs", "weight": 2, "frequency": "7/13", "category": "concept", "acronym_pair": "Representational State Transfer (REST)", "accepted_synonyms": ["RESTful APIs", "REST", "REST/OData APIs", "API development", "web services"] },
+      { "term": "Data structures", "weight": 2, "frequency": "7/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["data structures and algorithms", "DSA"] },
+      { "term": "Algorithms", "weight": 2, "frequency": "7/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["algorithm design", "data structures and algorithms", "DSA"] },
+      { "term": "Git", "weight": 2, "frequency": "7/13", "category": "tool", "acronym_pair": null, "accepted_synonyms": ["version control", "GitHub", "GitLab", "source control"] },
+      { "term": "CI/CD", "weight": 2, "frequency": "7/13", "category": "concept", "acronym_pair": "Continuous Integration / Continuous Delivery (CI/CD)", "accepted_synonyms": ["Continuous Integration", "Continuous Delivery", "Continuous Deployment", "CICD", "build/deploy pipelines"] },
+      { "term": "Communication", "weight": 2, "frequency": "7/13", "category": "soft-skill", "acronym_pair": null, "accepted_synonyms": ["written communication", "verbal communication", "communication skills", "interpersonal skills"] }
+    ],
+    "nice_to_have": [
+      { "term": "Linux", "weight": 1, "frequency": "6/13", "category": "tool", "acronym_pair": null, "accepted_synonyms": ["Unix", "Linux/Unix", "*nix"] },
+      { "term": "System design", "weight": 1, "frequency": "6/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["software design", "software architecture", "design patterns"] },
+      { "term": "C++", "weight": 1, "frequency": "5/13", "category": "language", "acronym_pair": null, "accepted_synonyms": ["CPP", "C/C++"] },
+      { "term": "Go (Golang)", "weight": 1, "frequency": "5/13", "category": "language", "acronym_pair": "Go (Golang)", "accepted_synonyms": ["Golang", "Go"] },
+      { "term": "TypeScript", "weight": 1, "frequency": "5/13", "category": "language", "acronym_pair": "TypeScript (TS)", "accepted_synonyms": ["TS"] },
+      { "term": "Microservices", "weight": 1, "frequency": "5/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["microservice architecture", "micro-services", "service-oriented architecture"] },
+      { "term": "Distributed systems", "weight": 1, "frequency": "5/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["distributed computing", "high-scale distributed systems"] },
+      { "term": "PostgreSQL / relational databases", "weight": 1, "frequency": "5/13", "category": "tool", "acronym_pair": "Relational Database Management System (RDBMS)", "accepted_synonyms": ["RDBMS", "relational database design", "Postgres", "MySQL", "HANA", "relational databases"] },
+      { "term": "C", "weight": 1, "frequency": "4/13", "category": "language", "acronym_pair": null, "accepted_synonyms": ["C language", "C/C++"] },
+      { "term": "Docker", "weight": 1, "frequency": "4/13", "category": "tool", "acronym_pair": null, "accepted_synonyms": ["containers", "containerization", "container orchestration"] },
+      { "term": "Kubernetes", "weight": 1, "frequency": "4/13", "category": "tool", "acronym_pair": "Kubernetes (K8s)", "accepted_synonyms": ["K8s", "container orchestration"] },
+      { "term": "React", "weight": 1, "frequency": "4/13", "category": "framework", "acronym_pair": null, "accepted_synonyms": ["React.js", "ReactJS", "front-end frameworks"] },
+      { "term": "Node.js", "weight": 1, "frequency": "4/13", "category": "framework", "acronym_pair": "Node.js (Node)", "accepted_synonyms": ["Node", "NodeJS"] },
+      { "term": "NoSQL", "weight": 1, "frequency": "4/13", "category": "tool", "acronym_pair": null, "accepted_synonyms": ["NoSQL databases", "DynamoDB", "MongoDB", "Cassandra"] },
+      { "term": "Testing / unit testing", "weight": 1, "frequency": "5/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["unit testing", "test automation", "test coverage", "TDD", "debugging"] },
+      { "term": "Mentorship / technical leadership", "weight": 1, "frequency": "4/13", "category": "soft-skill", "acronym_pair": null, "accepted_synonyms": ["mentor", "mentoring", "lead teams", "people management", "technical leadership"] },
+      { "term": "Problem-solving / analytical skills", "weight": 1, "frequency": "6/13", "category": "soft-skill", "acronym_pair": null, "accepted_synonyms": ["analytical skills", "problem solving", "critical thinking"] }
+    ],
+    "emerging": [
+      { "term": "AI-assisted engineering tools", "weight": 0.5, "frequency": "3/13", "category": "concept", "acronym_pair": "Generative AI (GenAI)", "accepted_synonyms": ["AI tooling", "GenAI", "LLM tooling", "AI-assisted development", "Copilot", "responsible AI"] },
+      { "term": "Machine learning (ML)", "weight": 0.5, "frequency": "3/13", "category": "concept", "acronym_pair": "Machine Learning (ML)", "accepted_synonyms": ["ML", "ML systems", "machine learning"] },
+      { "term": "Google Cloud Platform (GCP)", "weight": 0.5, "frequency": "3/13", "category": "tool", "acronym_pair": "Google Cloud Platform (GCP)", "accepted_synonyms": ["GCP", "Google Cloud"] },
+      { "term": "Microsoft Azure", "weight": 0.5, "frequency": "3/13", "category": "tool", "acronym_pair": null, "accepted_synonyms": ["Azure"] },
+      { "term": "Spring Boot", "weight": 0.5, "frequency": "3/13", "category": "framework", "acronym_pair": null, "accepted_synonyms": ["Spring", "Spring framework"] },
+      { "term": "Scala", "weight": 0.5, "frequency": "2/13", "category": "language", "acronym_pair": null, "accepted_synonyms": [] },
+      { "term": "CUDA / GPU programming", "weight": 0.5, "frequency": "1/13", "category": "concept", "acronym_pair": "Compute Unified Device Architecture (CUDA)", "accepted_synonyms": ["CUDA", "GPU programming", "GPU inference"] },
+      { "term": "gRPC / OData", "weight": 0.5, "frequency": "2/13", "category": "concept", "acronym_pair": null, "accepted_synonyms": ["gRPC", "OData", "protocol buffers"] }
+    ]
+  },
+
+  "synonym_map": {
+    "JavaScript": ["JS", "ECMAScript"],
+    "TypeScript": ["TS"],
+    "Python": ["Py"],
+    "Go (Golang)": ["Golang", "Go"],
+    "C++": ["CPP", "C/C++"],
+    "Amazon Web Services (AWS)": ["AWS"],
+    "Google Cloud Platform (GCP)": ["GCP", "Google Cloud"],
+    "Microsoft Azure": ["Azure"],
+    "Kubernetes (K8s)": ["K8s"],
+    "Node.js": ["Node", "NodeJS"],
+    "React": ["React.js", "ReactJS"],
+    "CI/CD": ["Continuous Integration", "Continuous Delivery", "Continuous Deployment", "CICD"],
+    "REST APIs": ["RESTful APIs", "REST", "REST/OData APIs", "web services"],
+    "SQL": ["Structured Query Language", "PL/SQL"],
+    "Relational Database Management System (RDBMS)": ["RDBMS", "relational databases", "PostgreSQL", "Postgres", "MySQL", "HANA"],
+    "NoSQL": ["DynamoDB", "MongoDB", "Cassandra"],
+    "Agile": ["Scrum", "Agile/Scrum", "Agile methodologies"],
+    "Data structures and algorithms": ["DSA"],
+    "Machine Learning (ML)": ["ML"],
+    "Generative AI (GenAI)": ["GenAI", "LLM", "AI tooling", "Copilot"],
+    "Computer Science (CS)": ["CS"],
+    "Docker": ["containers", "containerization"],
+    "Cloud computing": ["cloud-based", "cloud-native", "cloud services"],
+    "note": "Per iCIMS Copilot and Lever search rules in ats_standards.json v2: strict/keyword-search platforms do NOT expand acronyms ('JS' != 'JavaScript', 'SEO' != 'Search Engine Optimization'). Exact posting phrasing earns full credit in keyword_coverage; an accepted synonym earns half credit. Spell out the acronym alongside the full term on first use."
+  },
+
+  "quantification_themes": [
+    "Latency / response time (e.g., p50/p95/p99 ms, reduced request latency by X%)",
+    "Throughput (requests/sec, QPS, transactions/sec, messages processed)",
+    "Scale (users/DAU/MAU served, data volume in GB/TB/PB, fleet/device count, 'Internet scale')",
+    "Reliability / uptime / availability (99.9%+ SLA, reduced incidents/downtime, error-rate reduction)",
+    "Performance improvement (% speedup, CPU/memory reduction, cost/compute savings)",
+    "Cost efficiency (infra cost reduced $X or Y%, cloud spend optimization)",
+    "Delivery velocity (deployment frequency, CI/CD lead-time reduction, tickets/features shipped)",
+    "Quality (test coverage %, defect/bug reduction, code-review turnaround)",
+    "Scope / ownership (# services owned, # microservices, size of dataset/pipeline)",
+    "Leadership footprint at senior+ (team size mentored/led, # engineers, # cross-functional stakeholders)"
+  ],
+
+  "education_certs": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related STEM field — near-universal baseline (~11/13 postings).",
+    "Master's degree — frequently 'preferred' for II/Senior/Lead (e.g., Capital One/TMS, Western Digital) but rarely required.",
+    "PhD — occasional for research/ML-adjacent roles (NVIDIA-class inference/systems).",
+    "No mandatory professional certifications for core SWE (unlike cloud-ops roles); cloud certs (AWS Certified, etc.) are a plus, not a gate.",
+    "Security clearance (Secret / Top Secret) is a hard knockout for the defense-prime segment only (General Dynamics, Booz Allen) — segment-specific, not a general SWE requirement.",
+    "Work-authorization / visa-sponsorship status surfaces as a SmartRecruiters/iCIMS knockout screening question (e.g., Oracle Principal SWE: 'sponsorship not available')."
+  ],
+
+  "comp_bands": {
+    "posted_in_corpus": [
+      { "employer": "General Dynamics Mission Systems", "role": "Software Engineer – Entry Level", "platform": "iCIMS", "band": "$77,843 – $86,358 base", "source": "posting text (careers-gdms.icims.com/jobs/70556)" },
+      { "employer": "Western Digital", "role": "Software Engineer (early-career)", "platform": "SmartRecruiters", "band": "$110,900 – $147,800 base (exempt)", "source": "posting text (jobs.smartrecruiters.com/WesternDigital/744000138717897)" },
+      { "employer": "NVIDIA", "role": "Senior System Software Engineer, Dynamo-Triton Inference Server", "platform": "Workday", "band": "$152,000 – $287,500 base (L3–L4 range) + equity", "source": "posting range surfaced via search of JR2013405 (nvidia.wd5.myworkdayjobs.com)" },
+      { "employer": "Capital One (posted via TMS LLC)", "role": "Lead Software Engineer (Python, TypeScript, AWS)", "platform": "SmartRecruiters", "band": "$197,300 – $225,100 base", "source": "posting text (jobs.smartrecruiters.com/TMSLLC/744000138933800)" }
+    ],
+    "market_aggregates_reference_only": [
+      { "employer": "Booz Allen Hamilton", "role": "Software Engineer", "band": "~$107K–$242K total (median ~$151K)", "source": "Levels.fyi" },
+      { "employer": "Workday (as employer)", "role": "Software Engineer", "band": "~$139K–$555K total, P1–P6", "source": "Levels.fyi" },
+      { "employer": "Oracle", "role": "Software Engineer", "band": "~$168K (IC-1) to ~$1.16M (IC-7) total", "source": "Levels.fyi" },
+      { "employer": "Datadog", "role": "Software Engineer II", "band": "~$235K–$330K total (NY)", "source": "6figr / Levels.fyi" },
+      { "employer": "Stripe", "role": "Software Engineer L2", "band": "~$263K–$411K total", "source": "6figr / Blind" },
+      { "employer": "Databricks", "role": "Software Engineer", "band": "median ~$354K total; $238K–$805K range", "source": "Levels.fyi / Blind" }
+    ],
+    "summary": "POSTED bands in corpus span ~$78K (defense entry, iCIMS) to ~$288K (NVIDIA senior systems, Workday). Early-career top-tier tech clusters ~$110K–$150K base; Senior/Lead ~$150K–$225K base. Top-tier FAANG-adjacent TOTAL comp (Stripe/Databricks/Datadog per aggregators) reaches ~$350K–$800K+ at senior levels. Posted vs aggregate figures are kept separate and were not blended."
+  },
+
+  "platform_mix": {
+    "Greenhouse": 4,
+    "Workday": 2,
+    "SmartRecruiters": 2,
+    "iCIMS": 1,
+    "Lever": 1,
+    "Ashby": 1,
+    "Oracle": 1,
+    "SuccessFactors": 1,
+    "note": "All 8 in-scope platforms represented. Greenhouse dominates for pure-tech 'Software Engineer' reqs (Twilio, Cloudflare, EnergyHub, Esri). Strict-tier platforms (Workday, iCIMS, Oracle/Taleo, SuccessFactors) skew to F500/defense/SAP-shops and enterprise/hardware employers — so their exact-keyword, single-column, DOCX-preferred parse rules carry disproportionate weight for those employers even though modern-tier boards host more of the raw SWE volume."
+  },
+
+  "source_postings": [
+    { "employer": "Twilio", "title": "Software Engineer, (L2) CDP", "platform": "Greenhouse", "url": "https://job-boards.greenhouse.io/twilio/jobs/7602727", "date_seen": "2026-08-01", "note": "Applications accepted until ~2/23/2026 per posting" },
+    { "employer": "Cloudflare", "title": "Software Engineer Intern (Winter/Spring 2026)", "platform": "Greenhouse", "url": "https://job-boards.greenhouse.io/cloudflare/jobs/7259003", "date_seen": "2026-08-01", "note": "12-week project cycle, 'Internet scale'" },
+    { "employer": "EnergyHub", "title": "Software Engineer II, Devices", "platform": "Greenhouse", "url": "https://job-boards.greenhouse.io/energyhub/jobs/8414419002", "date_seen": "2026-08-01", "note": "3+ yrs; backend focus, frontend exposure, relational DB design; IoT/grid" },
+    { "employer": "Esri", "title": "Software Development Engineer II - Front End", "platform": "Greenhouse", "url": "https://job-boards.greenhouse.io/esri/jobs/5042538007", "date_seen": "2026-08-01", "note": "Front-end visualization software; JS-implied" },
+    { "employer": "Booz Allen Hamilton", "title": "Software Engineer (R0234131)", "platform": "Workday", "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Software-Engineer_R0234131", "date_seen": "2026-08-01", "note": "Python/C/C++, Agile, Jira/Confluence, clearance (defense prime)" },
+    { "employer": "NVIDIA", "title": "Senior System Software Engineer - Dynamo-Triton Inference Server (JR2013405)", "platform": "Workday", "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---Dynamo-Triton-Inference-Server_JR2013405", "date_seen": "2026-08-01", "note": "C++, CUDA, distributed/ML systems; posted $152K–$287.5K + equity" },
+    { "employer": "Western Digital", "title": "Software Engineer (early-career)", "platform": "SmartRecruiters", "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138717897-software-engineer", "date_seen": "2026-08-01", "note": "C/C++/Python/Java/Go/SQL/JavaScript, Git/Linux, DSA; $110,900–$147,800" },
+    { "employer": "Capital One (via TMS LLC)", "title": "Lead Software Engineer (Python, TypeScript, AWS)", "platform": "SmartRecruiters", "url": "https://jobs.smartrecruiters.com/TMSLLC/744000138933800-lead-software-engineer-python-typescript-aws-full-time", "date_seen": "2026-08-01", "note": "Java/Python/SQL/Node/Go/Scala, Docker/K8s, AWS, microservices; $197,300–$225,100 (expired at fetch)" },
+    { "employer": "General Dynamics Mission Systems", "title": "Software Engineer – Entry Level", "platform": "iCIMS", "url": "https://careers-gdms.icims.com/jobs/70556/software-engineer-entry-level/job", "date_seen": "2026-08-01", "note": "BS Software Engineering, Secret clearance, radar systems; $77,843–$86,358" },
+    { "employer": "Secureframe", "title": "New Grad Software Engineer, Product", "platform": "Lever", "url": "https://jobs.lever.co/secureframe/5138ce50-65dc-4818-8940-a78b3d0bbd4f", "date_seen": "2026-08-01", "note": "BS CS/eng/physics/math, Winter 2025/Spring 2026 grad + internship experience" },
+    { "employer": "Cohere", "title": "Software Engineer Intern (Winter 2026)", "platform": "Ashby", "url": "https://jobs.ashbyhq.com/cohere/1bc2c535-2f42-454e-aebe-9c018575ce7b", "date_seen": "2026-08-01", "note": "AI/ML-adjacent scale-up" },
+    { "employer": "Oracle", "title": "Principal Software Engineer", "platform": "Oracle", "url": "https://careers.oracle.com/en/sites/jobsearch/job/335790/", "date_seen": "2026-08-01", "note": "Python/Java + SQL, 3–5+ yrs, no sponsorship; Oracle Recruiting Cloud" },
+    { "employer": "SAP", "title": "SuccessFactors iXp Intern - Software Developer (Summer 2026)", "platform": "SuccessFactors", "url": "https://jobs.sap.com/job/San-Ramon-SAP-Successfactors-iXp-Intern-Software-Developer-SUMMER-2026-CA-945-83/1374351033/", "date_seen": "2026-08-01", "note": "Java/J2EE, Spring Boot, REST/OData APIs, RDBMS (HANA/PostgreSQL/MySQL), SQL, DSA, distributed computing" }
+  ],
+
+  "rubric": {
+    "description": "Frozen 0-100 scoring goalpost. The resume-auditor (before-score), independent-reauditor (after-score), and final-qa ALL compute from THIS block mechanically. Axis weights sum to 100. Every axis floors at 0. Written once; never edited mid-run.",
+    "pass_threshold": 85,
+    "axes": {
+      "keyword_coverage": 30,
+      "quantification": 15,
+      "seniority_alignment": 10,
+      "ats_formatting_generic": 15,
+      "ats_formatting_per_platform": 10,
+      "structure": 10,
+      "best_practices": 10
+    },
+    "axis_sum_check": 100,
+    "ats_split": {
+      "note": "ats_formatting_generic + ats_formatting_per_platform together = the 25-point ATS/parseability dimension, consistent with ats_standards.json v2 (generic_baseline + 8 per-platform rulesets).",
+      "generic_max": 15,
+      "platform_pooled_max": 10
+    },
+    "scoring": {
+      "keyword_coverage": "sum(weight of matched terms) / sum(weight of ALL terms in keywords.must_have + nice_to_have + emerging) x 30. Exact posting phrasing = FULL credit for that term's weight; an accepted_synonym match = HALF credit. Must_have weight 2, nice_to_have weight 1, emerging weight 0.5.",
+      "quantification": "share of experience bullets that are BOTH action-led (strong verb first) AND credibly quantified (a number tied to one of quantification_themes) x 15.",
+      "seniority_alignment": { "aligned": 10, "slightly_off": 5, "mismatched": 0, "rule": "Compare resume's evidenced level/scope/years against the target_title band and title_variants. Aligned = matches band; slightly_off = one level adrift; mismatched = two+ levels or contradicted by evidence." },
+      "ats_formatting_generic": "start 15; apply generic-baseline deductions from ats_standards.json v2 (single-column, standard headers, no tables/text-boxes/images, contact in body not header/footer, one consistent Mon YYYY or MM/YYYY date style, acronyms spelled out, reverse-chronological). Deduct: critical 6, high 4, medium 2, low 1. Floor 0.",
+      "ats_formatting_per_platform": "start 10; apply platform-specific findings POOLED across the 8 rulesets. A finding that touches multiple platforms deducts ONCE from this pooled sub-axis, not once per platform. Deduct: critical 4, high 2, medium 1, low 0.5. Floor 0.",
+      "structure": "start 10; -3 per missing required section (Professional Summary, Work Experience, Skills, Education; Certifications if applicable); -1 per other structural issue. Floor 0.",
+      "best_practices": "start 10; -2 per high-severity violation (e.g., first-person pronouns, unexplained employment gaps left unaddressed, buried/weak top-third, passive voice throughout), -1 per lesser violation. Floor 0."
+    },
+    "deductions": {
+      "generic": { "critical": 6, "high": 4, "medium": 2, "low": 1 },
+      "platform_pooled": { "critical": 4, "high": 2, "medium": 1, "low": 0.5 }
+    },
+    "grade_bands": { "excellent": 90, "strong": 80, "needs_work": 65 },
+    "note": "Platform findings deduct once from the pooled per-platform sub-axis, never once per platform they touch. Both before-score and after-score use this identical block so the improvement delta is honest. If the market shifts mid-run, it shifts for the NEXT run — this file is not edited."
+  }
+}

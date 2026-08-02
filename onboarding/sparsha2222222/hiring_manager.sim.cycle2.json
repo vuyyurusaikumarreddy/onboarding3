@@ -1,0 +1,61 @@
+{
+  "target_title": "Data Engineer",
+  "candidate_slug": "sparsha",
+  "cycle": 2,
+  "would_interview": true,
+  "strongest_claims": [
+    {
+      "claim": "Build and optimize ETL/ELT pipelines using PySpark, Apache Airflow, dbt, Snowflake, and AWS Glue for high-volume financial transaction data, cutting runtime by 30% and enabling faster fraud-detection cycles.",
+      "probing_question": "Walk me through the specific pipeline where you cut runtime 30% — what was the baseline runtime, how did you measure before/after, and which change (Spark vs. Glue vs. dbt vs. warehouse) actually moved the number? And what was YOUR direct contribution to the fraud-detection outcome versus the fraud/ML team's?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "30% is a headline number with no baseline or measurement method in the bullet; the mechanism lives in the adjacent Spark bullet, and 'enabling faster fraud-detection cycles' is a downstream business outcome the candidate likely influenced but did not own end-to-end."
+    },
+    {
+      "claim": "Develop and maintain Apache Airflow DAGs with CDC ingestion, SLA monitoring, automated retries, and batch orchestration, sustaining approximately 99% pipeline reliability across 50+ daily data workflows.",
+      "probing_question": "How is that ~99% reliability defined — successful DAG runs, SLA-met rate, or data-freshness? Over what window, and how many of the 50+ workflows did you personally author versus inherit? Show me how your retry/alerting design handled a real CDC failure.",
+      "crumble_risk": "LOW",
+      "rationale": "Hedged ('approximately'), countable scope (50+ workflows), and the reliability mechanisms (retries, SLA monitoring) are named and internally consistent — a real Airflow owner can defend this."
+    },
+    {
+      "claim": "Improve Apache Spark and AWS Glue performance by 25% through partition tuning, broadcast joins, caching, and incremental processing on high-volume datasets exceeding 100 GB daily.",
+      "probing_question": "Take the broadcast-join and partition-tuning work specifically — what was the data skew or shuffle problem you diagnosed, how did you decide partition counts, and how did you confirm 25% (Spark UI stage timings, job wall-clock)? When did caching help vs. hurt?",
+      "crumble_risk": "LOW",
+      "rationale": "Most defensible technical claim on the resume: the named levers (partitioning, broadcast joins, caching, incremental) are the canonical Spark tuning toolkit and map cleanly to concrete interview answers; 100 GB/day is modest and believable."
+    },
+    {
+      "claim": "Reduce Snowflake compute cost by 25% via warehouse right-sizing, SQL optimization, and transformation refactoring while sustaining query performance for 15+ critical reporting dashboards.",
+      "probing_question": "Which warehouse sizes did you move between, and how did you separate the cost saving from natural workload variance? Did you use auto-suspend/auto-scaling, query profiling, or clustering? How did you prove dashboards didn't regress after downsizing?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Warehouse right-sizing is the correct Snowflake cost lever and the claim is plausible, but 25% has no baseline/attribution and cost savings are easy to over-credit to one's own change; defensible only if the candidate can cite credit-usage before/after."
+    },
+    {
+      "claim": "Design star-schema dimensional models and reporting data marts across bronze, silver, and gold (Medallion) lakehouse layers powering 15+ downstream reporting dashboards, and enable ad-hoc federated queries via Trino / Presto across the Amazon S3 lakehouse and relational sources.",
+      "probing_question": "For the Trino/Presto federation specifically: did YOU stand up and configure the catalog/connectors across S3 and the relational sources, or did you write queries against a Trino service the platform team operated? Walk me through a federated query you wrote and a pushdown/performance issue you hit.",
+      "crumble_risk": "HIGH",
+      "rationale": "This bullet bundles star-schema design, full Medallion ownership, and Trino/Presto federation into one sentence. Trino/Presto is an emerging-tier tech named once with no usage evidence; 'enable ad-hoc federated queries' is ambiguous and likely collapses to 'the platform ran Trino, I queried it' under a direct build-ownership probe."
+    },
+    {
+      "claim": "Built PySpark transformation logic on Databricks clusters, improving processing throughput by 40%.",
+      "probing_question": "In a six-month graduate role, what was the 40% baseline and what specifically drove it — cluster sizing, code refactor, Delta optimization? How did you measure throughput (rows/sec, job time)?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Standalone 40% with a thin one-clause mechanism in a short graduate tenure; the number is plausible but has no visible baseline, so it will draw a provenance probe."
+    },
+    {
+      "claim": "Optimized SQL and PL/SQL transformations, improving transaction-processing performance by 40% through query optimization, indexing strategies, and query-plan analysis on an enterprise data warehouse.",
+      "probing_question": "Show me a specific query you tuned — what did the execution plan reveal, which index or rewrite fixed it, and how did you quantify the 40%? Was indexing your call or the DBA's?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Named mechanisms (query-plan analysis, indexing) are defensible, but this sits under a Data Analyst title reaching into DBA-adjacent tuning; ownership of index strategy on an enterprise DW is the soft spot."
+    }
+  ],
+  "breadth_assessment": {
+    "verdict": "credible",
+    "explanation": "The Skills section is very large but now explicitly TIERED (Core Competencies / Working Knowledge / Familiar-Exposure), which reads as honest self-calibration rather than a keyword dump. The deep-infra items most likely to crumble (Kubernetes/Helm, Terraform/CloudFormation, Flink, GenAI/RAG, Data Vault, Cassandra) are correctly parked in 'Working Knowledge' or 'Familiar/Exposure', and where they appear in bullets they are hedged with honest ownership language — 'Contribute to', 'help containerize... in partnership with the platform team', and 'prototyped a RAG pipeline'. Core hands-on claims (SQL, Python/PySpark, Spark, Airflow, Glue, Snowflake, dbt, dimensional modeling) are grounded across four dated roles and match a mid/standard Data Engineer profile (4-8 yrs, independently builds/maintains production pipelines) per the market profile. The one place breadth still outruns evidence is Trino/Presto, presented as an owned federation capability rather than a consumed service."
+  },
+  "highest_risk_claims": [
+    "Trino/Presto federated-query capability in the Capital One Medallion bullet — emerging-tier tech named once, bundled with star-schema and Medallion ownership, ambiguous 'enable' verb; highest likelihood of collapsing under 'walk me through exactly what YOU built.'"
+  ],
+  "high_crumble_count": 1,
+  "depth_vs_seniority": "aligned",
+  "quarantine_ok": true,
+  "summary": "A well-hedged, mechanism-backed resume for a mid/standard Data Engineer target — most quantified claims name credible tuning levers (partitioning, broadcast joins, warehouse right-sizing, Airflow retries/SLA) and the tech breadth is honestly tiered, so it clears the interview bar. The recurring soft spot is provenance: the 25-40% improvement numbers lack visible baselines and will each draw a 'how measured' probe, and the Trino/Presto federated-query claim is the single HIGH-crumble item because it presents a likely platform-provided service as owned build work. Would interview; the fix path is to add baselines to the percentage claims and reword the Trino line to reflect actual ownership (query author vs. platform operator)."
+}

@@ -1,0 +1,66 @@
+{
+  "role": "hiring-manager-simulator",
+  "cycle": 3,
+  "target_title": "Data Engineer",
+  "candidate_slug": "sparsha",
+  "would_interview": true,
+  "strongest_claims": [
+    {
+      "claim": "Develop and maintain Apache Airflow DAGs with CDC ingestion, SLA monitoring, automated retries, and batch orchestration, sustaining approximately 99% pipeline reliability across 50+ daily data workflows.",
+      "probing_question": "How is that ~99% reliability actually computed — successful DAG runs over total runs, or an SLA-met percentage — and over what window? Are the 50+ daily workflows ones you personally own end-to-end, or the whole team's platform footprint that you contribute to?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Mechanism (SLA monitoring, retries, CDC) is named and the number is hedged 'approximately,' but the reliability provenance and whether '50+ workflows' is personal ownership vs. platform-wide are the natural follow-ups a ~18-month tenure invites."
+    },
+    {
+      "claim": "Improve Apache Spark and AWS Glue performance by 25% through partition tuning, broadcast joins, caching, and incremental processing on high-volume datasets exceeding 100 GB daily.",
+      "probing_question": "What was the baseline runtime, how did you measure the 25% (wall-clock, cost, records/sec?), and which single change moved the needle most — the broadcast joins or the partitioning?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Mechanisms are concrete and idiomatic, so a real practitioner can defend the 'how'; only the exact-percentage provenance/baseline is soft. Defensible with detail."
+    },
+    {
+      "claim": "Reduce Snowflake compute cost by 25% via warehouse right-sizing, SQL optimization, and transformation refactoring while sustaining query performance for 15+ critical reporting dashboards.",
+      "probing_question": "25% off what baseline — credits/month or dollars — measured over how long, and how do you separate your change from org-wide usage shifts? What told you performance stayed flat after right-sizing?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Right-sizing + SQL tuning is a standard, describable cost lever, so the mechanism holds; the exact 25% attribution to the candidate vs. the warehouse's other traffic is the pressure point."
+    },
+    {
+      "claim": "Design star-schema dimensional models and reporting data marts across bronze, silver, and gold (Medallion) lakehouse layers ... and write and run ad-hoc federated queries using the platform's Trino / Presto engine across the Amazon S3 lakehouse and relational sources.",
+      "probing_question": "Walk me through the grain and conformed dimensions of one mart you designed. For Trino: give a concrete federated query that joined S3 with a relational source, and a performance or pushdown gotcha you hit.",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Modeling is claimed as genuine design-ownership (appropriate for mid-level) and Trino/Presto is honestly framed as USAGE of 'the platform's engine' — not a build-ownership overclaim — so risk is contained to producing one concrete example. Consistent with Trino listed under 'Working Knowledge.'"
+    },
+    {
+      "claim": "Contribute to Infrastructure-as-Code deployment automation (Terraform, AWS CloudFormation) and help containerize Apache Spark workloads with Docker, Kubernetes, and Helm in partnership with the platform team, enabling repeatable pipeline deployments.",
+      "probing_question": "Concretely, what did YOU write — did you author Terraform modules/resources or edit existing ones, and in the containerization work what was your piece vs. the platform team's (Dockerfile, Helm values, the K8s manifests)?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Verbs are deliberately capped ('Contribute to', 'help', 'in partnership with the platform team') and IaC/K8s/Helm sit under 'Familiar / Exposure' in skills — the framing matches the depth, so this is NOT a build-ownership overclaim. Only risk is a thin concrete example if pushed hard."
+    },
+    {
+      "claim": "Built PySpark transformation logic on Databricks clusters, improving processing throughput by 40%.",
+      "probing_question": "Throughput of what unit (records/sec, GB/hr?), measured against what baseline, and what specifically in your PySpark logic or cluster config drove the 40%?",
+      "crumble_risk": "HIGH",
+      "rationale": "Precise number with no visible mechanism and a generic 'built logic' verb — the bullet gives the interviewer nothing to anchor the follow-up on. Weakest-provenance quantified claim on the resume; needs a mechanism added or candidate confirmation."
+    },
+    {
+      "claim": "Implemented Delta Lake lakehouse layers with ACID transactions and schema evolution, reducing redundant data copies by 30% and supporting real-time clinical analytics.",
+      "probing_question": "How did you actually measure a 30% reduction in 'redundant data copies' — what was the before/after and the unit? And what makes this 'real-time' rather than batch or micro-batch, given a Delta/ACID pattern?",
+      "crumble_risk": "HIGH",
+      "rationale": "'Redundant data copies by 30%' is a hard-to-measure metric with no visible baseline, and 'real-time clinical analytics' overclaims what a batch Delta Lake layer delivers (the PharmEasy role honestly says 'roughly 15 minutes,' i.e. near-real-time). Two soft points in one bullet."
+    }
+  ],
+  "breadth_assessment": "stretched",
+  "breadth_detail": "The deliverable CORE is coherent and repeatedly corroborated across all four roles — SQL, Python/PySpark, Spark, Airflow, Snowflake, AWS Glue, dbt, ETL/ELT, star-schema/dimensional modeling — which reads as credible mid-level depth for a 5-year candidate. The raw skill SURFACE, however, is very wide for the tenure (Flink, Trino/Presto, Kafka/CDC, K8s/Helm, Terraform/CloudFormation/Ansible/ArgoCD, Data Vault, Cassandra, GCP/BigQuery, Azure, RAG/vector DBs). What keeps this from tipping into over_claimed is disciplined honesty: the resume tiers skills into Core / Working Knowledge / Familiar-Exposure, and the experience verbs on every risky item are usage- or contribution-level ('write and run queries using the platform's Trino engine', 'Contribute to IaC', 'help containerize ... in partnership with the platform team', 'prototyped a RAG pipeline'). So scope stays at IC/mid — no architecture-ownership or people-leadership inflation. Net: aligned seniority, credible core, stretched-but-honestly-labeled periphery. Note ~2.5 of the 5 years is a Data Analyst title (Wipro), which the summary honestly frames as 'combined data and analytics.'",
+  "highest_risk_claims": [
+    "Cigna: 'Built PySpark transformation logic on Databricks clusters, improving processing throughput by 40%.' — precise metric, zero mechanism/baseline in the bullet.",
+    "Cigna: 'Implemented Delta Lake lakehouse layers ... reducing redundant data copies by 30% and supporting real-time clinical analytics.' — unmeasurable '30% redundant copies' metric plus a 'real-time' label on a batch Delta pattern."
+  ],
+  "high_crumble_count": 2,
+  "flagged_bullet_verdicts": {
+    "trino_presto_federated_query": "Usage-framed, not build-ownership ('write and run ad-hoc queries using the platform's Trino/Presto engine'). Consistent with 'Working Knowledge' tier. NOT high-risk; only needs one concrete federated-query example under questioning.",
+    "kubernetes_iac_containerization": "Contribution-framed ('Contribute to' IaC, 'help containerize ... in partnership with the platform team'). Consistent with 'Familiar / Exposure' tier for Terraform/K8s/Helm. NOT high-risk; honest verb scoping.",
+    "multi_methodology_modeling": "Ownership verb ('Design') applied only to star-schema/dimensional marts, which is corroborated; 3NF is 'contributing to' at Cigna/Wipro; Data Vault appears only under 'Familiar / Exposure' with no ownership verb. Layered honestly — not over_claimed."
+  },
+  "quarantine_ok": true,
+  "quarantine_note": "Read only the three permitted inputs: resume.optimized.md, market_profile.json, ats_standards.json. Did not open the original resume, audit.json, changelog.json, candidate_confirmations, any reaudit/recruiter.sim/prior hiring_manager.sim, qa_verdict, or any orchestrator/prior-cycle file. No breach.",
+  "summary": "I would interview. The core data-engineering story (PySpark/Spark, Airflow orchestration with CDC + SLA monitoring, Snowflake/Glue cost and performance tuning, star-schema modeling) is coherent, quantified with named mechanisms, and stays honestly at mid-level IC scope — the exact items I'd normally catch overclaiming (Trino/Presto, K8s/IaC, Data Vault, Flink, RAG) are all deliberately framed as usage/contribution/exposure and tiered accordingly. Two bullets are genuine crumble risks: the Cigna '40% throughput' (bare number, no mechanism) and the Cigna '30% fewer redundant copies / real-time clinical analytics' (unmeasurable metric plus a real-time label on a batch pattern). Both are fixable by adding the mechanism/baseline or by candidate confirmation; neither is a fabrication signal, and they block a clean PASS only until reworded."
+}

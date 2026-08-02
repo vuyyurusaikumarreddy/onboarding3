@@ -1,0 +1,84 @@
+{
+  "target_title": "Software Engineer",
+  "candidate": "mahmudul-khan",
+  "lens": "hiring_manager_sim (blind, face-value)",
+  "top_claims": [
+    {
+      "claim": "Cut high-concurrency API latency by 30% by re-architecting sequential calls into a non-blocking Spring WebFlux pipeline using WebClient and .zip() for parallel downstream aggregation.",
+      "probing_question": "Walk me through the before/after: how many downstream calls were serialized, what was the baseline latency, was the 30% measured at p50/p95/p99 or on averages, and under what load (which tool, how many concurrent users)? What happened to error rates and thread/connection pool usage when you went non-blocking?",
+      "crumble_risk": "medium",
+      "why": "This is the resume's most defensible metric because the mechanism is concrete and technically coherent — converting sequential WebClient calls to parallel .zip() aggregation genuinely reduces wall-clock latency, and the candidate lists JMeter + Dynatrace so a measurement story is plausible. It stays medium (not low) only because '30%' carries no baseline number and no percentile; a rigorous interviewer can push on measurement method, and a candidate who ran the test themselves will hold, one who inherited the number will soften."
+    },
+    {
+      "claim": "Drive the core digital transformation initiative for Business Banking, migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2's next-generation platform.",
+      "probing_question": "Those are program-level numbers — what was YOUR specific engineering deliverable inside this migration versus the broader program/vendor team? Which components did you personally build or own, how did you validate data integrity across 'millions of accounts', and what was the rollback/cutover plan?",
+      "crumble_risk": "high",
+      "why": "These are organization/program-scale figures (60k businesses, 400k users, millions of accounts) attached to an individual in a Senior role that started 07/2025 (~13 months). The number describes the business the platform serves, not the candidate's engineering output, and the target is a vendor product (Q2), so 'driving' can shrink to 'contributing to a vendor-led migration' under questioning. Classic borrowed-scale attribution risk."
+    },
+    {
+      "claim": "Architect and scale Financial Data Exchange (FDX) APIs and real-time commercial payment capabilities (Zelle, QR-code payments) that securely share standardized financial data with multiple third-party aggregators serving 400,000+ users.",
+      "probing_question": "Define 'architect' here — did you own the system design (data model, auth boundary, aggregator contracts, throughput/consistency decisions) or integrate against an existing platform's design? What did you personally decide and reject? Zelle and FDX are governed by external specs — which parts were your architecture vs. spec/vendor conformance?",
+      "crumble_risk": "high",
+      "why": "'Architect and scale' is a staff/senior ownership verb applied within ~13 months in the senior title, and the same 400,000+ user figure is reused from the migration bullet, so it reads as one scope inflated across two lines. FDX/Zelle are standardized external specs, so much of the work is conformance/integration; if the candidate can only describe implementing to a spec, the 'architect' framing collapses to 'integrated'."
+    },
+    {
+      "claim": "Develop a regulatory technology (RegTech) Retrieval-Augmented Generation (RAG) pipeline and agentic workflow that parses live regulatory feeds (KYC, AML, Basel III), flags compliance gaps, and drafts procedural updates.",
+      "probing_question": "Is this in production or a prototype/POC? What model and vector store, how is retrieval grounded, and most importantly — how did you evaluate accuracy/hallucination on compliance content (precision/recall, false-negative rate on flagged gaps)? Who reviews the auto-drafted procedural updates before they touch a regulated process?",
+      "crumble_risk": "high",
+      "why": "Zero outcome metrics, no scale, no accuracy/eval numbers — it names the trendiest terms (RAG, agentic, KYC/AML/Basel III) with no substantiation. A bank auto-drafting regulatory procedures from LLM output in production would be heavily governed and hard to believe as an individual senior deliverable; this most likely reduces to an experiment. Buzzword-forward and evidence-thin — the single highest inflation smell on the resume."
+    },
+    {
+      "claim": "Lead a team of 4 engineers and 2 business analysts for Digital and Business Banking, translating business requirements into scalable system designs and driving cross-functional issue resolution to deliver on schedule.",
+      "probing_question": "Is this a formal people-management line (direct reports, performance reviews, hiring) or technical/delivery lead? How long have you led them, and give me a concrete example of a design trade-off you made for the team and a conflict you resolved.",
+      "crumble_risk": "medium",
+      "why": "Plausible for a senior title, but the role began 07/2025 so the leadership tenure is short, and 'lead' is ambiguous. It holds if framed as technical/delivery lead with real examples; it softens if the interviewer expected people-management (the market profile ties true people-management to Lead level, not senior IC) and the candidate has none."
+    },
+    {
+      "claim": "Migrated 5 core banking applications from TIBCO to Spring Boot and Spring Batch with zero production incidents at cutover, reverse-engineering undocumented legacy workflows and mainframe integrations (IBM MQ, fixed-width COBOL mappings).",
+      "probing_question": "How do you define and prove 'zero production incidents' — over what monitoring window, and was there a parallel-run/reconciliation before cutover? Of the 5 apps, which did you personally migrate vs. the team, and how did you reverse-engineer the undocumented COBOL/MQ mappings without breaking downstream consumers?",
+      "crumble_risk": "medium",
+      "why": "Concrete, credible legacy-modernization work with a real mechanism (reverse-engineering, MQ, COBOL fixed-width). 'Zero production incidents' is a strong absolute that invites proof, and the scope (5 core banking apps, undocumented legacy, mainframe) is ambitious for the Associate-level period (07/2022–07/2024). Defensible if the cutover/reconciliation story is real; risk is over-attributed team output and an unfalsifiable 'zero'."
+    },
+    {
+      "claim": "Delivered 20+ RESTful APIs across 12 microservices and led the core infrastructure migration from Java 8 to Java 21, leveraging Virtual Threads to maximize concurrency throughput.",
+      "probing_question": "Which of the 20+ APIs and 12 services were yours vs. the team's? What did 'led' the Java 8->21 migration involve — did you own the upgrade plan/dependency remediation? Concretely, what did Virtual Threads buy you over the previous model, and how did you measure the throughput gain?",
+      "crumble_risk": "medium",
+      "why": "Java 21 Virtual Threads is current and technically credible, and the specificity is good. Risk is twofold: '20+ APIs across 12 microservices' in a single year reads like team output claimed individually, and 'led' a core migration is a leadership verb during the mid-level (non-senior) period. Holds if the candidate can name concrete personal ownership and a measured throughput result; the resume gives no number for the 'throughput' claim."
+    },
+    {
+      "claim": "Standardized error handling across 18 microservices via a global handler in the shared utility library, propagating one change to all services and eliminating inconsistent HTTP status codes.",
+      "probing_question": "What did the shared handler cover (exception taxonomy, error contract, correlation IDs), how did you roll it out and enforce adoption across 18 services, and how did you handle service-specific edge cases that didn't fit the global contract?",
+      "crumble_risk": "low",
+      "why": "This is exactly the kind of concrete, mechanism-rich IC engineering a Software Engineer HM wants: a specific pattern (global handler in a shared lib), a clear before/after (inconsistent status codes eliminated), and a realistic scope. It reads as lived work, not a headline. Included as the credible backbone that anchors the rest."
+    }
+  ],
+  "crumble_risk_counts": { "high": 3, "medium": 4, "low": 1 },
+  "depth_vs_seniority": "aligned",
+  "seniority_note": "For the generic 'Software Engineer' target (title band spans SWE I through Principal) the evidenced IC depth is aligned-to-strong and the candidate is arguably over-leveled — the document presents as Senior Software Engineer. The caution is the reverse of under-leveling: the newest role's scope verbs ('architect', 'drive core transformation', 'lead') and its borrowed program-scale numbers slightly outrun ~13 months in the senior title and a fast promotion cadence (Associate 2022, SWE 2024, Senior 2025). The market profile puts true people-management at Lead level, so the 'lead a team' line should be read as technical lead unless proven otherwise.",
+  "would_interview": true,
+  "reason": "The mid- and early-career sections show specific, mechanism-rich, verifiable IC engineering (WebFlux .zip() parallelization, Java 21 Virtual Threads, TIBCO->Spring migration with MQ/COBOL reverse-engineering, a global error-handling library, a 3-state circuit breaker, WireMock integration suites). That is precisely the substance a Software Engineer hiring manager wants and it is more than enough to bring the candidate in. I would interview, then probe the recent Senior-role claims hard — the scale numbers, the 'architect' verb, and the RAG line are where the resume gets ahead of the evidence.",
+  "overall_crumble_assessment": "The resume is a barbell: a strong, credible IC core and an inflation-prone top. The Associate/SWE bullets defend themselves on their face because they pair claims with concrete mechanisms. The Senior section (07/2025-present) leans on organization/program-scale figures (60k businesses, 400k+ users, millions of accounts) reused across bullets and attached to a single individual after ~13 months, plus senior/staff ownership verbs ('architect', 'drive'), plus a metric-free RAG/agentic AI line that names the trendiest terms without a single outcome number. On face value it does not read as fabricated, but it does read as scope-borrowed and verb-inflated at the top, and those are the bullets that would cost the candidate credibility in the room.",
+  "highest_risk_claims": [
+    "RegTech RAG + agentic workflow parsing KYC/AML/Basel III — no metrics, no eval/accuracy, no prod-vs-POC signal; reads buzzword-forward and is the single most likely bullet to collapse under 'is this in production and how did you measure it'.",
+    "Migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2 — program/vendor-scale numbers presented as individual impact; high ownership-attribution risk.",
+    "Architect and scale FDX APIs and real-time payments serving 400,000+ users — 'architect' verb outruns ~13 months in the senior title, reuses the same 400k figure, and the work is largely conformance to external specs (FDX/Zelle)."
+  ],
+  "fixes": [
+    { "id": "HM-1", "claim": "RegTech RAG pipeline and agentic workflow", "fix": "State scope honestly: prototype vs production, add one concrete outcome (e.g., '% of manual review time saved on N regulatory documents' or 'flagged X gaps validated by compliance'), and name the human-in-the-loop review step. If no metric exists, reword to 'Built a RAG prototype that...' and route the production/eval question to candidate confirmation.", "severity": "high" },
+    { "id": "HM-2", "claim": "Migrating 60,000 small businesses and 400,000+ users across millions of accounts", "fix": "Separate program context from personal contribution: keep the scale as background ('within a program migrating 60k businesses...') but lead the bullet with what the candidate personally built/owned and a personal-level metric. Confirm the individual deliverable via candidate questions.", "severity": "high" },
+    { "id": "HM-3", "claim": "Architect and scale FDX APIs and real-time payment capabilities... serving 400,000+ users", "fix": "Right-size the verb to the evidenced ownership ('designed and built' if not sole architect), stop reusing the 400k figure across two bullets, and distinguish custom design decisions from FDX/Zelle spec conformance. Confirm the true design ownership.", "severity": "high" },
+    { "id": "HM-4", "claim": "Cut high-concurrency API latency by 30%", "fix": "Add the measurement frame: baseline, percentile (p95/p99), load conditions and tool (JMeter). This converts the resume's strongest metric from 'plausible' to 'defensible'.", "severity": "medium" },
+    { "id": "HM-5", "claim": "Lead a team of 4 engineers and 2 business analysts", "fix": "Clarify technical/delivery lead vs people-management to match the seniority the evidence supports and avoid a Lead-level implication the market profile reserves for 7+ yrs + 1+ yr management.", "severity": "medium" },
+    { "id": "HM-6", "claim": "Delivered 20+ RESTful APIs across 12 microservices / led Java 8->21 migration", "fix": "Distinguish personal ownership from team output and add a measured throughput result for the Virtual Threads claim (currently unquantified).", "severity": "medium" },
+    { "id": "HM-7", "claim": "zero production incidents at cutover", "fix": "Qualify the absolute with the proof frame (parallel-run/reconciliation window, monitoring period) so it reads as evidenced rather than unfalsifiable.", "severity": "low" }
+  ],
+  "concerns": [
+    "Scale numbers (400,000+ users, millions of accounts) reused across multiple senior-role bullets, suggesting one program's context spread thin as individual impact.",
+    "Senior/staff ownership verbs ('architect', 'drive core transformation', 'lead') applied within ~13 months of holding the senior title.",
+    "A metric-free AI/RAG bullet leaning on trend terms (RAG, agentic, KYC/AML/Basel III) with no outcome, eval, or prod-vs-POC signal.",
+    "Fast promotion cadence (Associate 2022 -> SWE 2024 -> Senior 2025) that a strict-tier ATS/HM may scrutinize against the '4-5+ yrs = Senior' band."
+  ],
+  "blindness_breach": [],
+  "quarantine_attestation": "I judged ONLY the optimized resume (onboarding/mahmudul-khan/resume.optimized.md), the market profile (onboarding/mahmudul-khan/market_profile.json), and the target title 'Software Engineer'. I did not open or request the original resume, audit.json, changelog.json, candidate_answers.json, reaudit.json, recruiter_sim.json, qa_verdict.json, or any other agent output. No off-limits content leaked into my context; blindness_breach is empty.",
+  "summary": "Face-value read: a strong IC core (WebFlux parallelization, Java 21 Virtual Threads, TIBCO->Spring migration, global error handling, circuit breaker) sits under an inflation-prone Senior section that borrows program-scale numbers, over-claims with 'architect'/'drive' verbs after ~13 months, and floats a metric-free RAG/agentic line. Would interview yes, then probe the top three claims hard — they are where the resume writes checks the room may not cash."
+}

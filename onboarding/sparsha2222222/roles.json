@@ -1,0 +1,157 @@
+{
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "generated_on": "2026-08-02",
+  "seniority_read": "Mid-level (~3 yrs Data-Engineer-titled incl. current Data Engineer at Capital One; ~5 yrs combined data/analytics). Tiered to mid DE core per QA seniority axis (aligned=10) and recruiter guidance (SHORTLIST, route to mid not senior). Not leveled to Senior/Lead/Staff as-is.",
+  "market_snapshot": {
+    "demand_note": "Data Engineering is still one of the strongest data lanes in 2026: ~23% YoY role growth into 2025 with ~260K US openings projected and Apache Spark present in ~39% of postings, though broader data/analytics postings cooled ~15% YoY through late 2025 and an estimated ~48% of listed tech roles are ghost/stale, so live-verified reqs matter more than aggregate counts. Core mid 'Data Engineer' and cloud-specific variants (AWS/Azure) carry the deepest live volume; Analytics Engineer and Big Data Engineer are healthy adjacent funnels; Data Platform/Infra and Senior/Lead are the stretch bands for this candidate.",
+    "regions": ["New York, NY (candidate-based; NYC DE avg ~$148K, +10% vs national)", "Remote-US (posting median ~$187K, ~4% premium over SF per posted-data analysis)", "Bay Area / SF (top-tier posted senior bands)", "Enterprise/consulting hubs: NYC, NJ, Dallas, Charlotte, Chicago (sponsorship-heavy services + finance)"],
+    "comp_summary": "Mid 'Data Engineer' posted band ~$132K (25th) / $159K (median) / $190K+ (75th) nationally (recruitingfromscratch, 244 postings); NYC typical $115K-$192K (ZipRecruiter). Top-tier mid posted $150K-$185K (Autodesk ~$150-172K Levels/Glassdoor; Checkr Denver $157-185K). Big-tech TC materially higher (Amazon DE $143K-$258K, Levels.fyi). See per-title comp_band for cited ranges.",
+    "ats_platform_mix": { "Greenhouse": 5, "Workday": 3, "Ashby": 1, "Lever": 1, "iCIMS_Oracle_SuccessFactors_note": "0 in the top-pay sample but active in the sponsorship-heavy enterprise/consulting/healthcare cluster this candidate should target" },
+    "ats_platform_note": "For this candidate's actual target list, Greenhouse (scale-ups) and Workday (enterprise: Autodesk, Capital One, Fractal + consulting) verdicts matter most; Ashby/Lever second. The Azure/enterprise-ETL sponsorship cluster (Deloitte, DXC, Cognizant, Optum) adds live iCIMS/Oracle/SuccessFactors reqs, so keep strict legacy-ATS formatting rules active. The resume already passed clean on all 8 platforms (QA ATS axis 25/25), so it is platform-ready today.",
+    "sponsorship_note": "Work auth = F-1 STEM OPT. Runway: MS (SLU) graduated 12/2024, so with the 24-month STEM extension the candidate has employment authorization to roughly 2028 (~2 years of runway) BEFORE an H-1B is required, but the eventual H-1B need is a hard knockout for sponsorship-averse employers (recruiter RS-1/RS-5) and the resume carries an honest work-auth line. Reliable sponsor clusters for THIS profile: (1) IT services / consulting -- Fractal, Deloitte, DXC, Cognizant, Accenture, Infosys, EY (heavy LCA filers; overlaps the candidate's real Azure/ETL work AND values the AWS cert -- a strategic double-win); (2) big tech / cloud -- Amazon/AWS, Microsoft, Google, Meta; (3) large finance / insurance / health -- Capital One (current sponsor context), JPMorgan, Optum/UnitedHealth. Higher-risk / verify-first: many early-stage scale-ups on Greenhouse/Lever/Ashby, and avoid gov/defense-contractor reqs that require clearance or US-citizenship. Employer must be E-Verify for the STEM extension. Operator action: pre-screen each target on USCIS H-1B Employer Data Hub / MyVisaJobs / h1bgrader.com before applying; append work-auth exclusions to boolean strings."
+  },
+  "tiers": {
+    "BEST_FIT": [
+      {
+        "title": "Data Engineer (mid-level)",
+        "tier": "BEST_FIT",
+        "fit_score": 96,
+        "seniority": "Mid (4-8 yr 'Data Engineer' band, e.g. Autodesk 'Data Champion' / You.com)",
+        "rationale": "Exact target and the resume's strongest match: all 10 must-have terms present exactly (SQL, Python/PySpark, Apache Spark, Apache Airflow, Apache Kafka+CDC, ETL/ELT, AWS, data warehouse/Snowflake, data pipelines, data modeling) = 20/20 weighted, plus 9.5/10 nice-to-have and 3/3 emerging (QA keyword axis 29.55/30 = 98.5% coverage). Current title IS Data Engineer at Capital One with quantified pipeline/cost/perf wins (30% runtime, 25% Snowflake cost, ~99% reliability across 50+ workflows). Seniority aligned=10 per QA. Apply immediately, zero edits.",
+        "search_keywords": "(\"Data Engineer\") AND (Python OR PySpark) AND (Spark OR Airflow) AND (Snowflake OR AWS OR Redshift) AND (ETL OR ELT) NOT (Senior OR Staff OR Principal OR Lead OR Manager OR Director)",
+        "representative_employers": ["Autodesk (Workday, mid DE)", "You.com (Greenhouse)", "Checkr (mid reqs)", "Capital One (Workday, sponsor context)", "Snowflake", "Databricks", "Stripe"],
+        "likely_ats_platforms": ["Greenhouse", "Workday"],
+        "comp_band": "$132K (25th) / $159K (median) / $190K+ (75th) base, national posted-data (recruitingfromscratch, 244 postings: https://www.recruitingfromscratch.com/blog/data-engineer-salary-in-2026-real-data-from-200k-job-postings). NYC typical $115K-$192K, avg ~$148K (ZipRecruiter: https://www.ziprecruiter.com/Salaries/Data-Engineer-Salary-in-New-York-City,NY). Top-tier mid posted $150K-$185K (Autodesk ~$150-172K Levels/Glassdoor; Checkr Denver $157-185K, market_profile)."
+      },
+      {
+        "title": "Data Engineer (Python, Spark)",
+        "tier": "BEST_FIT",
+        "fit_score": 94,
+        "seniority": "Mid (4-8 yr; Autodesk posting is this literal title)",
+        "rationale": "Literal live variant (Autodesk 'Data Engineer (Python, Spark)'). Python/PySpark and Apache Spark are core-exact on the resume with concrete Spark optimization evidence (partition tuning, broadcast joins, caching, incremental processing; 25-35% job-runtime cuts on 100GB+/multi-hundred-GB daily). Trino/Presto, Flink, Iceberg-adjacent (Delta Lake) breadth matches the Autodesk stack signal. As-is.",
+        "search_keywords": "(\"Data Engineer\") AND (Python AND Spark) AND (PySpark OR \"Spark SQL\" OR \"distributed processing\") AND (AWS OR Snowflake OR Iceberg OR Presto)",
+        "representative_employers": ["Autodesk (Workday)", "Databricks", "Netflix", "Airbnb", "Comcast"],
+        "likely_ats_platforms": ["Workday", "Greenhouse"],
+        "comp_band": "~$150K-$172K base (Autodesk, Levels.fyi/Glassdoor-sourced; range not in posting, per market_profile). Spark-skill DE aligns to the $132K-$190K national posted band (recruitingfromscratch: https://www.recruitingfromscratch.com/blog/data-engineer-salary-in-2026-real-data-from-200k-job-postings)."
+      },
+      {
+        "title": "AWS Data Engineer",
+        "tier": "BEST_FIT",
+        "fit_score": 92,
+        "seniority": "Mid",
+        "rationale": "AWS is the candidate's primary cloud with deep, quantified evidence: S3, Glue, Redshift, Trino/Presto over an S3 lakehouse at Capital One; AWS ETL + S3 + DynamoDB at PharmEasy; plus AWS Certified Data Engineer - Associate (certs weigh more in AWS-branded and enterprise reqs). All must-haves present under an AWS-native framing. As-is.",
+        "search_keywords": "(\"AWS Data Engineer\" OR \"Data Engineer\") AND (AWS OR Glue OR Redshift OR \"S3\" OR EMR OR Athena) AND (Python OR PySpark) AND (Airflow OR Snowflake OR ETL)",
+        "representative_employers": ["Amazon / AWS (sponsor)", "Capital One (Workday, sponsor context)", "Comcast", "Disney/Hulu", "Bloomberg", "Bristol Myers Squibb"],
+        "likely_ats_platforms": ["Greenhouse", "Workday", "iCIMS (enterprise)"],
+        "comp_band": "$114.5K (25th) - $137.5K (75th) base, top ~$162K, avg ~$129.7K (ZipRecruiter, Apr 2026: https://www.ziprecruiter.com/Salaries/Aws-Data-Engineer-Salary) -- generic band; at Amazon TC $143K (L4) - $258K (L6), median ~$216K (Levels.fyi: https://www.levels.fyi/companies/amazon/salaries/data-engineer/locations/united-states)."
+      },
+      {
+        "title": "Big Data Engineer",
+        "tier": "BEST_FIT",
+        "fit_score": 86,
+        "seniority": "Mid",
+        "rationale": "Distributed/large-scale processing is a resume strength: Spark/PySpark on 100GB+/multi-hundred-GB daily volumes with partitioning/incremental loads, Kafka+CDC streaming, Flink stateful streaming, Trino/Presto federated query. Core 'big data' terms all present without edits. Minor (non-blocking) note: no Hadoop/Hive/MapReduce in the confirmed stack -- fine for modern Spark-centric 'Big Data Engineer' reqs, a small gap only for legacy Hadoop-ecosystem shops. As-is.",
+        "search_keywords": "(\"Big Data Engineer\" OR \"Data Engineer\") AND (Spark OR PySpark) AND (Kafka OR streaming OR Flink OR \"distributed\") AND (AWS OR Snowflake OR Iceberg OR \"data lake\")",
+        "representative_employers": ["Walmart Global Tech (sponsor)", "Comcast", "Verizon", "Visa", "PayPal", "Capital One"],
+        "likely_ats_platforms": ["Workday", "Greenhouse", "iCIMS"],
+        "comp_band": "$131K-$151K national, seniors/staff >$200K; avg ~$144K, top ~$228K (KORE1 Big Data Engineer Salary Guide 2026: https://www.kore1.com/big-data-engineer-salary-guide/ ; Glassdoor: https://www.glassdoor.com/Salaries/big-data-engineer-salary-SRCH_KO0,17.htm)."
+      }
+    ],
+    "SMALL_TWEAKS": [
+      {
+        "title": "Azure Data Engineer",
+        "tier": "SMALL_TWEAKS",
+        "fit_score": 82,
+        "seniority": "Mid",
+        "rationale": "Genuine Azure evidence at Cigna: Azure Data Factory + Azure Data Lake + Databricks + Delta Lake landing HIPAA-aligned data. Real, defensible -- but the resume leads AWS-first and buries Azure in 'Working Knowledge', so Azure-branded reqs under-rank it. This is ALSO the highest-value sponsorship lane: Azure DE demand concentrates in IT-services/consulting (Fractal, Deloitte, DXC, Cognizant, Optum) that are heavy H-1B sponsors AND value the AWS/cloud cert. Truthful surfacing edits, no fabrication (do NOT add Synapse -- not in the confirmed stack).",
+        "search_keywords": "(\"Azure Data Engineer\") AND (\"Azure Data Factory\" OR ADF OR \"Azure Data Lake\" OR ADLS OR Databricks) AND (PySpark OR \"Delta Lake\" OR Spark) AND (SQL OR Snowflake OR ETL)",
+        "representative_employers": ["Fractal Analytics (Workday, sponsor)", "Deloitte", "DXC Technology", "Cognizant", "Accenture", "Optum / UnitedHealth Group"],
+        "likely_ats_platforms": ["Workday", "iCIMS", "Oracle/Taleo", "SuccessFactors"],
+        "comp_band": "$114K-$177K base range (ZipRecruiter Azure Data Engineer, 2026: https://www.ziprecruiter.com/Jobs/Azure-Data-Engineer ; avg ~$114K-$171K https://www.knowledgehut.com/blog/cloud-computing/azure-data-engineer-salary). NYC skews to the upper end.",
+        "resume_tweaks": [
+          "Professional Summary: add Azure to the headline cloud list, e.g. change 'Amazon Web Services (AWS)' to 'Amazon Web Services (AWS) and Microsoft Azure (Azure Data Factory, Azure Data Lake)' so Azure reads as a first-class cloud, not an afterthought. (Evidence: Cigna bullet 1.)",
+          "Skills: promote 'Microsoft Azure (Azure Data Factory, Azure Data Lake)' from the 'Working Knowledge' line into 'Core Competencies' (keep AWS there too). Truthful -- it is real Cigna hands-on work.",
+          "Cigna bullet 1: lead with the Azure stack (already does) and add the acronym pair 'Azure Data Factory (ADF)' and 'Azure Data Lake Storage (ADLS)' on first mention for Azure-req keyword matching. No new tools.",
+          "Do NOT add Azure Synapse, Azure Fabric, or Azure DevOps pipelines -- not in the confirmed stack; would be a fabrication and an interview crumble risk."
+        ]
+      },
+      {
+        "title": "Analytics Engineer",
+        "tier": "SMALL_TWEAKS",
+        "fit_score": 80,
+        "seniority": "Mid",
+        "rationale": "Strong analytics-engineering signature already present: dbt (used at Capital One), Snowflake, star-schema/Kimball/data-marts + 3NF modeling, semantic/metrics layer (familiar), reverse ETL (Hightouch/Census), Power BI + KPI reporting powering 15+ dashboards. The live AE-flavored senior-DE postings (Jellyfish, Plume: dbt + Airflow + Snowflake) confirm the fit. Gap is emphasis, not evidence: dbt sits in 'Working Knowledge' while it is THE core AE tool, so it must be elevated. Broadens the funnel at comparable comp.",
+        "search_keywords": "(\"Analytics Engineer\") AND (dbt OR \"data build tool\") AND (Snowflake OR BigQuery OR Redshift) AND (SQL AND (\"dimensional modeling\" OR \"data modeling\" OR \"data marts\"))",
+        "representative_employers": ["dbt Labs", "Spotify", "HubSpot", "Warby Parker", "Jellyfish (Ashby)", "Plume (Lever)"],
+        "likely_ats_platforms": ["Greenhouse", "Ashby", "Lever", "Workday"],
+        "comp_band": "Posted band $125K (25th) - $195K (75th), median base ~$158K (analyticsengineering.com / recruitingfromscratch 1.9M postings: https://www.recruitingfromscratch.com/blog/analytics-engineer-salary-in-2026-real-data-from-1-9-million-job-postings ; Glassdoor avg ~$154.6K https://www.kore1.com/how-to-hire-analytics-engineer-2026/).",
+        "resume_tweaks": [
+          "Skills: promote 'dbt (data build tool)' from 'Working Knowledge' into 'Core Competencies' -- it is used in the current Capital One pipeline stack (bullet 1), so this is truthful.",
+          "Professional Summary: add an analytics-engineering clause, e.g. '...building in-warehouse transformations (dbt), dimensional models, and BI-ready data marts...' alongside the existing pipeline framing. Evidence: Capital One bullet 5, Wipro bullet 4.",
+          "Reorder emphasis: surface the star-schema/data-marts + BI-dashboard bullet (Capital One bullet 5) and the KPI/dimensional-model bullet (Wipro bullet 4) so modeling + BI enablement read early.",
+          "Optional keyword add (truthful): 'analytics engineering' phrasing in the summary; keep semantic/metrics-layer in the Familiar tier (do not over-elevate)."
+        ]
+      },
+      {
+        "title": "ETL Data Engineer / ETL Developer",
+        "tier": "SMALL_TWEAKS",
+        "fit_score": 78,
+        "seniority": "Mid",
+        "rationale": "ETL/ELT is a deep resume strength (present at all four roles) plus PL/SQL, enterprise data warehouse, indexing/query-plan tuning, reconciliation/validation checks -- an easy-to-over-qualified fit for modern 'ETL Data Engineer' reqs, and a reliable sponsorship lane (finance/insurance/health enterprises). Tweaks needed only because classic 'ETL Developer' reqs often name legacy tools (Informatica/SSIS/Talend) the candidate does NOT have -- so surface the tool-agnostic ETL + DWH depth and target modern/enterprise-cloud ETL reqs, not pure legacy-tool shops.",
+        "search_keywords": "(\"ETL Developer\" OR \"ETL Data Engineer\" OR \"Data Engineer\") AND (ETL OR ELT) AND (SQL OR \"PL/SQL\") AND (Airflow OR \"data warehouse\" OR Snowflake OR Redshift) NOT (Informatica OR SSIS OR Talend)",
+        "representative_employers": ["Fidelity Investments (sponsor)", "JPMorgan Chase", "Bank of America", "Optum / Cigna", "American Family Insurance"],
+        "likely_ats_platforms": ["Workday", "iCIMS", "Oracle/Taleo"],
+        "comp_band": "Aligns to the mid-DE band $132K-$190K national (recruitingfromscratch: https://www.recruitingfromscratch.com/blog/data-engineer-salary-in-2026-real-data-from-200k-job-postings); enterprise ETL roles typically sit at the $115K-$160K (25th-median) NYC band (ZipRecruiter DE NYC: https://www.ziprecruiter.com/Salaries/Data-Engineer-Salary-in-New-York-City,NY).",
+        "resume_tweaks": [
+          "Summary: add a tool-agnostic ETL clause, e.g. 'designing ETL/ELT workflows across relational, API, and streaming sources into cloud data warehouses' -- reinforces the ETL-developer keyword without naming tools the candidate lacks.",
+          "Skills: ensure 'PL/SQL', 'enterprise data warehouse (DWH)', 'data validation / reconciliation' read in a scannable line for enterprise ETL keyword matching (already present -- confirm not buried).",
+          "If a specific req names Informatica/SSIS/Talend and the candidate has NOT used them, do not apply / do not add them -- route those to a different target. No fabrication."
+        ]
+      }
+    ],
+    "BRIDGE": [
+      {
+        "title": "Senior Data Engineer",
+        "tier": "BRIDGE",
+        "fit_score": 68,
+        "seniority": "Senior (5+ yrs building scalable platforms; on-call platform/data-accuracy ownership) -- ONE level above current honest read",
+        "rationale": "Keyword coverage is there, but seniority is not yet: the candidate is ~3 yrs DE-titled / ~5 combined, QA seniority axis is mid-aligned, and the recruiter explicitly routed to mid (SHORTLIST, not senior). Live Senior reqs (Checkr 5+, Alpaca 5+ with >100M events/day low-latency ownership, Anthropic 8+) expect platform-design leadership and on-call accountability the resume honestly does not claim. Over-leveling here risks an interview the candidate cannot survive. Apply selectively ONLY where 'Senior' means 4-5 yrs + single-system ownership (smaller shops), not platform-lead.",
+        "search_keywords": "(\"Senior Data Engineer\") AND (Python OR PySpark) AND (Spark AND Kafka) AND (AWS OR Snowflake OR Databricks) AND (\"data pipelines\" OR streaming)",
+        "representative_employers": ["Checkr (Greenhouse)", "Alpaca (Greenhouse)", "smaller Series B/C scale-ups where 'Senior' = 4-5 yrs"],
+        "likely_ats_platforms": ["Greenhouse", "Workday", "Ashby"],
+        "comp_band": "$160K-$215K base general market, realistic mid-band $178K-$200K (KORE1 Senior DE Salary Guide 2026: https://www.kore1.com/senior-data-engineer-salary-guide/); top-tier posted $185K-$218K (Checkr SF: https://job-boards.greenhouse.io/checkr/jobs/7650448).",
+        "gap": "Needs ~1-2 more years of DE-titled tenure AND resume-visible platform-scale/ownership evidence to level up honestly: absolute-scale numbers (events/day, # pipelines/DAGs/tables owned), on-call/reliability ownership (not just contribution), and a design-leadership bullet. These are additive facts only the candidate can confirm -- do not reframe existing usage/contribution bullets into ownership (QA blocked exactly that on the Trino/IaC lines). Closes with either real tenure/scope confirmation or 6-12 months more platform-ownership work."
+      },
+      {
+        "title": "GCP Data Engineer",
+        "tier": "BRIDGE",
+        "fit_score": 62,
+        "seniority": "Mid",
+        "rationale": "SQL/Python/Spark/Airflow/modeling transfer cleanly and BigQuery is in the confirmed 'Working Knowledge' tier, but GCP is the candidate's weakest cloud (no primary hands-on GCP role). GCP-branded reqs want native-service depth (Dataflow, Dataproc, Composer, Pub/Sub, BigQuery) that the resume can only partially map (Airflow~Composer, Spark~Dataproc, Kafka~Pub/Sub) -- naming those GCP services would be a stretch, not a truthful tweak, so this is a bridge not a small-tweak.",
+        "search_keywords": "((\"GCP Data Engineer\") OR (\"Google Cloud\" AND \"Data Engineer\")) AND (BigQuery OR Dataflow OR Dataproc OR Composer OR \"Pub/Sub\") AND (Python OR PySpark OR SQL)",
+        "representative_employers": ["Google (sponsor)", "Spotify", "PayPal", "Wayfair", "Target"],
+        "likely_ats_platforms": ["Greenhouse", "Workday"],
+        "comp_band": "Comparable to core DE, ~$132K-$190K national posted (recruitingfromscratch: https://www.recruitingfromscratch.com/blog/data-engineer-salary-in-2026-real-data-from-200k-job-postings); Google DE TC $171K-$358K+ (Levels.fyi, market_profile).",
+        "gap": "Needs genuine hands-on GCP-native service exposure (BigQuery beyond working tier, Dataflow/Dataproc/Cloud Composer) or a GCP cert (Google Professional Data Engineer) before GCP-branded reqs rank the resume. Closes with a short GCP project or cert -- do NOT rename AWS/Airflow work as GCP services."
+      },
+      {
+        "title": "Data Platform Engineer / Data Infrastructure Engineer",
+        "tier": "BRIDGE",
+        "fit_score": 58,
+        "seniority": "Mid-Senior",
+        "rationale": "Adjacent and aspirational: the candidate has real IaC (Terraform/CloudFormation, Familiar tier), Kubernetes/Helm/Docker, and CI/CD exposure, but these are honestly framed as CONTRIBUTION/familiar -- not the platform-BUILD ownership these reqs demand (owning Terraform modules, K8s operators, self-serve platform tooling, platform SLAs). QA specifically scoped the K8s/IaC and Trino bullets to contribution/usage to avoid an ownership overclaim, so promoting them into platform-ownership would break in interview.",
+        "search_keywords": "(\"Data Platform Engineer\" OR \"Data Infrastructure Engineer\") AND (Kubernetes OR Terraform OR \"infrastructure as code\") AND (Spark OR Airflow OR Kafka) AND (AWS OR GCP OR Snowflake)",
+        "representative_employers": ["Databricks", "Confluent", "Datadog", "Netflix", "Snowflake"],
+        "likely_ats_platforms": ["Greenhouse", "Ashby", "Lever"],
+        "comp_band": "$126K (25th) - $196K (75th) base, avg ~$156K, top ~$239K (Glassdoor/ZipRecruiter Data Platform Engineer 2026: https://www.glassdoor.com/Salaries/data-platform-engineer-salary-SRCH_KO0,22.htm ; https://www.ziprecruiter.com/Salaries/Data-Platform-Engineer-Salary).",
+        "gap": "Needs demonstrable platform-BUILD ownership: owning IaC modules end-to-end, running Kubernetes-based data infra, building internal self-serve tooling / platform reliability SLAs. The candidate's current evidence is contribution-tier by design (QA-verified), so closing this is real upskilling/scope-expansion, not a resume edit."
+      }
+    ],
+    "DO_NOT_TARGET_AS_IS": [
+      {"title": "Lead / Staff / Principal Data Engineer", "reason": "8-10+ yrs, roadmap ownership, architecture-across-distributed-systems + mentoring (e.g. Capital One Lead posting). Two-plus levels above the mid honest read; QA seniority aligned=mid; over-leveling wastes applications and fails interviews."},
+      {"title": "Data Engineer / Backend Engineer (hybrid SWE)", "reason": "Requires production backend software engineering (services/APIs, system design, CS-fundamentals interviews). Candidate is data-pipeline-centric, not a backend SWE; would need substantial software-engineering evidence to be truthful."}
+    ]
+  },
+  "summary": "Strongest path: fire immediately at the four BEST_FIT titles -- core mid Data Engineer, Data Engineer (Python, Spark), AWS Data Engineer, and Big Data Engineer -- where the optimized resume already covers ~98.5% of the weighted keyword profile at aligned mid seniority (QA 95.9/100, keyword 29.55/30), targeting the ~$132K-$190K posted band. Then open two high-leverage adjacent funnels with tiny truthful edits: Azure Data Engineer (elevate the real Cigna ADF/ADLS/Databricks work -- this also unlocks the consulting/services cluster that is the candidate's most reliable H-1B-sponsorship lane) and Analytics Engineer (promote dbt to core + foreground modeling/BI). Hold Senior/Lead/Staff, GCP-native, and Data Platform/Infra as bridges -- reachable only with more tenure, GCP depth, or platform-ownership evidence, and NOT via reframing (QA already blocked ownership overclaims). Operationally: prioritize Greenhouse + Workday, keep strict legacy-ATS rules active for the sponsorship cluster (iCIMS/Oracle/SuccessFactors), pre-screen every employer for H-1B history, and use the ~2-year STEM-OPT runway (through ~2028) to land at an E-Verify sponsor."
+}

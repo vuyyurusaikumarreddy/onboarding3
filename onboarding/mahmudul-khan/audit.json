@@ -1,0 +1,387 @@
+{
+  "audit_of": "clients/Mahmudul/f79bfa33_Mahmudul_Khan_Rezz1.pdf",
+  "target_title": "Software Engineer",
+  "audited_on": "2026-08-01",
+  "market_profile_ref": "onboarding/mahmudul-khan/market_profile.json",
+  "standards_ref": "knowledge/ats_standards.json (v2)",
+  "pdf_text_extraction": "SUCCESS - PDF is text-selectable; full content extracted verbatim, no OCR/guessing required.",
+
+  "before_score": 65.3,
+  "before_score_unrounded": 65.26,
+  "grade_band": "needs_work (>=65); below pass_threshold 85",
+
+  "axis_breakdown": {
+    "keyword_coverage": {
+      "earned": 16.07,
+      "max": 30,
+      "formula": "sum(weight of matched terms) / sum(weight of ALL 39 terms = 49) x 30. Exact = full weight, accepted_synonym = half weight.",
+      "total_possible_weight": 49,
+      "earned_weight": 26.25,
+      "computation": "26.25 / 49 x 30 = 16.07",
+      "must_have_detail": {
+        "possible_weight": 28,
+        "earned_weight": 14,
+        "exact_full_credit": [
+          "Python (2) - 'Python' in skills",
+          "Bachelor's degree in Computer Science (2) - 'B.S., Computer Science and Engineering' (degree is unambiguously a CS bachelor's; concept met exactly)",
+          "Java (2) - 'Java/Spring', 'Java 8 to Java 21'",
+          "Agile (2) - 'Agile delivery'",
+          "CI/CD (2) - 'full CI/CD automation', 'GitLab CI/CD'"
+        ],
+        "synonym_half_credit": [
+          "Cloud computing (2->1) - synonym 'cloud-native infrastructure' / 'cloud infrastructure'; exact 'cloud computing' absent",
+          "Collaboration / cross-functional (2->1) - synonym via 'driving cross-team issue resolution'; exact 'cross-functional'/'collaborate' absent",
+          "REST APIs (2->1) - synonym 'RESTful APIs' / 'RESTful microservices'; exact 'REST APIs' absent",
+          "Git (2->1) - synonym 'GitLab CI/CD'; standalone 'Git' / 'version control' absent"
+        ],
+        "missing_zero_credit": [
+          "SQL (2->0) - standalone 'SQL' and synonyms (Structured Query Language / PL/SQL) absent; only PostgreSQL/MySQL/MSSQL tokens present [evidence-backed]",
+          "JavaScript (2->0) - 'JS'/'ECMAScript'/'JavaScript' absent; only TypeScript/React/Node present [evidence-backed]",
+          "Amazon Web Services (AWS) (2->0) - resume uses Microsoft Azure, not AWS [market-recommended - cannot fabricate]",
+          "Data structures (2->0) - term and 'DSA' absent [market-recommended/evidence-weak]",
+          "Algorithms (2->0) - term absent [market-recommended/evidence-weak]"
+        ]
+      },
+      "nice_to_have_detail": {
+        "possible_weight": 17,
+        "earned_weight": 10.5,
+        "exact_full_credit": [
+          "System design (1) - 'distributed system design', 'Architected', 'Designed scalable ... infrastructure'",
+          "TypeScript (1) - 'TypeScript (Angular, React)'",
+          "Microservices (1) - '12 microservices', '18 microservices', 'distributed microservices'",
+          "Distributed systems (1) - 'high-concurrency distributed systems'",
+          "PostgreSQL / relational databases (1) - 'PostgreSQL'",
+          "Docker (1) - 'Docker', 'Dockerized deployments'",
+          "React (1) - 'TypeScript (Angular, React)'",
+          "Node.js (1) - 'Node.js'",
+          "Testing / unit testing (1) - 'Testing & Observability: JUnit, WireMock ...', 'integration test suite'",
+          "Mentorship / technical leadership (1) - 'mentoring and guiding engineers', 'Effective technical lead and mentor'"
+        ],
+        "synonym_half_credit": [
+          "NoSQL (1->0.5) - synonym 'MongoDB' / 'Redis'; exact 'NoSQL' absent"
+        ],
+        "missing_zero_credit": [
+          "Linux (1->0) - absent [market-recommended; implied by AKS/Docker but unstated]",
+          "C++ (1->0) - absent [unverified]",
+          "Go (Golang) (1->0) - absent [unverified]",
+          "C (1->0) - absent [unverified]",
+          "Kubernetes (1->0) - token 'Kubernetes'/'K8s' absent; only 'AKS' present [evidence-backed - AKS is managed K8s]",
+          "Problem-solving / analytical skills (1->0) - terms absent; implied by 'reverse-engineering'/'issue resolution' [evidence-backed]"
+        ]
+      },
+      "emerging_detail": {
+        "possible_weight": 4,
+        "earned_weight": 1.75,
+        "exact_full_credit": [
+          "Machine learning (ML) (0.5) - 'Machine Learning Specialization'",
+          "Microsoft Azure (0.5) - 'Microsoft Azure', 'Azure (AKS, App Service)'",
+          "Spring Boot (0.5) - 'Spring Boot' repeatedly"
+        ],
+        "synonym_half_credit": [
+          "AI-assisted engineering tools (0.5->0.25) - synonym via 'RAG pipeline', 'agentic workflow', 'LLM fine-tuning'; exact term absent"
+        ],
+        "missing_zero_credit": [
+          "Google Cloud Platform (GCP) (0.5->0) - absent",
+          "Scala (0.5->0) - absent",
+          "CUDA / GPU programming (0.5->0) - absent",
+          "gRPC / OData (0.5->0) - absent (GraphQL present but is a different term)"
+        ]
+      },
+      "justification": "Content-rich Java/Azure fintech profile matches the language/framework/microservices/testing spine exactly, but leaves ~14 weight on the table: 5 must-haves score zero (SQL, JavaScript, AWS, Data structures, Algorithms) and 4 more score only half (Cloud, Collaboration, REST, Git). Largest single deduction bucket on the rubric."
+    },
+
+    "quantification": {
+      "earned": 4.69,
+      "max": 15,
+      "formula": "share of experience bullets BOTH action-led AND credibly quantified (number tied to a quantification_theme) x 15.",
+      "total_experience_bullets": 16,
+      "qualifying_bullets": 5,
+      "computation": "5 / 16 x 15 = 4.69",
+      "qualifying_list": [
+        "SWE: 'Cut high-concurrency API latency by 30% ...' (latency %)",
+        "SWE: 'Delivered 20+ RESTful APIs across 12 microservices ...' (scope)",
+        "Associate: 'Migrated 5 core banking applications ... with zero production incidents ...' (scope + quality)",
+        "Associate: '... eliminating partial failures across 3+ downstream systems ...' (scope)",
+        "Associate: 'Standardized error handling across 18 microservices ...' (scope)"
+      ],
+      "non_qualifying_note": "Current Senior Software Engineer role (6 bullets, top of resume) is 0/6 quantified - all duty/architecture statements with no metric. GHD intern bullet and several mid-role bullets ('Engineered a comprehensive integration test suite', 'Designed a lightweight API-key system', 'Mentored engineering interns') carry no number.",
+      "justification": "Only 31% of bullets pair a strong verb with a credible metric; the entire senior/lead section - the most senior evidence - has zero quantification along latency/throughput/scale/uptime/cost themes."
+    },
+
+    "seniority_alignment": {
+      "earned": 10,
+      "max": 10,
+      "verdict": "aligned",
+      "justification": "Target 'Software Engineer' is a generic family whose title_variants explicitly span SWE I -> Senior -> Staff -> Principal. Candidate shows ~4 yrs FT (Jul 2022 - present) + 2021 internship, a real Associate->SWE->Senior progression, and IC scope (architect/build/own) plus mentoring - which matches the SWE-II/Senior band (market band: 4-5+ yrs = Senior). No 1-2 level gap, so aligned = 10.",
+      "caveat": "Self-labeling as 'Senior Software Engineer' + 'Expert' + 'technical lead' (Senior title held only since Jul 2025, ~1 yr) risks a title-noun mismatch on strict-tier exact-title matching (Workday/iCIMS/Oracle/SF) for plain/entry/I/II reqs, and could read as over-positioned for New-Grad/Associate postings. Captured as low finding F-09; does not move the axis for a generic SWE target."
+    },
+
+    "ats_formatting_generic": {
+      "earned": 11,
+      "max": 15,
+      "start": 15,
+      "deductions": [
+        "-2 medium (F-10): Education section carries NO month+year dates - 'University at Buffalo / B.S., Computer Science and Engineering' and the DeepLearning.AI credential are undated, violating 'every date shows month + year (no bare years)'.",
+        "-2 medium (F-11): Multiple role-critical acronyms not spelled out on first use (CI/CD, REST, API, AKS, RAG, LLM, OAuth2, KYC/AML), violating the acronym spell-out baseline."
+      ],
+      "clean_on": "single-column layout; contact (name/email/phone/LinkedIn/city-state) in body not header/footer; standard headers (PROFESSIONAL SUMMARY / EXPERIENCE / EDUCATION / TECHNICAL SKILLS); reverse-chronological; consistent Mon YYYY style on all four roles; no visible images/icons/skill-bars/photos; text-selectable.",
+      "note": "PDF-vs-DOCX not charged here (text-selectable PDF is 'acceptable' per baseline) - routed once to per-platform strict-tier finding F-12 to avoid double-count."
+    },
+
+    "ats_formatting_per_platform": {
+      "earned": 7.5,
+      "max": 10,
+      "start": 10,
+      "pooling_rule": "Each distinct defect deducts ONCE from the pooled 10, regardless of how many platforms it touches.",
+      "deductions": [
+        "-1 medium (F-12): Submitted as PDF; strict tier (Workday, iCIMS, Oracle/Taleo, SuccessFactors) prefer DOCX. Text-selectable single-column PDF keeps this medium, not critical.",
+        "-1 medium (F-13): Left-aligned job title with right-aligned date on the SAME line - Workday's linear parser merges/misplaces these; also a table-risk for Lever if the alignment is table-based (would zero out extraction).",
+        "-0.5 low (F-14): No work-authorization / screening-credential signal - SmartRecruiters/iCIMS/Oracle gate via knockout questions (e.g., sponsorship). Not a parse defect but a screening-consistency flag."
+      ],
+      "not_recharged": "Bare-acronym + missing-exact-term issues affect iCIMS Copilot / Lever search / Workday HiredScore, but the acronym facet is charged once in generic (F-11) and the exact-vs-synonym keyword facet is charged once in keyword_coverage - not double-counted here."
+    },
+
+    "structure": {
+      "earned": 9,
+      "max": 10,
+      "start": 10,
+      "required_sections_present": "Professional Summary (yes), Work Experience (yes), Skills (yes), Education (yes). No -3 penalties.",
+      "deductions": [
+        "-1 (F-15): Education/credential organization gap - the DeepLearning.AI/Stanford Online 'Machine Learning Specialization' (a MOOC certificate) is folded under EDUCATION with no completion date and no distinct Certifications section, and the UB degree line has no graduation/status. (The pure date-format facet is charged in generic F-10; this -1 is the section-completeness/organization facet.)"
+      ],
+      "clean_on": "all four required sections present; skills grouped by category (Languages & Frameworks / Cloud & DevOps / Databases & Middleware / Testing & Observability / AI & ML); reverse-chronological; 1 page."
+    },
+
+    "best_practices": {
+      "earned": 7,
+      "max": 10,
+      "start": 10,
+      "deductions": [
+        "-1 (F-16): Inconsistent tense in the current role - mixes past ('Stepped into', 'Developed', 'Architected', 'Designed') with present ('Leading') for the same ongoing Senior role.",
+        "-1 (F-17): Weak/duty-style lead bullet - 'Stepped into a lead role for Digital and Business Banking which includes translating business requirements ...' is a responsibility list, not an achievement.",
+        "-1 (F-18): Typo - double period in 'enabling them to successfully ship critical banking modules..'"
+      ],
+      "clean_on": "no first-person pronouns; mostly strong action verbs; professional email + LinkedIn present; no graphics/skill-bars; 1 page; strong top-third (targeted summary sits first).",
+      "note": "No high-severity (-2) best-practice violation found (no first-person, no passive-voice-throughout, no unexplained professional gap, top-third is strong)."
+    }
+  },
+
+  "rubric_scores_flat": {
+    "keyword_coverage": 16.07,
+    "quantification": 4.69,
+    "seniority_alignment": 10,
+    "ats_formatting_generic": 11,
+    "ats_formatting_per_platform": 7.5,
+    "structure": 9,
+    "best_practices": 7,
+    "total": 65.26
+  },
+
+  "findings": [
+    {
+      "id": "F-01",
+      "axis": "keyword_coverage",
+      "severity": "high",
+      "platform_scope": "generic (hits iCIMS Copilot, Lever search, Workday HiredScore, SuccessFactors profile search exact-term matching)",
+      "evidence_class": "evidence-backed",
+      "description": "Must-have 'SQL' (weight 2, freq 8/13) scores zero: standalone 'SQL' and accepted synonyms (Structured Query Language, PL/SQL, advanced SQL, relational queries) are all absent. Word-boundary parsers do NOT extract 'SQL' out of 'PostgreSQL'/'MySQL'/'MSSQL'.",
+      "evidence": "Skills line: 'Databases & Middleware: PostgreSQL, MySQL, MSSQL, MongoDB, Redis, IBM MQ, GraphQL' - no standalone 'SQL'."
+    },
+    {
+      "id": "F-02",
+      "axis": "keyword_coverage",
+      "severity": "high",
+      "platform_scope": "generic (iCIMS Copilot 'JS'!='JavaScript', Lever no-expansion, Workday HiredScore)",
+      "evidence_class": "evidence-backed",
+      "description": "Must-have 'JavaScript' (weight 2, freq 7/13) scores zero: 'JavaScript'/'JS'/'ECMAScript' never appear, even though TypeScript, React, and Node.js strongly imply JS proficiency. Strict parsers do not infer 'JavaScript' from 'TypeScript'.",
+      "evidence": "'Languages & Frameworks: Java (...), TypeScript (Angular, React), Python, Node.js' - no 'JavaScript'."
+    },
+    {
+      "id": "F-03",
+      "axis": "keyword_coverage",
+      "severity": "high",
+      "platform_scope": "generic",
+      "evidence_class": "market-recommended",
+      "description": "Must-have 'Amazon Web Services (AWS)' (weight 2, freq 7/13) scores zero. Candidate's entire cloud footprint is Microsoft Azure - AWS is NOT evidenced anywhere and must not be fabricated. Real coverage gap against AWS-requiring postings; candidate must confirm any actual AWS exposure.",
+      "evidence": "'Cloud & DevOps: Azure (AKS, App Service), Azure DevOps, GitLab CI/CD ...'; summary 'cloud-native infrastructure delivery on Microsoft Azure'. No AWS."
+    },
+    {
+      "id": "F-04",
+      "axis": "keyword_coverage",
+      "severity": "high",
+      "platform_scope": "generic (scorecard/keyword screens; DSA-testing screens for early-career-adjacent reqs)",
+      "evidence_class": "market-recommended",
+      "description": "Must-haves 'Data structures' (weight 2, freq 7/13) and 'Algorithms' (weight 2, freq 7/13) both score zero - neither term nor 'DSA' appears. Foundational and implied by distributed-systems work, but never stated; needs candidate confirmation before surfacing.",
+      "evidence": "No 'data structures', 'algorithms', or 'DSA' anywhere in skills or bullets."
+    },
+    {
+      "id": "F-05",
+      "axis": "keyword_coverage",
+      "severity": "medium",
+      "platform_scope": "generic",
+      "evidence_class": "evidence-backed",
+      "description": "Four weighted terms earn only HALF credit because the resume uses a synonym rather than the exact posting phrasing: Git (only 'GitLab', -1), Cloud computing (only 'cloud-native/cloud infrastructure', -1), REST APIs (only 'RESTful APIs', -1), Collaboration/cross-functional (only 'cross-team', -1). All four are evidence-backed and safe to phrase exactly.",
+      "evidence": "'GitLab CI/CD'; 'cloud-native infrastructure delivery'; 'Delivered 20+ RESTful APIs'; 'driving cross-team issue resolution'."
+    },
+    {
+      "id": "F-06",
+      "axis": "keyword_coverage",
+      "severity": "medium",
+      "platform_scope": "generic",
+      "evidence_class": "mixed",
+      "description": "Nice-to-have/emerging exact terms absent: Kubernetes/K8s (only 'AKS' present - evidence-backed, AKS is managed K8s), plus Linux (evidence-weak), C++ / Go / C / Scala / GCP / gRPC/OData (unverified). NoSQL earns half via 'MongoDB'. Collectively depresses coverage; only the evidence-backed ones (Kubernetes) are safe to surface.",
+      "evidence": "'Azure (AKS, App Service)' but no 'Kubernetes'/'K8s'; 'MongoDB, Redis' but no 'NoSQL'; no Linux/C++/Go/C/Scala/GCP."
+    },
+    {
+      "id": "F-07",
+      "axis": "quantification",
+      "severity": "high",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Current Senior Software Engineer role is 0/6 quantified - the most senior, top-of-resume evidence carries no latency/throughput/scale/uptime/cost/team-size metric, undercutting the 'Senior' + 'Proven track record of cutting latency' claims. Overall only 5/16 bullets qualify.",
+      "evidence": "Senior bullets: 'Stepped into a lead role ...', 'Developed a RegTech RAG pipeline ...', 'Leading the core digital transformation initiative ...', 'Architected and scaled Financial Data Exchange (FDX) APIs ...', 'Designed scalable cloud infrastructure ...', 'Architected OAuth2 authentication ...' - none carry a number."
+    },
+    {
+      "id": "F-08",
+      "axis": "quantification",
+      "severity": "medium",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Several mid/junior bullets are action-led but unquantified (vague scale words instead of numbers): integration test suite, circuit breaker, API-key system, intern mentoring, GHD intern module.",
+      "evidence": "'Engineered a comprehensive integration test suite ...'; 'Designed a 3-state ... circuit breaker ... reducing recovery time' (no number); 'Mentored engineering interns ...' (count unstated); GHD: 'Built software modules ...' (no metric)."
+    },
+    {
+      "id": "F-09",
+      "axis": "seniority_alignment",
+      "severity": "low",
+      "platform_scope": "Workday, iCIMS, Oracle, SuccessFactors (strict-tier exact title-noun matching)",
+      "evidence_class": "n/a",
+      "description": "Resume leads with the level noun 'Senior Software Engineer' + 'Expert' + 'technical lead' (Senior title held only ~1 yr). For plain/entry/I/II 'Software Engineer' reqs on strict-tier ATS that match the exact level noun, this diverges and can read as over-positioned. Does not move the aligned verdict for the generic SWE target; informational for application targeting.",
+      "evidence": "Summary: 'Senior Software Engineer with 4+ years ...'; 'Expert in Java/Spring ...'; 'Effective technical lead and mentor'."
+    },
+    {
+      "id": "F-10",
+      "axis": "ats_formatting_generic",
+      "severity": "medium",
+      "platform_scope": "generic (acute on Oracle/Taleo + SuccessFactors chronological builders)",
+      "evidence_class": "n/a",
+      "description": "Education section has NO dates - violates the baseline requirement that every date show month + year. Strict chronological-builder parsers (Oracle/Taleo, SuccessFactors) flag or mis-populate undated education; reviewers cannot tell if the degree is completed or in progress.",
+      "evidence": "'University at Buffalo | Buffalo, NY | B.S., Computer Science and Engineering' - no date; 'DeepLearning.AI / Stanford Online | Machine Learning Specialization ...' - no date."
+    },
+    {
+      "id": "F-11",
+      "axis": "ats_formatting_generic",
+      "severity": "medium",
+      "platform_scope": "generic (keyword-search platforms: iCIMS Copilot, Lever, SuccessFactors)",
+      "evidence_class": "n/a",
+      "description": "Role-critical acronyms are not spelled out on first use, contrary to the baseline 'full term + acronym' rule. Because several parsers/search indexes do not expand acronyms, this compounds the keyword gaps.",
+      "evidence": "'CI/CD', 'RESTful APIs'/'REST', 'API', 'AKS', 'RAG pipeline', 'LLM fine-tuning', 'OAuth2', 'KYC, AML' all appear without their expanded form. (FDX and single sign-on ARE spelled out - good.)"
+    },
+    {
+      "id": "F-12",
+      "axis": "ats_formatting_per_platform",
+      "severity": "medium",
+      "platform_scope": "Workday, iCIMS, Oracle, SuccessFactors (pooled once)",
+      "evidence_class": "n/a",
+      "description": "Submitted as PDF; all four strict-tier parsers prefer DOCX (Oracle/Taleo is the oldest/strictest; iCIMS historically weakest PDF engine). The PDF is text-selectable and single-column so it is parseable, but DOCX would extract more cleanly and is the canonical submitted format.",
+      "evidence": "Source artifact is f79bfa33_Mahmudul_Khan_Rezz1.pdf (a formatted/design-style single-page PDF)."
+    },
+    {
+      "id": "F-13",
+      "axis": "ats_formatting_per_platform",
+      "severity": "medium",
+      "platform_scope": "Workday primary; Lever table-risk (pooled once)",
+      "evidence_class": "n/a",
+      "description": "Job title is left-aligned with its date right-aligned on the SAME line (and company left / city right). Workday reads a linear text stream and merges/misplaces same-line split-alignment dates, corrupting the work-history dates HiredScore grades on. If the alignment is implemented via a table, Lever extraction can drop the affected content entirely.",
+      "evidence": "'Senior Software Engineer' (left) / 'July 2025 - Present' (right); 'M&T Bank' (left) / 'Buffalo, NY' (right); same pattern on every role."
+    },
+    {
+      "id": "F-14",
+      "axis": "ats_formatting_per_platform",
+      "severity": "low",
+      "platform_scope": "SmartRecruiters, iCIMS, Oracle (knockout screening)",
+      "evidence_class": "n/a",
+      "description": "No work-authorization / visa-sponsorship signal on the resume. These platforms gate applications with knockout questions (Oracle Principal SWE: 'sponsorship not available'). Not a parse defect and not resume-fixable per se, but the operator's application answers must stay consistent - hence the candidate question.",
+      "evidence": "Resume contains no work-authorization statement; US-based signals only (Buffalo NY, University at Buffalo, M&T Bank)."
+    },
+    {
+      "id": "F-15",
+      "axis": "structure",
+      "severity": "low",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Education/credential organization gap: a MOOC certificate (DeepLearning.AI/Stanford Online ML Specialization) is placed inside EDUCATION with no completion date and no distinct Certifications section, blurring formal-degree vs. online-course credential.",
+      "evidence": "EDUCATION block lists the UB degree and the ML Specialization under one header; no 'Certifications' section though a certificate-bearing credential exists."
+    },
+    {
+      "id": "F-16",
+      "axis": "best_practices",
+      "severity": "low",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Tense inconsistency within the current (present) Senior role - mixes past and present tense across its own bullets. Best practice: current role in consistent present tense, past roles in past tense.",
+      "evidence": "Same role mixes 'Stepped into ...', 'Developed ...', 'Architected ...' (past) with 'Leading the core digital transformation initiative ...' (present)."
+    },
+    {
+      "id": "F-17",
+      "axis": "best_practices",
+      "severity": "low",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Lead-off bullet of the top role is a duty/responsibility list rather than an achievement, weakening the six-second-skim top-third (matters most on Ashby/Lever where reviewers see the file as-is).",
+      "evidence": "'Stepped into a lead role for Digital and Business Banking which includes translating business requirements into scalable designs, driving cross-team issue resolution, and mentoring and guiding engineers to ensure delivery success.'"
+    },
+    {
+      "id": "F-18",
+      "axis": "best_practices",
+      "severity": "low",
+      "platform_scope": "generic",
+      "evidence_class": "n/a",
+      "description": "Typo: double period at the end of a bullet.",
+      "evidence": "'... enabling them to successfully ship critical banking modules..' (two periods)."
+    }
+  ],
+
+  "findings_by_severity": {
+    "blocking": 0,
+    "high": 5,
+    "medium": 7,
+    "low": 6,
+    "total": 18
+  },
+
+  "candidate_questions": [
+    "AWS: The resume shows Microsoft Azure only. Do you have any hands-on AWS experience we can truthfully add, or should we position Azure as the cloud strength and leave AWS out? (AWS is a must-have in 7/13 target postings.)",
+    "SQL: Do you write SQL directly (queries, joins, stored procedures, PL/SQL) beyond using PostgreSQL/MySQL/MSSQL? If yes, we can add 'SQL' explicitly (currently absent as a standalone term).",
+    "JavaScript: Do you have direct JavaScript experience (vanilla JS/ES) in addition to TypeScript/React/Node? Confirm so we can surface 'JavaScript' honestly.",
+    "Data Structures & Algorithms: Comfortable having 'data structures and algorithms' stated as a competency (relevant for coding-screen/DSA-tested reqs)? It is foundational but currently not written anywhere.",
+    "Kubernetes: Beyond Azure AKS, do you work with Kubernetes/K8s directly (kubectl, manifests, Helm)? We can then state 'Kubernetes (K8s)' explicitly.",
+    "Graduation date: What is the month + year (and completion status) of the B.S. in Computer Science & Engineering at University at Buffalo? Needed for ATS date completeness.",
+    "ML Specialization date: What is the completion month + year of the DeepLearning.AI/Stanford Online Machine Learning Specialization?",
+    "Senior role metrics (0/6 currently quantified): Can you provide numbers for the current role - e.g., FDX API throughput/latency, # of third-party aggregators integrated, Azure uptime %/cost savings, size/# of accounts in the Q2 platform migration, and # of engineers you mentor/lead?",
+    "Unquantified counts: How many engineering interns did you mentor? How many downstream dependencies did the WireMock suite simulate? Any measurable reliability/coverage gain from the integration suite or circuit breaker (e.g., recovery-time reduction %)?",
+    "Title confirmation: Is 'Senior Software Engineer' your official M&T title as of July 2025? Confirm so the 'Senior/lead' framing stays defensible for strict-tier exact-title matching.",
+    "Work authorization / sponsorship: What is your status? SmartRecruiters/iCIMS/Oracle applications gate on this via knockout questions and the answers must match the resume."
+  ],
+
+  "per_platform_summary": [
+    { "platform": "Workday", "status": "at-risk", "top_reason": "Same-line left-title / right-date alignment (F-13) can merge/misplace dates on the linear parser; PDF vs preferred DOCX (F-12); HiredScore infers skills from plain text where SQL/JavaScript/AWS are missing." },
+    { "platform": "Greenhouse", "status": "pass", "top_reason": "Clean single-column text, standard headers, all key fields (name/email/phone/LinkedIn/current title/company/education) extractable; only soft gap is missing role-critical exact terms for the recruiter scorecard." },
+    { "platform": "iCIMS", "status": "at-risk", "top_reason": "DOCX strongly preferred over the submitted PDF (F-12); Copilot Role Fit is exact-keyword heavy - 'TypeScript'!='JavaScript', standalone 'SQL' absent, bare acronyms (F-11) lower the match; single-column layout is fine." },
+    { "platform": "Oracle", "status": "at-risk", "top_reason": "Strictest (Taleo/ORC) parser prefers DOCX; undated Education (F-10) hurts the strict chronological builder; exact-term requisition matching diverges (Azure vs AWS); sponsorship knockout (F-14)." },
+    { "platform": "SuccessFactors", "status": "at-risk", "top_reason": "DOCX preferred, keyword-driven profile search penalizes bare acronyms (F-11) and missing exact must-haves; undated Education (F-10) risks a blank/short profile date field." },
+    { "platform": "SmartRecruiters", "status": "at-risk", "top_reason": "Parses cleanly, but the real gate is knockout screening - no work-authorization/credential signal (F-14); ensure application answers match the resume." },
+    { "platform": "Lever", "status": "pass", "top_reason": "Forgiving parser, skills are plain text (not in a table) and history is chronological; caveat: recruiter search does NOT expand abbreviations, so bare acronyms and absent exact terms (SQL/JavaScript) hurt post-submission discoverability. Verify title/date alignment is not table-based (F-13)." },
+    { "platform": "Ashby", "status": "pass", "top_reason": "Most forgiving - reads full text, column count irrelevant, strong targeted summary anchors the top-third; only nuance is making the missing must-haves explicit so its citation-based AI can locate them." }
+  ],
+
+  "fabrication_risk_notes": [
+    "Seniority framing: 'Senior Software Engineer with 4+ years', 'Expert in Java/Spring', 'Effective technical lead and mentor' - the Senior title dates only to Jul 2025 (~1 yr) and total FT tenure is ~4 yrs (Jul 2022 - Aug 2026) plus a 2021 internship. '4+ years' is roughly supportable; the 'Senior/Expert/lead' intensity is aggressive for the tenure. Mentoring is partially corroborated by bullets. Verify the official title and lead scope.",
+    "Metric claims to verify before amplification: 'Cut ... latency by 30%'; 'Delivered 20+ RESTful APIs across 12 microservices'; 'Standardized error handling across 18 microservices'; 'Migrated 5 core banking applications ... with zero production incidents'; 'across 3+ downstream systems'.",
+    "AI/GenAI prominence: 'RegTech RAG pipeline and agentic workflow', 'LLM fine-tuning' at a regulated bank are eye-catching claims - confirm they are shipped/production vs. exploratory, since reviewers may probe them.",
+    "Credential type: the DeepLearning.AI/Stanford Online 'Machine Learning Specialization' is a MOOC certificate, not a graduate degree - keep it represented as a certificate so it is not read as formal ML graduate credentialing.",
+    "Third-party/product names (Q2 platform, Strivacity, TIBCO, IBM MQ, Jasypt) are specific and checkable - fine as-is, just ensure accuracy."
+  ],
+
+  "summary": "Original resume scores 65.3/100 against the frozen rubric - a content-rich Java/Spring/Azure fintech profile that is well-structured and cleanly parseable but leaves the two heaviest axes badly underfilled. keyword_coverage (16.07/30) and quantification (4.69/15) together account for the bulk of the ~35-point gap to the 85 pass line: five must-haves score zero (SQL, JavaScript, AWS, Data structures, Algorithms), four more score half (Cloud, Collaboration, REST, Git), and only 5/16 bullets are quantified - with the entire current Senior role at 0/6. Formatting is largely sound (aligned seniority, all required sections, single-column text) with fixable defects: undated education, unspelled acronyms, a PDF-not-DOCX submission, Workday-hostile same-line dates, one typo, and tense drift. 18 findings (5 high / 7 medium / 6 low, 0 blocking); the biggest honest wins for the optimizer are surfacing the evidence-backed keywords (SQL/JavaScript/Git/Kubernetes) and quantifying the senior role - pending candidate answers on AWS, DSA, dates, and the specific metrics."
+}

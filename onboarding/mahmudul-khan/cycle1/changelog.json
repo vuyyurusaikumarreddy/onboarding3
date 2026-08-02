@@ -1,0 +1,231 @@
+{
+  "reworked_from": "audit",
+  "candidate": "Mahmudul Khan",
+  "target_title": "Software Engineer",
+  "aggressiveness_used": "balanced",
+  "before_score": 65.26,
+  "docx_path": "onboarding/mahmudul-khan/resume.optimized.docx",
+  "md_path": "onboarding/mahmudul-khan/resume.optimized.md",
+  "preflight_script_clean": true,
+  "preflight_validate_docx_output": {
+    "opened_ok": true,
+    "tables_found": 0,
+    "textboxes_found": 0,
+    "drawings_found": 0,
+    "contact_in_body": true,
+    "contact_in_header_footer": false,
+    "headers_found": ["Professional Summary", "Work Experience", "Skills", "Education", "Certifications"],
+    "nonstandard_headers": [],
+    "missing_required_headers": [],
+    "non_ats_fonts": [],
+    "date_formats_seen": {"MM/YYYY": 10, "Month YYYY": 0},
+    "mixed_date_formats": false,
+    "errors": [],
+    "warnings": []
+  },
+  "changes": [
+    {
+      "change": "Added standalone 'SQL (Structured Query Language)' to the Professional Summary and to the Skills > Languages line (was only implied by PostgreSQL/MySQL/MSSQL tokens, which word-boundary parsers do not extract 'SQL' from).",
+      "closes": ["F-01"],
+      "before": "Databases & Middleware: PostgreSQL, MySQL, MSSQL, MongoDB, Redis, IBM MQ, GraphQL",
+      "after": "Languages: Java, Python, SQL (Structured Query Language), JavaScript (JS), TypeScript (TS)  |  Databases: PostgreSQL, MySQL, MSSQL, NoSQL (MongoDB, Redis), IBM MQ, GraphQL",
+      "rationale": "Operator-confirmed direct SQL beyond ORMs; surfaced with exact profile phrasing + acronym pair.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added standalone 'JavaScript (JS)' to the summary and Skills > Languages (previously only TypeScript/React/Node present; strict parsers do not infer JavaScript from TypeScript).",
+      "closes": ["F-02"],
+      "before": "Languages & Frameworks: Java (...), TypeScript (Angular, React), Python, Node.js",
+      "after": "Languages: Java, Python, SQL (Structured Query Language), JavaScript (JS), TypeScript (TS)",
+      "rationale": "Operator-confirmed vanilla JS/ES experience; surfaced with exact phrasing + acronym pair.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added 'Amazon Web Services (AWS)' to the summary and Skills > Cloud & DevOps. Placed in skills only (not in an experience bullet), since the shipped bank work is on Azure; AWS is genuine hands-on but not tied to a specific M&T bullet.",
+      "closes": ["F-03"],
+      "before": "Cloud & DevOps: Azure (AKS, App Service), Azure DevOps, GitLab CI/CD, Docker, Maven, Gradle",
+      "after": "Cloud & DevOps: Amazon Web Services (AWS), Microsoft Azure (AKS, App Service), Azure DevOps, Git, GitLab CI/CD, Docker, Kubernetes (K8s), Maven, Gradle",
+      "rationale": "Operator explicitly confirmed genuine hands-on AWS experience in candidate_answers.json; safe to surface with exact phrasing. Interview-defensible.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added 'Data Structures & Algorithms' as a Core Concepts skill and 'grounded in strong data structures and algorithms' in the summary.",
+      "closes": ["F-04"],
+      "before": "(no 'data structures', 'algorithms', or 'DSA' anywhere)",
+      "after": "Core Concepts: Data Structures & Algorithms, System Design, Distributed Systems, Microservices, REST APIs, CI/CD, Agile/Scrum, Problem-Solving",
+      "rationale": "Operator confirmed comfortable stating DSA as a competency; foundational and defensible for coding-screen reqs.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Converted four half-credit synonyms to exact profile phrasing: 'Git' now standalone in Skills (was only 'GitLab CI/CD'); 'cloud computing' now exact in summary and skills (was 'cloud-native'); 'REST APIs (Representational State Transfer)' exact in summary + skills (was only 'RESTful APIs'); 'cross-functional' exact in summary and a lead bullet (was 'cross-team').",
+      "closes": ["F-05"],
+      "before": "'GitLab CI/CD'; 'cloud-native infrastructure delivery'; 'Delivered 20+ RESTful APIs'; 'driving cross-team issue resolution'",
+      "after": "'Git' (skills); 'cloud computing delivery on Amazon Web Services (AWS) and Microsoft Azure'; 'REST APIs (Representational State Transfer)'; 'driving cross-functional issue resolution'",
+      "rationale": "All four are evidence-backed; using the exact posting wording upgrades them from half to full keyword credit.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added exact 'Kubernetes (K8s)' and 'NoSQL' to Skills; added 'Problem-Solving' (Core Concepts) and wove problem-solving/communication into the summary. Deliberately did NOT add Linux, C++, Go, C, Scala, or GCP (unverified / evidence-weak).",
+      "closes": ["F-06"],
+      "before": "'Azure (AKS, App Service)' but no 'Kubernetes'/'K8s'; 'MongoDB, Redis' but no 'NoSQL'",
+      "after": "'Kubernetes (K8s)' and 'NoSQL (MongoDB, Redis)' in Cloud & DevOps / Databases; 'Problem-Solving' in Core Concepts",
+      "rationale": "Operator confirmed direct Kubernetes work beyond managed AKS; NoSQL/problem-solving are evidence-backed. Unverified languages left out per no-fabrication rule (logged as open questions).",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Quantified the current Senior role (was 0/6). Team-leadership footprint (4 engineers + 2 business analysts) added to the lead bullet; Q2 migration scope (60,000 small businesses, 400,000+ users, millions of accounts) added; FDX APIs cited the real 400,000+ user scale and 'multiple third-party aggregators'.",
+      "closes": ["F-07"],
+      "before": "'Stepped into a lead role ...'; 'Leading the core digital transformation initiative ...'; 'Architected and scaled Financial Data Exchange (FDX) APIs ... with third-party aggregators on schedule' (no numbers)",
+      "after": "'Lead a team of 4 engineers and 2 business analysts ...'; 'migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2's next-generation platform'; 'share standardized financial data with multiple third-party aggregators serving 400,000+ users'",
+      "rationale": "All numbers are operator-confirmed REAL metrics from candidate_answers.json. No throughput/latency/uptime/aggregator-count figures were invented (those are on the DO-NOT-FABRICATE list).",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Quantified mid/junior bullets with real scope: WireMock suite now states 'simulating 15-20 downstream dependencies'; intern-mentoring bullet now states '2 engineering interns'. Circuit-breaker and API-key bullets kept strong-verb-led but qualitative (no defensible number exists).",
+      "closes": ["F-08"],
+      "before": "'Engineered a comprehensive integration test suite using WireMock to simulate complex downstream dependencies'; 'Mentored engineering interns ...' (count unstated)",
+      "after": "'Engineered a comprehensive integration test suite in WireMock simulating 15-20 downstream dependencies'; 'Mentored 2 engineering interns ...'",
+      "rationale": "15-20 dependencies and 2 interns are operator-confirmed REAL metrics. No coverage %/recovery-time % invented (DO-NOT-FABRICATE).",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Kept the confirmed 'Senior Software Engineer' title and 'effective technical lead and mentor' framing, but removed the 'Expert in Java/Spring' intensity, replacing it with proportionate 'Strong in ...' to avoid over-positioning on strict-tier exact-title/level matching.",
+      "closes": ["F-09"],
+      "before": "'Senior Software Engineer with 4+ years ...'; 'Expert in Java/Spring (Boot, WebFlux, Batch) ...'; 'Effective technical lead and mentor.'",
+      "after": "'Senior Software Engineer with 4+ years ...'; 'Strong in Java/Spring (Boot, WebFlux, Batch) ...'; 'Effective technical lead and mentor recognized for problem-solving, communication, and cross-functional collaboration.'",
+      "rationale": "Title is operator-confirmed (Senior since ~07/2025) so retained; 'Expert' softened to keep seniority framing defensible and proportionate to ~4+ yrs tenure. Axis stays aligned (10).",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added month+year dates to Education and to the ML credential using MM/YYYY: UB B.S. 01/2019 - 05/2022; ML Specialization 12/2024.",
+      "closes": ["F-10"],
+      "before": "'University at Buffalo | B.S., Computer Science and Engineering' (no date); 'DeepLearning.AI / Stanford Online | Machine Learning Specialization ...' (no date)",
+      "after": "'University at Buffalo, Buffalo, NY — B.S., Computer Science and Engineering, 01/2019 - 05/2022'; 'Machine Learning Specialization — DeepLearning.AI / Stanford Online, 12/2024'",
+      "rationale": "Operator-supplied dates; every date now shows month+year in one consistent MM/YYYY style, clearing the strict chronological-builder flag.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Spelled out all role-critical acronyms on first use with the acronym alongside.",
+      "closes": ["F-11"],
+      "before": "'CI/CD', 'REST'/'RESTful APIs', 'API', 'AKS', 'RAG pipeline', 'LLM fine-tuning', 'OAuth2', 'KYC, AML' used without expansion",
+      "after": "'Continuous Integration/Continuous Delivery (CI/CD)', 'REST APIs (Representational State Transfer)', 'Azure Kubernetes Service (AKS)', 'Retrieval-Augmented Generation (RAG)', 'Large Language Model (LLM)', 'OAuth 2.0 (Open Authorization)', 'Know Your Customer (KYC)', 'Anti-Money Laundering (AML)', 'single sign-on (SSO)', 'regulatory technology (RegTech)', 'Structured Query Language (SQL)', 'Amazon Web Services (AWS)', 'Kubernetes (K8s)', 'JavaScript (JS)'",
+      "rationale": "Baseline 'full term + acronym' rule; helps keyword-search platforms (iCIMS Copilot, Lever, SuccessFactors) that do not expand acronyms.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Delivered the resume as a clean single-column .docx (this file) rather than a design-tool PDF.",
+      "closes": ["F-12"],
+      "before": "Source artifact was f79bfa33_Mahmudul_Khan_Rezz1.pdf (formatted single-page design PDF).",
+      "after": "resume.optimized.docx — Calibri 11pt Normal style, single column, no tables/text-boxes/images; script-clean.",
+      "rationale": "All four strict-tier parsers (Workday, iCIMS, Oracle/Taleo, SuccessFactors) prefer DOCX; the docx exposes paragraph/heading structure for cleaner extraction.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Moved every date inline with the title/company on a single bold line; removed all same-line left-title / right-date split-alignment (and any tab/column split).",
+      "closes": ["F-13"],
+      "before": "'Senior Software Engineer' (left) / 'July 2025 - Present' (right); 'M&T Bank' (left) / 'Buffalo, NY' (right)",
+      "after": "'Senior Software Engineer, M&T Bank, Buffalo, NY — 07/2025 – Present' (single line)",
+      "rationale": "Workday's linear parser cannot reconstruct tab-stop split lines and merges/misplaces the dates; a single inline line is unambiguous and also removes any Lever table-extraction risk.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Reorganized credentials: created a distinct 'Certifications' section for the DeepLearning.AI/Stanford Online ML Specialization (dated 12/2024) and left only the formal UB degree under 'Education'.",
+      "closes": ["F-15"],
+      "before": "EDUCATION block listed the UB degree and the MOOC ML Specialization under one header, undated.",
+      "after": "'Education' = UB B.S. (dated); 'Certifications' = ML Specialization (dated) — MOOC certificate clearly separated from the formal degree.",
+      "rationale": "Section-completeness/organization fix; keeps the certificate from being read as formal ML graduate credentialing.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Normalized tense in the current Senior role to consistent present tense across all six bullets.",
+      "closes": ["F-16"],
+      "before": "Mixed 'Stepped into ...' / 'Developed ...' / 'Architected ...' (past) with 'Leading ...' (present) in the same ongoing role.",
+      "after": "'Lead ...', 'Drive ...', 'Architect ...', 'Develop ...', 'Design ...', 'Secure ...' (all present); past roles remain past tense.",
+      "rationale": "Best practice: current role present tense, past roles past tense.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Rewrote the weak duty-list lead bullet into an achievement-led, quantified statement.",
+      "closes": ["F-17"],
+      "before": "'Stepped into a lead role for Digital and Business Banking which includes translating business requirements into scalable designs, driving cross-team issue resolution, and mentoring and guiding engineers to ensure delivery success.'",
+      "after": "'Lead a team of 4 engineers and 2 business analysts for Digital and Business Banking, translating business requirements into scalable system designs and driving cross-functional issue resolution to deliver on schedule.'",
+      "rationale": "Strengthens the six-second-skim top-third; leads with scope (team size) instead of a responsibility list.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Fixed the double-period typo at the end of the intern-mentoring bullet.",
+      "closes": ["F-18"],
+      "before": "'... enabling them to successfully ship critical banking modules..' (two periods)",
+      "after": "'... enabling them to ship critical banking modules.' (single period)",
+      "rationale": "Typo correction.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Standardized all four roles' dates to MM/YYYY (07/2025-Present, 07/2024-07/2025, 07/2022-07/2024, 05/2021-08/2021) for one consistent format document-wide.",
+      "closes": ["F-10", "F-13"],
+      "before": "'July 2025 - Present', 'July 2024 - July 2025', 'July 2022 - July 2024', 'May 2021 - Aug 2021' (Mon YYYY style)",
+      "after": "MM/YYYY throughout; validate_docx.py reports MM/YYYY:10, Month YYYY:0, mixed_date_formats:false.",
+      "rationale": "One consistent MM/YYYY style matches the docx canonical date rule and passes the compliance script.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Renamed non-standard section headers to the standard set: 'EXPERIENCE' -> 'Work Experience', 'TECHNICAL SKILLS' -> 'Skills' (kept 'Professional Summary', 'Education'; added 'Certifications').",
+      "closes": ["F-11", "F-15"],
+      "before": "PROFESSIONAL SUMMARY / EXPERIENCE / EDUCATION / TECHNICAL SKILLS",
+      "after": "Professional Summary / Work Experience / Skills / Education / Certifications",
+      "rationale": "Standard conventional headers required by generic baseline and every platform; validate_docx.py confirms all required headers present, zero non-standard.",
+      "evidence_class": "evidence-backed"
+    }
+  ],
+  "ats_fixes": [
+    {"id": "GEN-1", "platform": "generic", "issue": "Undated Education/credential (F-10) violated month+year rule.", "fix": "Added MM/YYYY dates to UB degree (01/2019-05/2022) and ML Specialization (12/2024); one consistent MM/YYYY format on every date."},
+    {"id": "GEN-2", "platform": "generic", "issue": "Role-critical acronyms not spelled out on first use (F-11).", "fix": "Spelled out CI/CD, REST, AKS, RAG, LLM, OAuth 2.0, KYC, AML, SSO, RegTech, SQL, AWS, K8s, JS with the acronym alongside on first use."},
+    {"id": "GEN-3", "platform": "generic", "issue": "Non-standard section header names (EXPERIENCE, TECHNICAL SKILLS).", "fix": "Renamed to Work Experience and Skills; added a distinct Certifications section."},
+    {"id": "WD-1", "platform": "Workday", "issue": "Same-line left-title / right-date split alignment (F-13) merges/misplaces dates on the linear parser; HiredScore infers skills from plain text missing SQL/JavaScript/AWS.", "fix": "Dates now inline on a single bold role line; surfaced SQL/JavaScript/AWS/Kubernetes explicitly in body text for skill inference."},
+    {"id": "WD-2", "platform": "Workday", "issue": "PDF submitted where DOCX parses more reliably (F-12).", "fix": "Delivered as clean single-column DOCX."},
+    {"id": "IC-1", "platform": "iCIMS", "issue": "Copilot Role Fit is exact-keyword heavy: 'TypeScript' != 'JavaScript', standalone 'SQL' absent, bare acronyms (F-11); PDF over DOCX (F-12).", "fix": "Added exact JavaScript (JS)/SQL/REST APIs; spelled out acronyms; delivered DOCX single-column."},
+    {"id": "OR-1", "platform": "Oracle", "issue": "Strict Taleo/ORC chronological builder flags undated Education (F-10); DOCX preferred (F-12); exact-term matching (F-05).", "fix": "Dated all Education/Certifications; DOCX single-column; exact-term keywords (SQL, REST APIs, Git, cloud computing)."},
+    {"id": "SF-1", "platform": "SuccessFactors", "issue": "Textkernel keyword-driven profile search penalizes bare acronyms (F-11) and missing exact must-haves; undated Education risks blank profile date (F-10).", "fix": "Spelled out acronyms; added exact must-haves; dated Education; single-column DOCX so standard profile fields populate."},
+    {"id": "OR-2", "platform": "Oracle", "issue": "Sponsorship knockout screening (F-14).", "fix": "Per operator instruction the resume OMITS any work-authorization line; candidate is US citizen/Green Card, so knockout answer = 'no sponsorship required', consistent with the resume. Not resume-fixable beyond consistency."},
+    {"id": "SR-1", "platform": "SmartRecruiters", "issue": "Knockout screening consistency for work authorization (F-14).", "fix": "Resume omits work-auth per operator instruction; application knockout answer ('no sponsorship required') stays consistent with US citizen/GC status."},
+    {"id": "LV-1", "platform": "Lever", "issue": "Search does not expand abbreviations and tables break extraction (F-13); bare acronyms and missing exact terms hurt discoverability.", "fix": "No tables (validate_docx tables_found:0); skills as plain text; exact terms + acronym pairs added for post-submission search."},
+    {"id": "GH-1", "platform": "Greenhouse", "issue": "Scorecard mirrors JD nouns; must extract Name/Email/Phone/LinkedIn/Current Title/Company/Education.", "fix": "Contact in body (contact_in_body:true), current title+company inline on first role, all JD-aligned must-haves present as plain text."},
+    {"id": "AS-1", "platform": "Ashby", "issue": "Citation-based AI needs each must-have explicit and locatable; strong top-third matters.", "fix": "Made must-haves explicit in summary + skills; rewrote the top lead bullet into a quantified achievement for a stronger six-second skim."}
+  ],
+  "keywords_added_exact_phrasing": [
+    "SQL (Structured Query Language)",
+    "JavaScript (JS)",
+    "Amazon Web Services (AWS)",
+    "Data Structures & Algorithms",
+    "Kubernetes (K8s)",
+    "Git",
+    "cloud computing",
+    "REST APIs (Representational State Transfer)",
+    "cross-functional",
+    "NoSQL",
+    "Continuous Integration/Continuous Delivery (CI/CD)",
+    "communication",
+    "problem-solving / Problem-Solving",
+    "Machine Learning (ML)",
+    "unit testing / integration testing",
+    "Agile/Scrum"
+  ],
+  "real_metrics_injected": [
+    "Q2 platform migration: 60,000 small businesses, 400,000+ users, millions of accounts",
+    "Technical leadership: team of 4 engineers + 2 business analysts",
+    "Mentored 2 engineering interns",
+    "WireMock integration suite simulates 15-20 downstream dependencies",
+    "FDX APIs cite the real 400,000+ user scale served (no invented throughput/latency)"
+  ],
+  "not_fabricated_confirmation": "No employers, titles, dates, degrees, certifications, or technologies were invented. All added keywords (SQL, JavaScript, AWS, DSA, Kubernetes) are operator-confirmed in candidate_answers.json. No throughput, latency, uptime %, cost-savings %, coverage %, recovery-time %, or specific aggregator count was fabricated (all on the DO-NOT-FABRICATE list); aggregators are described as 'multiple' and only real scope numbers were attached to bullets.",
+  "findings_not_changed": [
+    {"id": "F-14", "reason": "Not resume-fixable and operator instruction is to OMIT any work-authorization line. Candidate is US citizen/Green Card; the application-time knockout answer ('no sponsorship required') is consistent with the resume. Handled via application answers, not resume content."}
+  ],
+  "open_questions_for_candidate": [
+    "Linux/Unix: any hands-on Linux experience (implied by AKS/Docker/K8s but currently unstated)? If yes we can add it as a must-adjacent nice-to-have (6/13 postings).",
+    "C++, C, Go (Golang), Scala: any real exposure? All left out as unverified; confirm to surface any honestly.",
+    "GCP (Google Cloud Platform): any exposure beyond AWS/Azure? Left out (not evidenced).",
+    "Real, defensible numbers for the Senior role that are currently qualitative: FDX API throughput/latency (req/s, ms), Azure uptime %/cost savings, any measured reliability/coverage gain from the WireMock suite or circuit breaker. Supplying these would further lift quantification without any fabrication.",
+    "AI-assisted engineering tools (Copilot/GenAI in your own workflow): do you use them day-to-day? Would surface the 'AI-assisted engineering tools' emerging term at full credit."
+  ]
+}

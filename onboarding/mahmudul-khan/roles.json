@@ -1,0 +1,266 @@
+{
+  "role": "role-recommender",
+  "candidate": "Mahmudul Khan",
+  "candidate_slug": "mahmudul-khan",
+  "generated_on": "2026-08-02",
+  "anchor_target_title": "Software Engineer",
+  "inputs_used": {
+    "resume": "onboarding/mahmudul-khan/resume.optimized.md",
+    "market_profile": "onboarding/mahmudul-khan/market_profile.json (frozen; title_variants + keyword weights + platform_mix seeded from here, not rebuilt)",
+    "qa_verdict": "onboarding/mahmudul-khan/qa_verdict.json (PASS, after_score 89.7; advisory RS-6/R-03/R-04 factored into tweak lists)"
+  },
+  "fit_scoring_note": "fit_score_pct is a holistic 0-100 blend of (a) weighted must-have coverage from market_profile keyword weights, (b) seniority alignment, (c) depth of demonstrating BULLET evidence (not just skills-line presence), and (d) live 2026 demand. Frozen baseline: the optimized resume matches ALL 15 must-haves (must-have keyword weight 30/30 per qa_verdict.after) and 44.75/51 of the full weighted keyword set (~88%). BEST_FIT titles inherit that ~100% must-have coverage; tiers drop where a title needs bullet evidence the resume lists in skills but does not yet DEMONSTRATE.",
+
+  "market_snapshot": {
+    "demand_note": "Backend/Java-Spring SWE demand is high and live in 2026 (2,616+ Senior Java Spring Boot backend openings on a single aggregator; Indeed/Dice/Glassdoor show 3,500+ Java Spring Boot reqs). Backend + infrastructure remains the single largest hiring category by volume, though postings increasingly reward LLM/RAG familiarity on top of backend depth (a genuine edge for this candidate). Fintech/payments engineering is actively hiring across NYC/Charlotte/remote.",
+    "demand_by_cluster": {
+      "senior_backend_java_spring": "HIGH / live (2,616+ senior Java Spring Boot roles on BeBee; 3,537 Java Spring Boot on Glassdoor)",
+      "generalist_software_engineer_II_III": "HIGH / live (largest raw SWE volume; Greenhouse-hosted pure-tech reqs dominate)",
+      "payments_fintech_backend": "MEDIUM-HIGH / live (fintech SWE $132K-$226K NYC band, active in NYC/Charlotte/remote)",
+      "full_stack": "MEDIUM-HIGH / live (React+Node+TypeScript top full-stack config in 2026) but resume frontend depth is skills-line only",
+      "cloud_platform_leaning_swe": "HIGH / live (Gartner: 80% of large eng orgs to have platform teams by end-2026; median DevOps/Platform $182K) but resume is an app engineer, not an IaC specialist",
+      "staff_lead_principal": "HIGH demand / OUT OF BAND for this candidate's evidenced tenure (~4-5 yrs, ~1 yr at Senior)",
+      "ai_ml_genai_engineer": "VERY HIGH / live (RAG/LLM skills draw 3-5x callback rate vs backend alone; $145K-$340K+) but resume shows one RAG bullet + one cert, not production ML depth"
+    },
+    "regions": [
+      "Remote (US) - strongest volume for Java/Spring backend and fintech",
+      "New York City metro (fintech/banking HQ density; candidate is ~1hr flight / same-state as Buffalo)",
+      "Buffalo / Upstate NY (candidate's current base; M&T and regional fintech)",
+      "Charlotte NC & Wilmington DE (banking/fintech engineering hubs)",
+      "McLean VA / Richmond VA (Capital One and gov-adjacent fintech)",
+      "Boston MA (fintech + enterprise SaaS)"
+    ],
+    "comp_range_overall": "Base ~$110K (early-career/generalist, Western Digital posted $110.9K-$147.8K) to ~$225K (Lead, Capital One via TMS posted $197.3K-$225.1K). Senior backend/fintech base center-of-mass ~$130K-$185K; top-tier pure-tech TOTAL comp (Stripe/Databricks/Datadog per aggregators) reaches ~$260K-$800K+ at senior levels. Posted bands and market aggregates are kept separate below and never blended.",
+    "ats_platform_mix": {
+      "note_frozen": "Frozen market_profile.platform_mix for the anchor 'Software Engineer' corpus (13 postings). Authoritative; not rebuilt.",
+      "Greenhouse": 4,
+      "Workday": 2,
+      "SmartRecruiters": 2,
+      "iCIMS": 1,
+      "Lever": 1,
+      "Ashby": 1,
+      "Oracle": 1,
+      "SuccessFactors": 1,
+      "candidate_target_skew": "CRITICAL FOR THIS CANDIDATE: because his highest-fit, highest-pay target list is banking + F500 fintech (Capital One, Bloomberg, Fidelity, big-bank digital, defense-adjacent), the STRICT-TIER platforms (Workday, iCIMS, Oracle/Taleo, SmartRecruiters, SuccessFactors) carry disproportionate weight for his actual applications - even though Greenhouse hosts more raw pure-tech SWE volume. This is exactly why the QA-verified clean single-column DOCX, exact-keyword phrasing (SQL/JavaScript/AWS/Git spelled out), and single-line role headers matter most on HIS list. Pure-tech/scale-up fintech (Stripe, Plaid, Affirm, Datadog, Databricks) commonly run Greenhouse; Ramp runs Ashby; Block runs SmartRecruiters."
+    }
+  },
+
+  "best_fit": [
+    {
+      "title": "Senior Software Engineer (Backend, Java/Spring)",
+      "tier": "BEST_FIT",
+      "fit_score_pct": 92,
+      "seniority": "Senior (aligned - market_profile bands 4-5+ yrs = Senior; operator-confirmed Senior title since 07/2025; qa_verdict seniority_alignment 10/10)",
+      "rationale": "The optimized resume IS a senior backend Java/Spring resume. Direct evidence: Spring WebFlux non-blocking pipeline cutting API latency 30%; 20+ RESTful APIs across 12 microservices; Java 8->21 with Virtual Threads; global error handling standardized across 18 microservices; 3-state circuit breaker; event-driven async architecture with dead-letter queues; WireMock suite simulating 15-20 downstream deps. All 15 market_profile must-haves are matched (keyword weight 30/30 per qa_verdict). Zero edits needed.",
+      "search_keywords": [
+        "(\"Senior Software Engineer\" OR \"Senior Backend Engineer\" OR \"Senior Software Developer\") AND Java AND (\"Spring Boot\" OR Spring OR WebFlux) AND (microservices OR \"distributed systems\") AND (\"REST API\" OR RESTful) AND (Azure OR AWS)"
+      ],
+      "representative_employers": [
+        "Capital One (posted $144.2K-$181K senior Java; SmartRecruiters/own careers)",
+        "Bloomberg (Workday)",
+        "Fidelity Investments",
+        "Datadog (Greenhouse)",
+        "Databricks (Greenhouse)",
+        "Oracle (Oracle Recruiting Cloud; 3-5+ yrs Java/Python)",
+        "NVIDIA (Workday; senior systems posted $152K-$287.5K)"
+      ],
+      "target_platforms": ["Workday", "SmartRecruiters", "Greenhouse", "Oracle"],
+      "comp_band": "Base $115K-$175K (Payscale Senior SWE Spring Boot/Java avg $140,156, range $106K-$175K; BeBee senior Java Spring Boot aggregate $115K-$175K). Named posted comp: Capital One Senior SWE Java $158.6K-$181K McLean / $144.2K-$164.6K Richmond (capitalonecareers.com posting per 2026 search); NVIDIA Senior System SWE posted $152K-$287.5K + equity (market_profile). Top-tier TOTAL comp: Stripe Senior ~$166K-$263K (Glassdoor/Levels.fyi, aggregate).",
+      "comp_sources": ["payscale.com Senior SWE Spring Boot", "bebee.com senior-backend-engineer-java-spring-boot", "capitalonecareers.com Senior SWE Java/Angular (via 2026 search snippet)", "levels.fyi/glassdoor Stripe Senior SWE (aggregate)", "market_profile.json comp_bands.posted_in_corpus (NVIDIA)"]
+    },
+    {
+      "title": "Backend Software Engineer / Senior Backend Engineer",
+      "tier": "BEST_FIT",
+      "fit_score_pct": 91,
+      "seniority": "Mid-to-Senior (aligned)",
+      "rationale": "Purest match to the resume - every M&T bullet is server-side: microservices standardization (18 services), event-driven architecture with retry/dead-letter queues, circuit breaker resilience, IBM MQ/COBOL legacy integration, TIBCO->Spring Boot/Batch migration with zero cutover incidents, secrets management (Jasypt). Distributed-systems and REST-API depth is demonstrated in bullets, not just listed. Nice-to-have microservices/distributed-systems/Docker/K8s/NoSQL all backed by real bullets.",
+      "search_keywords": [
+        "(\"Backend Engineer\" OR \"Back-End Engineer\" OR \"Backend Software Engineer\" OR \"Server-Side Engineer\") AND Java AND (\"Spring Boot\" OR Spring) AND (microservices OR \"event-driven\" OR Kubernetes) AND (\"CI/CD\" OR GitLab)"
+      ],
+      "representative_employers": [
+        "Stripe (Greenhouse; backend total comp ~$199K-$630K aggregate)",
+        "Plaid (Greenhouse)",
+        "Affirm (Greenhouse)",
+        "Block (SmartRecruiters)",
+        "EnergyHub (Greenhouse; backend-focus SWE II)",
+        "Twilio (Greenhouse)"
+      ],
+      "target_platforms": ["Greenhouse", "SmartRecruiters", "Workday", "Ashby"],
+      "comp_band": "ZipRecruiter Backend SWE Java Microservices ~$48-$69/hr (~$100K-$143K annualized); Senior backend base center-of-mass $130K-$185K (see Senior SWE band). Top-tier total: Stripe backend ~$199K-$630K across levels (Levels.fyi/6figr aggregate).",
+      "comp_sources": ["ziprecruiter.com Backend-Software-Engineer-Java-Microservices", "interviewpal.com/levels.fyi Stripe backend (aggregate)"]
+    },
+    {
+      "title": "Software Engineer III / Software Engineer (base title; strict exact-title ATS)",
+      "tier": "BEST_FIT",
+      "fit_score_pct": 89,
+      "seniority": "Aligned-to-slightly-over (resume reads Senior; apply to SWE III / SDE II, not SWE I). Per qa_verdict R-05: on strict exact-title platforms match the posting's LEVEL noun - use 'Software Engineer' / 'Software Engineer III' for base reqs, retain 'Senior' only for senior reqs.",
+      "rationale": "This is the frozen anchor title. The resume clears every must-have (Python, CS degree, cloud computing, Java, SQL, Agile, cross-functional, JavaScript, AWS, REST, data structures, algorithms, Git, CI/CD, communication) and exceeds the II/III years-of-experience band. B.S. Computer Science & Engineering (University at Buffalo) satisfies the near-universal degree gate (11/13 postings). Safe, high-volume application target.",
+      "search_keywords": [
+        "(\"Software Engineer III\" OR \"Software Engineer II\" OR \"Software Developer\" OR \"Software Development Engineer\" OR \"SDE II\") AND Java AND SQL AND (\"REST\" OR API) AND (Agile OR Scrum) AND \"data structures\""
+      ],
+      "representative_employers": [
+        "Western Digital (SmartRecruiters; posted $110.9K-$147.8K)",
+        "Cloudflare (Greenhouse)",
+        "Twilio (Greenhouse)",
+        "Esri (Greenhouse)",
+        "Booz Allen Hamilton (Workday; note clearance knockout for defense segment)"
+      ],
+      "target_platforms": ["Greenhouse", "SmartRecruiters", "Workday", "iCIMS"],
+      "comp_band": "Posted: Western Digital SWE (early-career) $110,900-$147,800 base (SmartRecruiters, market_profile). Generalist SWE market aggregate reference: Booz Allen ~$107K-$242K total (Levels.fyi). Strict-tier F500 will post the exact band on Workday/iCIMS.",
+      "comp_sources": ["market_profile.json comp_bands.posted_in_corpus (Western Digital, Booz Allen)"]
+    },
+    {
+      "title": "Software Engineer / Backend Engineer - Payments & Digital Banking (fintech domain)",
+      "tier": "BEST_FIT",
+      "fit_score_pct": 90,
+      "seniority": "Mid-to-Senior (aligned)",
+      "rationale": "Strong domain edge on top of the backend core: FDX (Financial Data Exchange) API architecture, real-time commercial payments (Zelle, QR-code payments), core-banking migration of 60,000 small businesses / 400,000+ users to Q2's platform, OAuth 2.0/SSO via Strivacity, and a RegTech (KYC/AML/Basel III) pipeline. Fintech/payments reqs explicitly want exactly this domain + Java/Spring/microservices/REST. All operator-confirmed real metrics (qa_verdict FF-02/FF-03/FF-04).",
+      "search_keywords": [
+        "(\"Software Engineer\" OR \"Backend Engineer\") AND (payments OR \"real-time payments\" OR Zelle OR FDX OR \"Financial Data Exchange\" OR fintech OR banking) AND Java AND (\"Spring Boot\" OR microservices) AND \"REST API\""
+      ],
+      "representative_employers": [
+        "Capital One (SmartRecruiters/own careers)",
+        "Stripe (Greenhouse)",
+        "Plaid (Greenhouse; open-banking/FDX-adjacent)",
+        "Block (SmartRecruiters)",
+        "Affirm (Greenhouse)",
+        "Fidelity Investments",
+        "Early Warning Services (operator of Zelle)"
+      ],
+      "target_platforms": ["Greenhouse", "SmartRecruiters", "Workday", "iCIMS"],
+      "comp_band": "Fintech SWE NYC $132,300-$190,700 (25th-75th pct), top earners ~$225,992 (ZipRecruiter NYC 2026); senior fintech dev $142,129-$221,580 (Glassdoor); fintech aggregate $129K-$343K (6figr).",
+      "comp_sources": ["ziprecruiter.com Fintech-Software-Engineer New York", "glassdoor.com Fintech Senior Software Developer", "6figr.com fintech"]
+    }
+  ],
+
+  "small_tweaks": [
+    {
+      "title": "Full Stack Software Engineer",
+      "tier": "SMALL_TWEAKS",
+      "fit_score_pct": 78,
+      "fit_score_pct_after_tweaks": 83,
+      "seniority": "Mid-to-Senior (aligned on backend; frontend is the softer half)",
+      "rationale": "React, Angular, Node.js, TypeScript and JavaScript are all on the Skills line (candidate's own ground-truth skills), and the OAuth 2.0/SSO bullet explicitly spans 'frontend, backend, and third-party platforms.' The backend half is BEST_FIT-grade; the gap is that no bullet DEMONSTRATES shipping a frontend. Small truthful reframing surfaces the front-end signal already present without inventing delivery.",
+      "resume_tweaks": [
+        "Summary: change 'building secure, high-concurrency distributed systems and REST APIs' to '...building secure, high-concurrency full-stack systems and REST APIs' and add 'React/Angular front-ends on Node.js/TypeScript' to the existing stack sentence - ONLY the terms already in the Skills line, no new project claim.",
+        "Reorder Skills > Frameworks & Libraries so React, Angular, Node.js, TypeScript lead the line (currently Spring-first), signaling full-stack to a six-second skim.",
+        "Emphasize the existing Senior-role SSO bullet by moving it up and front-loading the frontend clause: 'Secure single sign-on (SSO) across React/Angular front-ends, backend microservices, and third-party platforms via OAuth 2.0...' - reframe only; the frontend scope is already stated.",
+        "DO NOT add a frontend metric, component count, or a standalone 'built X React app' bullet unless the candidate can defend it in interview (qa_verdict anti-fabrication still in force)."
+      ],
+      "interview_caveat": "Apply here only if the candidate can speak to real React/Angular/Node work on a screen. If frontend was incidental, stay in the BEST_FIT backend lane - a full-stack interview he can't survive costs more than a backend one he wins.",
+      "qa_polish_leverage": "Maps to qa_verdict advisory RS-6 (surface the demonstrated stack) and R-04 (tighten the dense summary) - both non-blocking polish items that directly help this title.",
+      "search_keywords": [
+        "(\"Full Stack Engineer\" OR \"Full-Stack Software Engineer\" OR \"Full Stack Developer\") AND (React OR Angular) AND (Node OR \"Node.js\") AND TypeScript AND Java AND \"REST API\""
+      ],
+      "representative_employers": [
+        "Esri (Greenhouse; front-end SDE II)",
+        "Twilio (Greenhouse)",
+        "Brex (Greenhouse)",
+        "Ramp (Ashby)",
+        "Mercury (Greenhouse/Ashby)"
+      ],
+      "target_platforms": ["Greenhouse", "Ashby", "Lever"],
+      "comp_band": "Mid-senior full-stack center-of-mass $118K-$148K; senior Next.js/TypeScript clears $165K routinely (Nucamp/KORE1 2026). Glassdoor Full Stack Engineer avg $127,415 (range $96,845-$169,168).",
+      "comp_sources": ["nucamp.co most-in-demand-full-stack-skills-2026", "kore1.com full-stack-developer-salary-guide", "glassdoor.com Full-Stack-Engineer salary"]
+    },
+    {
+      "title": "Software Engineer, Cloud / Platform-leaning (Azure-primary backend)",
+      "tier": "SMALL_TWEAKS",
+      "fit_score_pct": 80,
+      "fit_score_pct_after_tweaks": 84,
+      "seniority": "Mid-to-Senior (aligned)",
+      "rationale": "Real, demonstrated infra evidence: Azure Kubernetes Service (AKS) + App Service architecture, GitLab CI/CD pipelines with Dockerized deployments removing manual release bottlenecks, Kubernetes (K8s, operator-confirmed beyond AKS), and container/observability tooling (Dynatrace). This clears application-platform and cloud-backend reqs after light emphasis - it is NOT a pure IaC/Terraform platform role (see BRIDGE 'Platform Engineer').",
+      "resume_tweaks": [
+        "Promote the Senior-role Azure infra bullet ('Design scalable cloud computing infrastructure on Microsoft Azure (AKS, App Service)... GitLab CI/CD... Dockerized deployments') higher within the role so the platform signal is not buried under FDX/payments.",
+        "Add one clause to the Summary naming the delivery model already in bullets: 'delivering on Azure (AKS) and AWS with Docker/Kubernetes and GitLab CI/CD pipelines.'",
+        "In Skills > Cloud & DevOps, lead with Kubernetes, Docker, GitLab CI/CD, Azure (AKS) for platform-req parsing.",
+        "If (and only if) a real number exists, quantify the infra bullet (deploy frequency, release-time reduction, uptime) - qa_verdict R-03 flags this bullet as action-led-but-unquantified; do NOT invent a percentage.",
+        "DO NOT add Terraform, Ansible, or IaC tooling unless truthful - their absence is what keeps pure Platform Engineer a BRIDGE, not this title."
+      ],
+      "qa_polish_leverage": "Maps to qa_verdict R-03 (quantify the Azure infra bullet if a real metric exists) - non-blocking, lifts both this title and the quantification axis.",
+      "search_keywords": [
+        "(\"Software Engineer\" OR \"Cloud Engineer\" OR \"Platform Software Engineer\") AND (Azure OR AKS OR \"Azure Kubernetes\") AND Kubernetes AND Docker AND (\"CI/CD\" OR GitLab) AND Java"
+      ],
+      "representative_employers": [
+        "Microsoft (Azure org)",
+        "Capital One (cloud-first bank engineering)",
+        "Workday (as employer; Workday ATS)",
+        "EnergyHub (Greenhouse)",
+        "Cloudflare (Greenhouse)"
+      ],
+      "target_platforms": ["Greenhouse", "Workday", "SmartRecruiters"],
+      "comp_band": "Cloud/platform-leaning mid-level base $120K-$175K; median DevOps/Platform $182K on 2026 job-posting data (Recruiting From Scratch). Overlaps Senior SWE band.",
+      "comp_sources": ["recruitingfromscratch.com devops-platform-engineer-salary-2026", "kore1.com platform-engineer-role-skills-salary"]
+    }
+  ],
+
+  "bridge": [
+    {
+      "title": "Staff / Lead / Principal Software Engineer",
+      "tier": "BRIDGE",
+      "fit_score_pct": 60,
+      "seniority": "OVER-LEVEL for current evidence - do NOT apply now (would fail the interview even if it screens through).",
+      "gap": "Tenure and formal-management scope. Evidenced ~4-5 yrs total, ~1 yr at Senior (07/2025-present). market_profile Lead band = 7+ yrs + 1+ yr people-management (Capital One/TMS Lead); Staff/Principal expect broader multi-team technical ownership. Candidate is a technical/delivery lead of 4 engineers + 2 BAs (real, qa_verdict FF-04) but that is not yet the years or formal people-management the level noun requires. Closes naturally in ~2-3 yrs of sustained senior scope, or sooner with demonstrable cross-team architecture ownership and quantified staff-level impact. Do not over-level: qa_verdict deliberately softened 'Expert' to 'Strong' to hold seniority honest.",
+      "search_keywords": [
+        "(\"Staff Software Engineer\" OR \"Lead Software Engineer\" OR \"Principal Software Engineer\") AND Java AND (\"Spring Boot\" OR microservices) AND (architecture OR \"technical leadership\" OR mentor)"
+      ],
+      "representative_employers": ["Capital One (SmartRecruiters; Lead posted $197.3K-$225.1K)", "Oracle (Principal, 3-5+ yrs)", "NVIDIA (Workday)"],
+      "target_platforms": ["SmartRecruiters", "Workday", "Oracle"],
+      "comp_band": "Posted: Capital One Lead SWE (Python/TypeScript/AWS) $197,300-$225,100 base (SmartRecruiters/TMS, market_profile). Staff total comp higher at pure-tech (Databricks median ~$354K total, aggregate).",
+      "comp_sources": ["market_profile.json comp_bands.posted_in_corpus (Capital One/TMS)", "levels.fyi Databricks (aggregate)"]
+    },
+    {
+      "title": "AI / Machine Learning Engineer / GenAI (LLM/RAG) Engineer",
+      "tier": "BRIDGE",
+      "fit_score_pct": 55,
+      "seniority": "Mid (as an AI-adjacent backend engineer), not senior ML.",
+      "gap": "Real but thin AI evidence: one RegTech RAG + agentic-workflow bullet (KYC/AML/Basel III) plus a DeepLearning.AI/Stanford ML Specialization cert and PyTorch/Scikit-Learn on the skills line. Demand is the hottest in the market (RAG/LLM skills draw 3-5x callback rate vs backend alone), so the upside is large - but the resume shows no production ML metrics, no shipped model/eval numbers, and the RAG bullet's prototype-vs-production scope is unclear (qa_verdict HM-1). Closes with: (1) one quantified, honestly-scoped production GenAI/RAG outcome, (2) deeper applied-ML fundamentals (evaluation, vector DBs, embeddings, model serving), (3) reframing the summary to lead with the AI-engineering angle. Best played as 'Backend/Platform Engineer building LLM/RAG systems' rather than research ML.",
+      "search_keywords": [
+        "(\"AI Engineer\" OR \"Machine Learning Engineer\" OR \"GenAI Engineer\" OR \"LLM Engineer\") AND (RAG OR \"Retrieval-Augmented Generation\" OR LLM OR agentic) AND Python AND (PyTorch OR \"machine learning\")"
+      ],
+      "representative_employers": ["Cohere (Ashby)", "Databricks (Greenhouse)", "Capital One (applied ML)", "fintech RegTech/compliance-AI startups"],
+      "target_platforms": ["Ashby", "Greenhouse", "SmartRecruiters"],
+      "comp_band": "AI/GenAI engineer $145K-$215K mid, $230K-$340K+ senior (KORE1/ayautomate 2026); GenAI specialist $180K-$450K+ (MyEngineeringPath). Premium over generalist backend.",
+      "comp_sources": ["kore1.com ai-engineer-salary-guide", "ayautomate.com ai-engineer-salary-guide-2026", "myengineeringpath.dev genai-engineer salary", "consultadd.com hire-generative-ai-engineers"]
+    },
+    {
+      "title": "Python Backend Engineer (Python-PRIMARY reqs)",
+      "tier": "BRIDGE",
+      "fit_score_pct": 68,
+      "seniority": "Mid-to-Senior (backend seniority is fine; the gap is language-of-record).",
+      "gap": "Python is the #1 must-have in the market (10/13 postings) and is on the skills line, but qa_verdict RS-1/RS-6 flags that NO bullet demonstrates production Python - the demonstrated stack is Java/Spring on Azure. For Java-primary reqs this candidate is BEST_FIT; for Python-PRIMARY reqs he currently reads as Java-first. Closes fast IF real production Python work exists: add one truthful, quantified Python bullet and reorder Skills > Languages to lead with Python - that single change converts this title from BRIDGE to SMALL_TWEAKS/BEST_FIT. Until an honest Python bullet exists, do not chase Python-primary roles as if they were BEST_FIT.",
+      "search_keywords": [
+        "(\"Backend Engineer\" OR \"Software Engineer\" OR \"Python Engineer\") AND Python AND (AWS OR cloud) AND (\"REST API\" OR microservices) AND SQL"
+      ],
+      "representative_employers": ["Capital One (Python/AWS Lead line; SmartRecruiters)", "Oracle (Python/Java Principal)", "Datadog (Greenhouse)", "Plaid (Greenhouse)"],
+      "target_platforms": ["Greenhouse", "SmartRecruiters", "Oracle"],
+      "comp_band": "Same as Senior SWE / Backend band ($130K-$185K base center-of-mass); Capital One Lead (Python/TS/AWS) posted $197.3K-$225.1K is the Python-primary ceiling reference.",
+      "comp_sources": ["market_profile.json comp_bands.posted_in_corpus (Capital One/TMS)", "payscale.com Senior SWE Spring Boot"]
+    }
+  ],
+
+  "sources": [
+    {"topic": "Senior Java Spring Boot demand + salary", "url": "https://bebee.com/us/jobs/role/senior-backend-engineer-java-spring-boot", "used_for": "2,616+ senior Java Spring Boot backend openings (live demand); $115K-$175K aggregate"},
+    {"topic": "Java Spring Boot req volume", "url": "https://www.glassdoor.com/Job/java-spring-boot-jobs-SRCH_KO0,16.htm", "used_for": "3,537 Java Spring Boot jobs (live demand)"},
+    {"topic": "Senior SWE Spring Boot/Java base salary", "url": "https://www.payscale.com/research/US/Job=Senior_Software_Engineer/Salary/546178ab/Experienced-Spring-Boot-Java-Framework", "used_for": "avg $140,156 base, range $106K-$175K"},
+    {"topic": "Backend Java microservices hourly", "url": "https://www.ziprecruiter.com/Jobs/Backend-Software-Engineer-Java-Microservices", "used_for": "~$48-$69/hr backend Java microservices"},
+    {"topic": "Java fintech remote demand + rate", "url": "https://www.indeed.com/q-fintech-java-l-remote-jobs.html", "used_for": "live fintech Java remote demand; ~$56.70/hr avg"},
+    {"topic": "Remote fintech SWE roles", "url": "https://builtin.com/jobs/remote/dev-engineering/fintech", "used_for": "live remote fintech SWE demand"},
+    {"topic": "Fintech SWE NYC salary + volume", "url": "https://www.ziprecruiter.com/Jobs/Fintech-Software-Engineer/-in-New-York,NY", "used_for": "$132.3K-$190.7K, top ~$226K NYC fintech"},
+    {"topic": "Fintech senior dev salary", "url": "https://www.glassdoor.com/Salary/Fintech-Senior-Software-Developer-Salaries-E816003_D_KO8,33.htm", "used_for": "senior fintech dev $142.1K-$221.6K"},
+    {"topic": "Fintech comp aggregate", "url": "https://6figr.com/us/salary/fintech", "used_for": "fintech $129K-$343K"},
+    {"topic": "Capital One Senior SWE Java posting salary", "url": "https://www.capitalonecareers.com/job/mclean/senior-software-engineer-java-angular/1732/88434817824", "used_for": "posted $158.6K-$181K McLean / $144.2K-$164.6K Richmond (URL 404'd on direct fetch 2026-08-02; range surfaced via 2026 search snippet - treat as reported, not re-verified live)"},
+    {"topic": "Capital One Senior SWE comp aggregate", "url": "https://www.levels.fyi/companies/capital-one/salaries/software-engineer", "used_for": "Capital One SWE $135K-$520K+ (aggregate)"},
+    {"topic": "Stripe Senior/backend comp aggregate", "url": "https://www.levels.fyi/companies/stripe/salaries/software-engineer", "used_for": "Stripe SWE $208K-$860K+ total; backend ~$199K-$630K (aggregate)"},
+    {"topic": "Full-stack demand (React/Node/TS)", "url": "https://www.nucamp.co/blog/most-in-demand-full-stack-skills-in-2026-react-node-typescript-and-beyond", "used_for": "React+Node+TypeScript top full-stack config 2026; $118K-$148K mid-senior, $165K+ senior TS/Next.js"},
+    {"topic": "Full Stack Engineer salary", "url": "https://www.glassdoor.com/Salaries/full-stack-engineer-salary-SRCH_KO0,19.htm", "used_for": "avg $127,415 (range $96,845-$169,168)"},
+    {"topic": "Platform/DevOps engineer demand + salary", "url": "https://www.recruitingfromscratch.com/blog/devops-platform-engineer-salary-in-2026-real-data-from-1-9-million-job-postings-18d84", "used_for": "median $182K (real job-posting data)"},
+    {"topic": "Platform engineer role/skills/salary", "url": "https://www.kore1.com/platform-engineer-role-skills-salary/", "used_for": "Gartner 80% platform teams by end-2026; mid $120K-$175K base"},
+    {"topic": "AI/GenAI engineer demand + salary", "url": "https://www.kore1.com/ai-engineer-salary-guide/", "used_for": "$145K-$310K real offer data; RAG/LLM 3-5x callback rate"},
+    {"topic": "GenAI engineer salary breakdown", "url": "https://myengineeringpath.dev/genai-engineer/salary/", "used_for": "$180K-$450K+ GenAI"},
+    {"topic": "SWE job market 2026 outlook", "url": "https://www.finalroundai.com/blog/software-engineering-job-market-2026", "used_for": "backend/infra largest hiring category; AI familiarity premium"},
+    {"topic": "Frozen anchor comp/platform/keywords", "url": "onboarding/mahmudul-khan/market_profile.json", "used_for": "posted bands (GDMS/Western Digital/NVIDIA/Capital One-TMS), platform_mix, must-have keyword weights, title_variants, seniority bands"}
+  ],
+
+  "summary": "Strongest path: apply immediately and as-is to Senior Software Engineer (Backend, Java/Spring) [92], Backend/Senior Backend Engineer [91], Software Engineer, Payments & Digital Banking [90], and base Software Engineer III [89] - the optimized resume matches all 15 market must-haves (keyword weight 30/30) and demonstrates senior backend depth in the bullets, not just the skills line. Two SMALL_TWEAKS titles are worth pursuing with truthful, optimizer-ready edits: Full Stack SWE [78->83] (reframe summary to full-stack, lead Skills with React/Angular/Node/TypeScript, front-load the SSO-spans-frontend bullet - only if he can defend frontend on a screen) and Cloud/Platform-leaning SWE on Azure [80->84] (promote the AKS/GitLab-CI/Docker bullet, add a delivery-model clause, quantify only with a real number). BRIDGE titles - Staff/Lead (tenure/management gap, do not over-level), AI/ML/GenAI (hot demand but only one RAG bullet + a cert), and Python-primary backend (Python is the #1 must-have but invisible in bullets) - are honestly out of reach today without new evidence. Expect base ~$130K-$185K for senior backend/fintech (posted: Capital One $144K-$181K; NVIDIA senior $152K-$287.5K), $110K-$148K for generalist SWE (Western Digital posted), and top-tier pure-tech total comp into the $260K-$800K range. Platform reality for HIS target list: strict-tier ATS (Workday, iCIMS, Oracle, SmartRecruiters) dominate the high-pay banking/fintech employers, so the QA-verified clean single-column DOCX and exact-keyword phrasing carry the most weight where it counts."
+}

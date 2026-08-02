@@ -1,0 +1,86 @@
+{
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "captured_on": "2026-08-01",
+  "captured_by": "onboarding-orchestrator",
+  "purpose": "Operator/client attestations answering audit.json candidate_questions. Evidence basis for optimizer additions and final-qa reconciliation. NOT to be passed to blind lenses (independent-reauditor, recruiter-simulator, hiring-manager-simulator).",
+  "run_parameters": {
+    "pass_threshold": 95,
+    "pass_threshold_note": "Operator override from default 85.",
+    "aggressiveness": "aggressive",
+    "standards_version": 1,
+    "standards_reused_in_window": true
+  },
+  "answers": [
+    {
+      "id": "CQ-1",
+      "linked_findings": ["ATS-WD-01", "SmartRecruiters-knockout"],
+      "topic": "work_authorization",
+      "operator_answer": "F-1 STEM OPT",
+      "end_date": null,
+      "directive": "May appear on resume as a concise work-authorization line and MUST stay consistent with SmartRecruiters/Workday knockout answers. No end date provided.",
+      "consistent_with_prior_run_memory": true
+    },
+    {
+      "id": "CQ-2",
+      "linked_findings": ["SEN-01", "BP-02"],
+      "topic": "experience_framing",
+      "operator_answer": "Frame as 5 years total data/analytics experience (Wipro Data Analyst + Data Engineer roles combined).",
+      "directive": "Keep '5 years total' framing. Remove/soften unsubstantiated superlative 'Expert' per best_practices (BP-02) — replace with evidence-based phrasing; the framing choice does not require retaining 'Expert'."
+    },
+    {
+      "id": "CQ-3",
+      "linked_findings": ["STR-01"],
+      "topic": "employment_gap",
+      "operator_answer": "Jun 2023 - Jun 2024 gap = full-time MS at Saint Louis University (graduated Dec 2024). Surface it to bridge the gap.",
+      "directive": "Surface the Saint Louis University MS (with dates / in-progress framing) in Education to bridge the timeline gap."
+    },
+    {
+      "id": "CQ-4",
+      "linked_findings": ["QNT-01"],
+      "topic": "metric_defensibility",
+      "operator_answer": "Most metrics defensible; soften a few.",
+      "directive": "Keep defensible metrics. Soften the boldest / least-substantiated ones (e.g. 99.9% reliability, 500GB daily, -60% manual effort) into more conservative or approximate phrasing. Note each softened metric in the changelog; leave verified ones intact. Do NOT invent or inflate any number."
+    },
+    {
+      "id": "CQ-5",
+      "linked_findings": ["KW-01"],
+      "topic": "data_modeling",
+      "operator_answer": "CONFIRMED REAL: Star schema / Kimball dimensional modeling, Data marts, 3NF / normalized modeling, Data Vault.",
+      "directive": "Add these in the market's exact phrasing, grounded in real work context (already implied via SCD Type 2 + Medallion). Evidence-backed per auditor."
+    },
+    {
+      "id": "CQ-6",
+      "linked_findings": ["KW-05"],
+      "topic": "infrastructure_as_code",
+      "operator_answer": "CONFIRMED REAL: Terraform, CloudFormation, ARM/Bicep, Ansible/ArgoCD.",
+      "directive": "Add in exact phrasing. Operator reaffirmed all four are genuine and interview-defensible after explicit breadth-risk warning."
+    },
+    {
+      "id": "CQ-7",
+      "linked_findings": ["KW-06", "KW-07"],
+      "topic": "nosql_and_orchestration",
+      "operator_answer": "CONFIRMED REAL: MongoDB, DynamoDB, Cassandra, Kubernetes/Helm.",
+      "directive": "Add in exact phrasing. Operator reaffirmed all genuine after explicit breadth-risk warning."
+    },
+    {
+      "id": "CQ-8",
+      "linked_findings": ["KW-08"],
+      "topic": "emerging_stack",
+      "operator_answer": "CONFIRMED REAL: GenAI/LLM data pipelines (vector DBs, embeddings, RAG), Apache Flink, Trino/Presto, data catalog/lineage + semantic-metrics layer + reverse-ETL.",
+      "directive": "Add in exact phrasing, grounded in real project context. Operator reaffirmed all genuine and interview-defensible after an explicit warning that emerging-tier breadth carries the highest crumble/fabrication risk."
+    },
+    {
+      "id": "CQ-9",
+      "linked_findings": ["ATS-GEN-03"],
+      "topic": "location",
+      "operator_answer": "NOT PROVIDED YET.",
+      "directive": "Use a clearly-marked placeholder in the header (e.g. City, ST) — do NOT invent a real city. Surface as an unresolved candidate question in the final package."
+    }
+  ],
+  "orchestrator_notes": [
+    "Operator selected all 19 specific technologies across modeling/IaC/NoSQL/emerging and, after an explicit warning that over-claiming breadth tends to lower the reconciled score and can trigger blocking crumble/fabrication flags, chose 'All 19 are truly real - use them all'.",
+    "Additions are operator-attested real experience, not orchestrator inference. Blind lenses will still probe; high-crumble claims surface to the operator in the loop, resolved (not waived) via this attestation where applicable.",
+    "Anti-fabrication guardrail remains in force: no number invented or inflated; softened metrics only reduce overclaim."
+  ]
+}

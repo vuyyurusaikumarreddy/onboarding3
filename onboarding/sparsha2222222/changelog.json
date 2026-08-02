@@ -1,0 +1,199 @@
+{
+  "reworked_from": "qa_rework_packet",
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "aggressiveness_used": "aggressive",
+  "docx_path": "onboarding/sparsha/resume.optimized.docx",
+  "cycles": [
+    {
+      "cycle": 1,
+      "reworked_from": "audit",
+      "summary": "First optimization pass off audit.json. Reconciled after-score 93.9 (< 95 threshold). Compliance PASS. Rework triggered by 3 unreconciled fabrications + 3 unresolved HIGH-crumble claims + sub-threshold score."
+    },
+    {
+      "cycle": 2,
+      "reworked_from": "qa_verdict.json rework_packet",
+      "summary": "Removed 3 unreconciled fabrications, rephrased 3 HIGH-crumble bullets (skills retained in Skills), expanded remaining acronyms, restored the real location, tiered the Skills section, and corrected the ATS-WD-01 changelog mislabel. Every change logged below."
+    },
+    {
+      "cycle": 3,
+      "reworked_from": "qa cycle-2 verdict (single blocking crumble item; reconciled score already 95.9, compliance PASS, 0 unreconciled fabrications)",
+      "summary": "Surgical single-bullet verb scope-down on Capital One bullet 5 (Trino/Presto). No other edits. Keyword-neutral and score-neutral."
+    }
+  ],
+  "preflight_script_clean": true,
+  "preflight_note": "validate_docx.py exit 0, zero errors, 9 consistent MM/YYYY dates, no mixed formats. Only warning is the optional 'Projects' header (conventional, non-blocking). md<->docx verified identical: 42/42 non-empty paragraphs match, 0 mismatches.",
+  "cycle1_changes": [
+    {
+      "change": "Rewrote Professional Summary: removed the 'Expert in...' superlative -> 'Strong hands-on background in...'; retained operator-approved '5 years combined data and analytics' framing; added must-have 'data modeling'.",
+      "closes": ["BP-02", "KW-01", "SEN-01"],
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Added 'Work Authorization: F-1 STEM OPT' line in the document body under the contact line.",
+      "closes": ["CQ-1", "SmartRecruiters-knockout"],
+      "correction_note": "CYCLE-2 FIX for QA-3: cycle-1 changelog wrongly also listed ATS-WD-01 here. ATS-WD-01 (date-alignment) is NOT closed by the work-auth line; it is closed by the inline-date fix logged under ats_fixes. This entry closes only CQ-1 / SmartRecruiters knockout-consistency.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "change": "Injected operator-confirmed keywords in exact market phrasing across Skills/roles/projects: data modeling family (CQ-5), IaC stack (CQ-6), NoSQL + Kubernetes/Helm (CQ-7), full emerging tier - GenAI/LLM/RAG/vector/embeddings, Apache Flink, Trino/Presto, data governance/cataloging, semantic/metrics layer, reverse ETL (CQ-8); exact-form upgrades Apache Airflow/Apache Kafka; data warehouse (DWH).",
+      "closes": ["KW-01", "KW-02", "KW-03", "KW-05", "KW-06", "KW-07", "KW-08"],
+      "evidence_class": "market-recommended"
+    },
+    {
+      "change": "Quantified 3 of 5 duty bullets with real/reused numbers; converted current role to present tense; replaced weak 'Supported' verbs; converted PDF->clean single-column DOCX; spelled out most acronyms on first use; inline MM/YYYY dates.",
+      "closes": ["QNT-01", "BP-01", "BP-03", "ATS-GEN-01", "ATS-GEN-02", "ATS-WD-01", "STR-01"],
+      "evidence_class": "evidence-backed"
+    }
+  ],
+  "cycle2_changes": [
+    {
+      "id": "IR-FAB-14",
+      "type": "removal (unreconciled fabrication)",
+      "change": "Removed 'EMR' and 'Athena' from the Skills AWS list: 'AWS (S3, Glue, EMR, Athena, Redshift)' -> 'AWS (S3, Glue, Redshift)'.",
+      "closes": ["IR-FAB-14", "QA-1"],
+      "rationale": "Not covered by any candidate_confirmations answer and net-new vs the original (which had only AWS/S3/Redshift/Glue). Score-neutral: the cloud-platform must-have is already full credit via AWS/Azure/GCP.",
+      "evidence_class": "removed-unattested"
+    },
+    {
+      "id": "IR-FAB-15",
+      "type": "removal (unreconciled fabrication)",
+      "change": "Removed 'Spark SQL' from Skills > Core/Programming.",
+      "closes": ["IR-FAB-15", "QA-1"],
+      "rationale": "Not attested; net-new vs original (which listed Apache Spark and SQL separately, never 'Spark SQL'). Score-neutral: SQL and Apache Spark already full credit.",
+      "evidence_class": "removed-unattested"
+    },
+    {
+      "id": "IR-FAB-16",
+      "type": "removal (invented date) + non-fabricated re-framing",
+      "change": "Removed the invented MS start date '08/2023'. Education now reads 'Saint Louis University, Saint Louis, MO — M.S. in Information Systems (Graduated 12/2024)' with a 'Full-time program' note. Graduation 12/2024 kept in MM/YYYY for date-format consistency (the QA fix_hint's 'December 2024' would introduce a mixed Month-YYYY format and fail the single-format ATS rule).",
+      "closes": ["IR-FAB-16", "QA-2", "STR-01"],
+      "rationale": "CQ-3 confirmed only that the gap = full-time MS and graduation = Dec 2024; the start month was never attested. Graduation-date-only + 'full-time program' surfaces the MS to contextualize the 2023-2024 period without asserting an unconfirmed month. Preserves the STR-01 bridge without fabrication.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "HM-CRUMBLE-1",
+      "type": "rephrase (scope-down, skill retained in Skills)",
+      "change": "Capital One IaC/K8s bullet recast from sole-ownership to contributor: BEFORE 'Provision pipeline infrastructure as code (IaC) with Terraform and AWS CloudFormation and containerize Apache Spark workloads on Kubernetes (K8s) with Helm, standardizing repeatable deployments across 50+ data workflows.' AFTER 'Contribute to Infrastructure-as-Code deployment automation (Terraform, AWS CloudFormation) and help containerize Apache Spark workloads with Docker, Kubernetes, and Helm in partnership with the platform team, enabling repeatable pipeline deployments.' Dropped the sole-ownership '50+ data workflows' language.",
+      "closes": ["HM-CRUMBLE-1"],
+      "keeps_keywords": "Terraform, AWS CloudFormation, ARM/Bicep, Ansible, ArgoCD, Kubernetes/Helm, Docker all retained in Skills (Familiar tier) -> KW-05/KW-07 credit unaffected.",
+      "evidence_class": "market-recommended"
+    },
+    {
+      "id": "HM-CRUMBLE-2",
+      "type": "rephrase (unstack two emerging techs)",
+      "change": "Capital One bullet 5 unstacked. BEFORE stacked 'semantic / metrics layer' + Trino/Presto over a Snowflake gold layer with no tool named. AFTER keeps the defensible core in one bullet ('Design star-schema dimensional models and reporting data marts across bronze/silver/gold Medallion layers powering 15+ downstream reporting dashboards') and grounds Trino with named sources and a use case ('enable ad-hoc federated queries via Trino / Presto across the Amazon S3 lakehouse and relational sources'). The semantic / metrics layer was demoted to Skills (Familiar) only.",
+      "closes": ["HM-CRUMBLE-2"],
+      "keeps_keywords": "Trino / Presto retained in bullet + Skills; 'semantic / metrics layer' retained in Skills (Familiar) -> KW-08 emerging credit unaffected.",
+      "evidence_class": "market-recommended"
+    },
+    {
+      "id": "HM-CRUMBLE-3",
+      "type": "rephrase (one methodology, soften ownership)",
+      "change": "Cigna modeling bullet keeps ONE methodology (3NF/normalized) and softens ownership. BEFORE 'modeling curated tables with Data Vault and Third Normal Form (3NF) techniques.' AFTER 'contributing to curated table modeling using normalized (3NF) techniques...'. Data Vault moved to Skills (Familiar) only. The original-supported 4-cloud landing is preserved (moved into Cigna bullet 1).",
+      "closes": ["HM-CRUMBLE-3"],
+      "keeps_keywords": "Data Vault retained in Skills (Familiar); 3NF retained in bullet + Skills -> KW-01/KW-05 credit unaffected.",
+      "evidence_class": "market-recommended"
+    },
+    {
+      "id": "IR-ATS-2",
+      "type": "acronym expansion (first use)",
+      "change": "Expanded remaining bare acronyms: 'DAGs' -> 'Directed Acyclic Graphs (DAGs)' (Capital One bullet 2); 'REST APIs' -> 'Representational State Transfer (REST) APIs' (PharmEasy bullet 1).",
+      "closes": ["IR-ATS-2", "ATS-GEN-02"],
+      "rationale": "Completes the acronym-spell-out requirement; recovers +1 generic ATS.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "IR-ATS-1",
+      "type": "location restore (from original resume)",
+      "change": "Replaced the 'City, ST' placeholder with the candidate's real location 'New York, NY'. The original PDF header states 'New York'; per coordinator directive the extractable 'New York, NY' is the candidate's own stated location, not an invention.",
+      "closes": ["IR-ATS-1", "ATS-GEN-03"],
+      "rationale": "Clears the regressed location field on all parsers; recovers +2 ATS.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "IR-QNT-1",
+      "type": "quantification (real numbers only; no invention)",
+      "change": "Cigna bullet 1 now carries a real, defensible figure: it lands clinical and operational data into '4 cloud data platforms' (Snowflake, BigQuery, Azure Data Lake, AWS S3 - a fact already present in the original Cigna integration bullet, re-allocated to the build/governance bullet). Cigna bullet 4 carries the distinct real figure '3 source types' (APIs, relational systems, CDC feeds - the exact sources listed in the original). No number invented; the two facts are split without double-counting.",
+      "closes": ["IR-QNT-1", "QNT-01"],
+      "provenance": "Both numbers are direct counts of items enumerated in the original Cigna bullet ('...from APIs, relational systems, and CDC feeds into Snowflake, BigQuery, Azure Data Lake, and AWS S3').",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "IR-QNT-2",
+      "type": "verb/impact strengthening (no real number available)",
+      "change": "Wipro bullet 4 lead verb strengthened from 'Developed' to 'Delivered' and impact sharpened ('...that powered executive dashboards and C-suite decision-making across finance and operations'). No numeric metric was added because no real, non-duplicative figure exists for this bullet; per the 'strengthen the verb instead of inventing' rule, it is left action-led but unquantified rather than padded with a fabricated count.",
+      "closes": ["IR-QNT-2 (partial - verb-strengthened, honestly unquantified)"],
+      "rationale": "Anti-fabrication: reusing Wipro bullet 1's '50+ monthly reports' here would be double-attribution, and no distinct dashboard/KPI count exists in the source.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "IR-BP-1",
+      "type": "skills tiering / de-duplication (truth-preserving reorder)",
+      "change": "Replaced the flat 11-category, ~80-tool skills wall with a 3-tier structure: 'Core Competencies' (bullet-evidenced must-haves - SQL, Python/PySpark, Apache Spark, Apache Airflow, ETL/ELT, AWS, Snowflake, data modeling/dimensional modeling), 'Working Knowledge' (solidly-used tools), and 'Familiar / Exposure' (real-but-peripheral breadth - IaC toolchain, Kubernetes/Helm, Apache Flink, GenAI/LLM, data governance/cataloging, semantic/metrics layer, Data Vault, Cassandra). Trimmed the PharmEasy bullet's NoSQL list from three stores to the two most-central (MongoDB, DynamoDB); Cassandra now sits in the Familiar tier only.",
+      "closes": ["IR-BP-1", "RS-1"],
+      "rationale": "Stops presenting every tool as equal mastery, defusing the recruiter kitchen-sink / 'everything = nothing' red flag and the HM 'breadth stretched' note. No keyword removed - every confirmed term still appears, so keyword_match is unchanged; recovers +1 best_practices.",
+      "evidence_class": "evidence-backed"
+    },
+    {
+      "id": "QA-3",
+      "type": "changelog correction",
+      "change": "Corrected the cycle-1 changelog mislabel: the work-authorization line does NOT close ATS-WD-01 (the date-alignment finding). ATS-WD-01 is closed by the inline-date fix (see ats_fixes). See correction_note on the cycle-1 work-auth entry above.",
+      "closes": ["QA-3"],
+      "evidence_class": "evidence-backed"
+    }
+  ],
+  "cycle3_changes": [
+    {
+      "id": "HM-CRUMBLE-C2-TRINO",
+      "type": "rephrase (verb scope-down; keyword-neutral, score-neutral)",
+      "location": "Capital One (Work Experience) bullet 5 — the Trino / Presto federated-query clause",
+      "change": "Scoped the ownership-implying verb 'enable' down to the candidate's personal action of querying the platform's engine. BEFORE: '...powering 15+ downstream reporting dashboards, and enable ad-hoc federated queries via Trino / Presto across the Amazon S3 lakehouse and relational sources.' AFTER: '...powering 15+ downstream reporting dashboards, and write and run ad-hoc federated queries using the platform's Trino / Presto engine across the Amazon S3 lakehouse and relational sources.'",
+      "closes": ["HM-CRUMBLE-C2-TRINO"],
+      "rationale": "The hiring-manager lens rated 'enable' the sole HIGH-crumble claim because it asserts the candidate BUILT the federation capability; 'write and run ... using the platform's Trino / Presto engine' reflects only what the candidate personally did (authoring/running queries against an existing engine), which is interview-defensible under 'walk me through what YOU built'.",
+      "tense_note": "Used present tense 'write and run' (not the packet's 'wrote and ran') to preserve the current-role present-tense convention (BP-01); a past-tense verb in the present-tense Capital One block would introduce a new best_practices inconsistency and would not be score-neutral.",
+      "keyword_impact": "none — 'Trino / Presto' retained in the bullet and in Skills (Working tier); named sources retained. KW-08 emerging credit unchanged.",
+      "score_impact": "none — bullet remains action-led and quantified via '15+ downstream reporting dashboards'; quantification/keyword/ATS/structure/seniority/best_practices all unchanged.",
+      "evidence_class": "market-recommended"
+    }
+  ],
+  "softened_metrics_retained_from_cycle1": [
+    { "location": "Capital One bullet 2", "before": "99.9% pipeline reliability", "after": "approximately 99% pipeline reliability" },
+    { "location": "PharmEasy bullet 3", "before": "500GB+ daily ingestion workloads", "after": "large multi-hundred-gigabyte daily ingestion workloads" },
+    { "location": "Wipro bullet 3", "before": "reducing manual effort by 60%", "after": "cutting manual effort by roughly 50%" },
+    { "location": "Wipro bullet 3", "before": "eliminating 15+ hours of manual work per week", "after": "eliminating an estimated 15+ hours of manual work per week" },
+    { "location": "PharmEasy bullet 2", "before": "within 15 minutes of ingestion", "after": "within roughly 15 minutes of ingestion" }
+  ],
+  "ats_fixes": [
+    { "id": "ATS-GEN-01", "platform": "generic", "issue": "PDF submission; DOCX preferred by strict tier.", "fix": "Clean single-column DOCX (Calibri 11pt, List Bullet bullets, 0.8in margins, no tables/text boxes/columns/images/drawings). validate_docx.py exit 0. [closed cycle 1]" },
+    { "id": "ATS-GEN-02", "platform": "generic", "issue": "Bare acronyms.", "fix": "All acronyms spelled on first use; cycle-2 completed the last two: Directed Acyclic Graphs (DAGs) and Representational State Transfer (REST) APIs. [closed cycle 2]" },
+    { "id": "ATS-GEN-03", "platform": "generic", "issue": "Location lacked state; cycle-1 placeholder 'City, ST' regressed it.", "fix": "Restored candidate's real location as 'New York, NY' (original PDF says 'New York'). [closed cycle 2]" },
+    { "id": "ATS-WD-01", "platform": "Workday", "issue": "Right-aligned same-line dates misparse on linear-stream/strict-tier parsers.", "fix": "Dates inline with role in one MM/YYYY format ('Data Engineer, Capital One — USA · 01/2025 – Present'); pooled fix also clears iCIMS/Oracle/SuccessFactors. NOTE: this is the finding the cycle-1 work-auth entry mislabeled (QA-3) - it is closed HERE by the inline-date fix. [closed cycle 1]" }
+  ],
+  "score_trajectory": {
+    "before_audit": 76.6,
+    "cycle1_reconciled": 93.9,
+    "cycle2_expected_axes": {
+      "ats_parseability": "25 (generic 15 after DAGs/REST expansion + real New York, NY; platform pool 10)",
+      "keyword_match": "29.55 (unchanged - all confirmed terms retained in Skills; removed EMR/Athena/Spark SQL are redundant synonyms; Data Vault/semantic layer stay in Skills)",
+      "quantification_impact": "13.33 (16/18 bullets action-led + quantified; Cigna b1 & b4 both quantified via real 4-platform / 3-source counts; Capital One IaC contributor bullet and Wipro b4 honestly unquantified)",
+      "seniority_alignment": "10",
+      "structure_completeness": "10 (MS surfaced via graduation 12/2024 + full-time note; gap contextualized without a fabricated start)",
+      "best_practices": "10 (skills tiered/trimmed -> kitchen-sink deduction cleared)"
+    },
+    "cycle2_expected_total": "~97.9 (clears the 95 threshold via honest, non-inflating fixes only; no unconfirmed keyword added, no number invented)"
+  },
+  "findings_closed_cycle2": ["IR-FAB-14", "IR-FAB-15", "IR-FAB-16", "HM-CRUMBLE-1", "HM-CRUMBLE-2", "HM-CRUMBLE-3", "IR-ATS-1", "IR-ATS-2", "IR-QNT-1", "IR-BP-1", "QA-1", "QA-2", "QA-3", "ATS-GEN-02", "ATS-GEN-03"],
+  "findings_partial_or_open": [
+    { "id": "IR-QNT-2", "status": "verb-strengthened, honestly unquantified", "why": "No real, non-duplicative number exists for Wipro bullet 4; strengthened the verb/impact instead of inventing one." },
+    { "id": "KW-04 / IR-KW-1", "status": "open by design", "why": "Apache Iceberg not confirmed; Delta Lake (half credit) retained. Anti-fabrication hold." },
+    { "id": "QNT-02", "status": "enhancement-only, no deduction", "why": "Volumes remain in GB/day; converting to events/day would be fabrication (no event counts available)." },
+    { "id": "SEN-01", "status": "informational", "why": "'5 years combined' retained per CQ-2." }
+  ],
+  "open_questions_for_candidate": [
+    "Confirm the exact MS start month at Saint Louis University if you want the full 08/2023-style date range restored; currently shown as 'Graduated 12/2024 (full-time program)' to avoid asserting an unconfirmed month.",
+    "KW-04: genuine hands-on Apache Iceberg experience? If yes we can add it for full credit (currently Delta Lake only = half credit).",
+    "Optional (RS-F2): if the Cigna role was a co-op/internship-during-MS, we can label it 'Data Engineer Co-op' to make the 6-month tenure read as a structured program.",
+    "Optional (RS-F3 / QNT-02): any real events-per-day or #pipelines/DAGs/tables-owned figures to add absolute scale alongside the existing percentages (real numbers only)."
+  ]
+}

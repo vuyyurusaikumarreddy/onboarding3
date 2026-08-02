@@ -1,0 +1,24 @@
+A. Senior Software Engineer @ M&T — metrics (role is 0/6 quantified now): 
+1. FDX API — throughput and/or latency (e.g., "X req/s", "p95 Y ms")?:Add some answerable numbers
+2. Number of third-party aggregators / data providers integrated? Many, Add some answerable numbers
+3. Azure — uptime % and/or cost savings achieved?:Add some answerable numbers
+4. Q2 platform migration — size (# accounts, records, or services migrated)?: 60,000 small businesses , 400,000+ users. Millions of accounts. 
+5. Number of engineers you mentor / lead?: Leading 4 engineers 2 BAs
+
+B. Other unquantified counts:
+6. How many engineering interns did you mentor?: 2
+7. How many downstream dependencies did the WireMock suite simulate?:15-20
+8. Any measurable reliability/coverage gain (e.g., test coverage %, recovery-time reduction %) from the integration suite or circuit breaker?: Add some reliable numbers
+
+C. Dates:
+9. UB B.S. Computer Science & Engineering — graduation month + year (and is it completed)?: Jan 2019 to May 2022. Completed graduation. 
+10. ML Specialization (DeepLearning.AI/Stanford Online) — completion month + year?:Completed dec 2024
+
+D. Title confirmation:
+11. Is "Senior Software Engineer" your official M&T title as of ~July 2025? (Confirms the Senior/lead framing stays defensible.):Yes
+
+
+1. FDX API — real throughput and/or latency the candidate could point to (e.g., "~X req/s", "p95 ~Y ms")?: 200kreq/min
+2. Azure — real uptime % (SLA or observed) and/or actual cost savings?: 99.95% uptime
+3. Aggregators — the real count of third-party aggregators/data providers integrated?:10+(Q2, AFS, Yodlee, Intuit, DCX, FDX, TSYS, etc..)
+4. Reliability/coverage — a real test-coverage % (or before→after), or an actual recovery-time / incident reduction from the WireMock suite / circuit breaker?:around 20+ downstreams across all applications.

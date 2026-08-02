@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "researched_on": "2026-07-07",
+  "refresh_after_days": 30,
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-07-07",
+      "note": "Initial seed: generic baseline, DOCX rendering rules, and 8 platform rulesets. Strict tier: Workday, iCIMS, Oracle Taleo/ORC, SAP SuccessFactors. Modern tier: Greenhouse, SmartRecruiters, Lever, Ashby."
+    }
+  ],
+  "generic_baseline": [
+    "DOCX preferred as the submitted format; PDF acceptable only when text-selectable (never image-based or scanned).",
+    "Single-column layout only; no multi-column sections anywhere.",
+    "Standard section headers only: Professional Summary, Work Experience, Skills, Education, Certifications.",
+    "No tables, text boxes, images, icons, skill bars, or drawing objects — the top cause of parse failures on strict-tier platforms.",
+    "Contact info (email, phone, LinkedIn) in the document body, never in a header or footer.",
+    "Name, email, phone, LinkedIn, and city/state present and plainly extractable as text.",
+    "One consistent date format throughout — MM/YYYY, with month + year on every date.",
+    "Abbreviations spelled out on first use with the acronym alongside, e.g. 'Customer Relationship Management (CRM)'.",
+    "Reverse-chronological work history with clear title / company / dates / description delineation per role."
+  ],
+  "docx_rules": {
+    "base_font": "Calibri or Arial, 11pt, set on the Normal style (applies document-wide)",
+    "name_line": "first line, 16-18pt, bold, centered",
+    "contact_line": "one paragraph directly under the name (email · phone · LinkedIn), in the body",
+    "section_headers": "13-14pt, bold, conventional names only",
+    "bullets": "built-in 'List Bullet' paragraph style, 1-2 lines each",
+    "layout": "single column; zero tables / text boxes / columns / images / drawing objects",
+    "margins": "0.75-1.0 inch all sides",
+    "spacing": "line spacing 1.0-1.15, ~6pt after each paragraph",
+    "dates": "inline with the role, e.g. 'Senior Backend Engineer, Acme — 03/2021–Present', one format throughout"
+  },
+  "platforms": [
+    {
+      "name": "Workday",
+      "id_prefix": "WD",
+      "tier": "strict",
+      "segment": "~Fortune 500 heavy",
+      "rules": [
+        "Dates right-aligned on the same line as a left-aligned job title get merged or misplaced — flag same-line split alignment; dates belong inline with the title/company.",
+        "DOCX parses more reliably than PDF; flag design-tool PDFs.",
+        "No tables, text boxes, or header/footer content (contact info in header/footer is often dropped).",
+        "Abbreviations should appear with the full term + acronym.",
+        "Exact title/keyword phrasing from the JD scores higher than a semantic equivalent — flag where the candidate's term diverges from the posting's wording."
+      ]
+    },
+    {
+      "name": "Greenhouse",
+      "id_prefix": "GH",
+      "tier": "modern",
+      "segment": "tech / scale-up heavy; forgiving layout, strict field extraction",
+      "rules": [
+        "Clean, conventional section headers required — 'Work Experience' parses, 'My Journey' does not.",
+        "Must confidently extract Name, Email, Phone, LinkedIn, Current Title, Current Company, Education — flag anything blocking one of these fields.",
+        "File must be text-selectable (not an image-based / scanned PDF).",
+        "Recruiter scorecard mirrors JD nouns/verbs — flag missing role-critical terms that map to likely scorecard attributes."
+      ]
+    },
+    {
+      "name": "iCIMS",
+      "id_prefix": "IC",
+      "tier": "strict",
+      "segment": "retail / healthcare / manufacturing heavy; strictest legacy-class parser",
+      "rules": [
+        "Single column only — columns frequently break and scramble experience order.",
+        "Consistent date format (prefer MM/YYYY); flag mixed US + international date styles.",
+        "All abbreviations spelled out on first use; flag bare acronyms.",
+        "DOCX strongly preferred (historically weaker PDF engine); flag PDF-only design files.",
+        "Clear delineation between job title, company, dates, and description — flag compressed single blocks.",
+        "Role Fit scoring is exact-keyword heavy — flag abbreviations/synonyms where the posting uses a specific term."
+      ]
+    },
+    {
+      "name": "Oracle",
+      "id_prefix": "OR",
+      "tier": "strict",
+      "segment": "Taleo + Oracle Recruiting Cloud; large enterprise & government-contractor heavy",
+      "rules": [
+        "Taleo runs one of the oldest, strictest parsers still in wide use — DOCX strongly preferred; flag PDF-only files.",
+        "Zero tolerance for tables, columns, text boxes, or graphics — Taleo-class parsers scramble these worse than iCIMS.",
+        "Taleo commonly asks the applicant to review/correct parsed fields after upload — every parse error becomes manual re-entry for the operator. Flag anything that would mis-populate name, title, company, or dates.",
+        "Requisition matching is exact-term heavy — flag phrasing that diverges from the posting's exact wording.",
+        "Strict chronological work-history builder — flag missing, ambiguous, or inconsistently formatted dates.",
+        "Oracle Recruiting Cloud (newer product) is more modern but conservative formatting still applies; record findings under one 'Oracle' verdict, noting the product where known."
+      ]
+    },
+    {
+      "name": "SuccessFactors",
+      "id_prefix": "SF",
+      "tier": "strict",
+      "segment": "SAP shops; manufacturing / pharma / global corporates heavy",
+      "rules": [
+        "Legacy-class strictness comparable to Taleo: DOCX preferred, single column, no tables or graphics.",
+        "Parsed fields populate the candidate profile recruiters filter and search on — flag anything blocking clean extraction of name, contact, titles, companies, or education.",
+        "Global deployments mix locale conventions — flag any date ambiguity; one MM/YYYY format throughout.",
+        "Profile search is keyword-driven — flag bare acronyms and missing exact role-critical terms."
+      ]
+    },
+    {
+      "name": "SmartRecruiters",
+      "id_prefix": "SR",
+      "tier": "modern",
+      "segment": "mid-market / enterprise; screening-question heavy",
+      "rules": [
+        "Modern parser — the generic baseline covers most parse risk; flag only true platform-specific violations here.",
+        "The real gate is knockout screening questions (work authorization, years of experience, certifications, licenses). Flag where the resume lacks or contradicts credentials those questions will demand, so the operator's application answers stay consistent with the resume.",
+        "Standard field extraction (contact, current title/company) still applies — flag blockers."
+      ]
+    },
+    {
+      "name": "Lever",
+      "id_prefix": "LV",
+      "tier": "modern",
+      "segment": "tech / startup heavy",
+      "rules": [
+        "Forgiving parser, and reviewers see the original file rendered as-is — visual clarity carries weight alongside parseability.",
+        "Recruiters keyword-search the Lever candidate database long after submission — flag missing exact must-have phrasing; it hurts discoverability even post-application.",
+        "Contact and work-history extraction feed the candidate profile; standard extraction rules apply."
+      ]
+    },
+    {
+      "name": "Ashby",
+      "id_prefix": "AS",
+      "tier": "modern",
+      "segment": "startup / scale-up heavy; modern ML parsing",
+      "rules": [
+        "Most forgiving parser in scope — PDF and DOCX both parse reliably; the generic baseline usually suffices. Flag only true platform-specific violations here.",
+        "The original file renders to reviewers as-is — the top-third, six-second-skim impression carries the weight, not parse tricks. Flag weak top-third content (buried summary, skills below the fold).",
+        "Structured scorecards mirror JD attributes — flag missing role-critical terms likely to map to scorecard fields."
+      ]
+    }
+  ]
+}

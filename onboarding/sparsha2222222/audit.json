@@ -1,0 +1,366 @@
+{
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "seniority_alignment": "aligned",
+  "scored_against": {
+    "market_profile": {
+      "file": "onboarding/sparsha/market_profile.json",
+      "target_title": "Data Engineer",
+      "standards_version": 1,
+      "researched_on": "2026-08-01",
+      "pass_threshold": 95,
+      "pass_threshold_note": "Operator override for this run (default 85)."
+    },
+    "ats_standards": {
+      "file": "knowledge/ats_standards.json",
+      "version": 2,
+      "researched_on": "2026-08-01"
+    },
+    "resume_source": {
+      "file": "clients/Sparsha/SparshaResume.pdf",
+      "format": "PDF (LaTeX-generated, text-selectable, single-column, 2 pages)",
+      "text_selectable": true
+    }
+  },
+  "before_score": 76.6,
+  "before_score_precise": 76.59,
+  "grade_band": "needs_work (>=65); 18.4 points below the 95 pass threshold",
+  "axis_breakdown": [
+    {
+      "axis": "ats_parseability",
+      "weight": 25,
+      "earned": 20.0,
+      "math": "generic 15 -1(PDF vs DOCX) -2(bare acronyms) -1(city w/o state) = 11/15 ; platform pooled 10 -1(right-aligned same-line dates, pooled once) = 9/10 ; total 20/25",
+      "notes": "Genuinely clean single-column, text-selectable, standard headers, consistent Mon-YYYY dates, contact in body. Deductions are the DOCX preference for strict-tier, pervasive bare acronyms, missing state on location, and tab-stop right-aligned dates that strict-tier linear parsers can misplace."
+    },
+    {
+      "axis": "keyword_match",
+      "weight": 30,
+      "earned": 20.0,
+      "math": "matched weight 22 / total weight 33 * 30 = 20.00. must_have 16/20 (SQL,Python,data pipelines,ETL/ELT,Apache Spark,cloud,data warehouse = full; Airflow & Kafka = half as synonyms of Apache Airflow/Apache Kafka; data modeling = 0). nice_to_have 6/10 (dbt,Snowflake,data quality,Databricks,CI/CD full; Iceberg & Kubernetes half via Delta Lake/Docker; Terraform/IaC, dimensional modeling, NoSQL = 0). emerging 0/3.",
+      "notes": "Biggest single deduction bucket (-10). Strong must-have coverage but 'data modeling'/'dimensional modeling' never stated as terms (only implied by SCD Type 2 / Medallion), Airflow & Kafka lack the 'Apache' exact form (half credit), and all emerging terms absent."
+    },
+    {
+      "axis": "quantification_impact",
+      "weight": 15,
+      "earned": 10.59,
+      "math": "12 of 17 experience bullets are action-led AND credibly quantified = 12/17 * 15 = 10.59",
+      "notes": "Quantification quality is good and maps to profile themes (99.9% reliability, 100GB/500GB daily volume, 15-min freshness/latency, 25% cost, 30-40% runtime/throughput). 5 bullets are duty statements with no metric. Volumes are stated in GB/day rather than the profile's flagship events/records-per-day."
+    },
+    {
+      "axis": "seniority_alignment",
+      "weight": 10,
+      "earned": 10.0,
+      "math": "aligned = 10",
+      "notes": "Current title 'Data Engineer' (Capital One), independently builds/maintains production pipelines, owns data-quality/SLA/observability and cost/perf tuning = the profile's Mid/Standard Data Engineer (4-8 yrs) signal. Full credit for the BASE target title. Caveat (0 point impact): the '5 years' figure includes ~2.6 yrs as a Wipro Data Analyst; DE-specific tenure is ~3 yrs -> see SEN-01/candidate question."
+    },
+    {
+      "axis": "structure_completeness",
+      "weight": 10,
+      "earned": 9.0,
+      "math": "start 10; all 4 required sections present (Professional Summary, Professional Experience, Technical Skills, Education) plus Projects & Certifications; -1 (one structural issue: underfilled 2-page layout / unbridged timeline gap) = 9",
+      "notes": "Well-organized: reverse-chronological, skills grouped by category, sensible section order. Page 2 is ~75% empty and the Jun 2023-Jun 2024 gap (MS study period) is not represented on the timeline."
+    },
+    {
+      "axis": "best_practices",
+      "weight": 10,
+      "earned": 7.0,
+      "math": "start 10; -1 (current role in past tense) -1 (subjective 'Expert' superlative) -1 (weak 'Supported' lead verbs) = 7",
+      "notes": "No first-person pronouns, professional email, custom LinkedIn, target-title-led summary, no graphics/skill-bars, consistent dates - all good. Violations are minor/low-severity."
+    }
+  ],
+  "biggest_deduction_axes": [
+    { "axis": "keyword_match", "points_lost": 10.0, "weight": 30 },
+    { "axis": "ats_parseability", "points_lost": 5.0, "weight": 25 },
+    { "axis": "quantification_impact", "points_lost": 4.41, "weight": 15 },
+    { "axis": "best_practices", "points_lost": 3.0, "weight": 10 },
+    { "axis": "structure_completeness", "points_lost": 1.0, "weight": 10 }
+  ],
+  "findings": [
+    {
+      "id": "ATS-GEN-01",
+      "axis": "ats_parseability",
+      "sub_axis": "generic",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "Submitted as a PDF. It is text-selectable so it is 'acceptable' per generic baseline rule 1, but DOCX is preferred everywhere and strongly preferred by the strict tier (Workday, iCIMS, Oracle Taleo/ORC, SuccessFactors) whose parsers read DOCX heading/paragraph structure more reliably. For this title's live mix (3/10 Workday + strict trio active on enterprise targets), convert to a clean single-column DOCX. Cite: generic_baseline[1]; docx_rules."
+    },
+    {
+      "id": "ATS-GEN-02",
+      "axis": "ats_parseability",
+      "sub_axis": "generic",
+      "severity": "medium",
+      "point_impact": 2.0,
+      "description": "Pervasive bare acronyms never spelled out on first use: SQL, ETL/ELT, CDC, SLA, BI, KPI, SCD (Type 2), CI/CD, ACID, API, HIPAA, PL/SQL, AWS. Generic baseline requires 'full term (ACRONYM)' on first use; iCIMS Copilot exact-match Role Fit, Lever search (stems but does NOT expand abbreviations), SuccessFactors/Taleo keyword profiles all penalize bare acronyms. The market_profile even supplies acronym_pairs (e.g. 'Structured Query Language (SQL)', 'Change Data Capture (CDC)'). Cite: generic_baseline[7]; platforms iCIMS/Lever/SF/Oracle rules."
+    },
+    {
+      "id": "ATS-GEN-03",
+      "axis": "ats_parseability",
+      "sub_axis": "generic",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "Location reads 'New York' only - no state. Baseline wants plainly extractable city + state (e.g. 'New York, NY'). Minor but affects clean location extraction on strict-tier profile builders. Cite: generic_baseline[5][6]."
+    },
+    {
+      "id": "ATS-WD-01",
+      "axis": "ats_parseability",
+      "sub_axis": "platform_pooled",
+      "severity": "medium",
+      "point_impact": 1.0,
+      "affects_platforms": ["Workday", "iCIMS", "Oracle", "SuccessFactors"],
+      "description": "Every role/education entry puts the date right-aligned (tab-stop / \\hfill) on the SAME line as the left-aligned company-location, with the job title on the next line. Workday reads a linear text stream and cannot reconstruct tab-split lines; Taleo/iCIMS/SF strict chronological builders can merge or misplace the date, and these platforms ask candidates to review/correct parsed fields (each error becomes manual re-entry). Fix: place the date inline with the role, e.g. 'Data Engineer, Capital One - Jan 2025-Present'. Deducted ONCE from the platform pool per rubric; the four strict-tier verdicts reference this same finding. Modern tier (Greenhouse/Lever/Ashby/SmartRecruiters) is unaffected. Cite: Workday rule 1; Oracle rules 3&5; iCIMS rules 2&5; SF rule 3."
+    },
+    {
+      "id": "KW-01",
+      "axis": "keyword_match",
+      "severity": "high",
+      "point_impact": 2.73,
+      "evidence_class": "evidence-backed",
+      "keywords": ["data modeling (must_have, w2, 6/10)", "dimensional modeling (nice_to_have, w1, 4/10)"],
+      "description": "Neither 'data modeling' nor 'dimensional modeling' (nor listed synonyms: schema design, star schema, data marts, Kimball, 3NF, data vault) appears verbatim, despite being implied by 'SCD Type 2', 'Medallion Architecture', 'schema validation/evolution', and star-schema-style reporting marts. Largest keyword gap: full loss of a weight-2 must-have + a weight-1 nice-to-have (~2.73 of the 30 keyword points). Evidence-backed - the optimizer can surface it once the candidate confirms exact modeling technique (see candidate question). Cite: market_profile.keywords.must_have 'data modeling'; nice_to_have 'dimensional modeling'."
+    },
+    {
+      "id": "KW-02",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": 0.91,
+      "evidence_class": "evidence-backed",
+      "keywords": ["Apache Airflow (must_have, w2, 6/10)"],
+      "description": "Resume writes 'Airflow' (an accepted synonym) but never the exact term 'Apache Airflow', so it scores HALF credit under the rubric. Easy full-credit fix: 'Apache Airflow (Airflow)'. Cite: keyword_match rule (exact=full, synonym=half)."
+    },
+    {
+      "id": "KW-03",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": 0.91,
+      "evidence_class": "evidence-backed",
+      "keywords": ["Apache Kafka (must_have, w2, 6/10)"],
+      "description": "Resume writes 'Kafka' (accepted synonym) but never the exact term 'Apache Kafka' -> HALF credit. Fix: 'Apache Kafka (Kafka)'. Cite: keyword_match rule."
+    },
+    {
+      "id": "KW-04",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": 0.45,
+      "evidence_class": "evidence-backed",
+      "keywords": ["Apache Iceberg (nice_to_have, w1, 4/10)"],
+      "description": "'Apache Iceberg' absent; 'Delta Lake' (a listed synonym / open table format) IS present, so half credit is already earned. If the candidate has genuine Iceberg exposure it can be added for full credit; otherwise Delta Lake stands. Cite: nice_to_have 'Apache Iceberg' synonyms include Delta Lake."
+    },
+    {
+      "id": "KW-05",
+      "axis": "keyword_match",
+      "severity": "medium",
+      "point_impact": 0.91,
+      "evidence_class": "market-recommended",
+      "keywords": ["Terraform / Infrastructure as Code (nice_to_have, w1, 4/10)"],
+      "description": "No Terraform, IaC, CloudFormation, ARM/Bicep, Ansible, or ArgoCD anywhere. DevOps section has GitHub/GitLab CI/CD/Jenkins/Docker/Jira but no IaC signal. Not evidenced -> candidate must confirm before it is added (anti-fabrication). Cite: nice_to_have 'Terraform / Infrastructure as Code'."
+    },
+    {
+      "id": "KW-06",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": 0.91,
+      "evidence_class": "market-recommended",
+      "keywords": ["NoSQL (nice_to_have, w1, 3/10)"],
+      "description": "No NoSQL / MongoDB / Cassandra / DynamoDB signal. Appears in 3/10 postings. Not evidenced - confirm with candidate. Cite: nice_to_have 'NoSQL'."
+    },
+    {
+      "id": "KW-07",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": 0.45,
+      "evidence_class": "market-recommended",
+      "keywords": ["Kubernetes / Docker (nice_to_have, w1, 3/10)"],
+      "description": "'Docker' is present (half credit earned); 'Kubernetes'/'K8s'/'Helm' are not. Kubernetes is not evidenced beyond containerization via Docker - confirm before adding. Cite: nice_to_have 'Kubernetes / Docker'."
+    },
+    {
+      "id": "KW-08",
+      "axis": "keyword_match",
+      "severity": "medium",
+      "point_impact": 2.73,
+      "evidence_class": "mixed (market-recommended / unverified)",
+      "keywords": ["GenAI/LLM data infra (2/10)", "Apache Flink (2/10)", "Trino/Presto (2/10)", "data governance/cataloging (2/10)", "semantic/metrics layer (2/10)", "reverse ETL (1/10)"],
+      "description": "Entire emerging tier (weight 3 total) is absent -> full 2.73-point loss. Some are near candidate's work but unverified: Flink (candidate does Spark Structured Streaming, not Flink); Trino/Presto (no query-engine signal); GenAI/LLM (Capital One JD lists it, no candidate evidence); data governance/cataloging (HIPAA compliance is adjacent but no catalog/lineage tool named); semantic layer & reverse ETL (no signal). Do NOT invent - each needs candidate confirmation. Cite: market_profile.keywords.emerging."
+    },
+    {
+      "id": "QNT-01",
+      "axis": "quantification_impact",
+      "severity": "medium",
+      "point_impact": 4.41,
+      "description": "5 of 17 experience bullets are duty statements with no metric: Capital One #5 (bronze/silver/gold + DQ checks), Cigna #1 (ADF/Databricks pipelines) & #4 (multi-target integration), PharmEasy #4 (reconciliation/validation), Wipro #4 (KPI datasets for C-suite). Each could carry a profile-aligned number (# tables/sources/pipelines, records validated, freshness SLA, dashboards/consumers served). Cite: rubric.quantification; quantification_themes."
+    },
+    {
+      "id": "QNT-02",
+      "axis": "quantification_impact",
+      "severity": "low",
+      "point_impact": 0.0,
+      "description": "Enhancement, not a scored deduction: volume is expressed as data size per day (100GB, 500GB+) rather than the profile's flagship throughput unit - events/records processed per day (e.g. '>100M events/day'). Where true, restate streaming/ingestion volume in events or rows/day to hit the top quantification theme. Cite: quantification_themes[0]."
+    },
+    {
+      "id": "SEN-01",
+      "axis": "seniority_alignment",
+      "severity": "low",
+      "point_impact": 0.0,
+      "description": "Informational (no deduction - axis is aligned/full credit for the BASE 'Data Engineer' target). The summary's '5 years of experience' as a Data Engineer counts ~2.6 yrs of Wipro 'Data Analyst' time; DE-titled tenure is ~3 yrs (PharmEasy 0.75 + Cigna 0.5 + Capital One ~1.6). Also two short stints (Cigna 6 mo, PharmEasy 9 mo) plus the study gap read early-career. Fine for mid 'Data Engineer'; would be UNDER-leveled for the many Senior DE (5+ yr) postings in the sample. Confirm the 5-years framing (see candidate question). Cite: seniority_signals (Mid/Standard Data Engineer 4-8 yrs)."
+    },
+    {
+      "id": "STR-01",
+      "axis": "structure_completeness",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "All four required sections present plus Projects & Certifications, reverse-chronological, skills grouped by category - strong. One structural issue: page 2 is ~75% whitespace (Projects/Certifications/Education only), so the two-page layout is unbalanced and could tighten to a full 1-page or a balanced 2-page; and the Jun 2023-Jun 2024 gap (MS at Saint Louis U, grad Dec 2024) is not bridged on the timeline. Cite: rubric.structure (-1 per structural issue); best-practice 1-2 pages."
+    },
+    {
+      "id": "BP-01",
+      "axis": "best_practices",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "Current role (Capital One, Jan 2025-Present) is written entirely in past tense ('Built', 'Developed', 'Improved', 'Reduced', 'Supported'). Best-practice convention: current role in present tense, past roles in past tense. Cite: best_practices checklist (consistent tense)."
+    },
+    {
+      "id": "BP-02",
+      "axis": "best_practices",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "Summary opens skills claim with the subjective superlative 'Expert in Python, SQL, PySpark, Airflow, Snowflake, Databricks, and AWS'. Superlatives are not ATS-credited, and 'Expert' is a stretch for a ~3-yr DE targeting the base title; prefer a neutral, evidence-anchored phrasing. Cite: best_practices (avoid unsubstantiated self-rating)."
+    },
+    {
+      "id": "BP-03",
+      "axis": "best_practices",
+      "severity": "low",
+      "point_impact": 1.0,
+      "description": "Two bullets lead with the weak verb 'Supported' (Capital One #5, Cigna #1). Best practice wants strong, specific action verbs (Built, Engineered, Delivered, Owned). Cite: best_practices (action-verb-led bullets)."
+    }
+  ],
+  "keyword_coverage": {
+    "total_weight": 33,
+    "matched_weight": 22.0,
+    "must_have": {
+      "full_credit": ["SQL", "Python", "data pipelines", "ETL/ELT", "Apache Spark", "cloud platform (AWS/GCP/Azure)", "data warehouse"],
+      "half_credit_synonym": ["Apache Airflow (as 'Airflow')", "Apache Kafka (as 'Kafka')"],
+      "absent": ["data modeling"]
+    },
+    "nice_to_have": {
+      "full_credit": ["dbt", "Snowflake", "data quality", "Databricks", "CI/CD"],
+      "half_credit_synonym": ["Apache Iceberg (as 'Delta Lake')", "Kubernetes/Docker (as 'Docker')"],
+      "absent": ["Terraform / Infrastructure as Code", "dimensional modeling", "NoSQL"]
+    },
+    "emerging": {
+      "full_credit": [],
+      "absent": ["GenAI / LLM data infrastructure", "Apache Flink", "Trino / Presto", "data governance / cataloging", "semantic / metrics layer", "reverse ETL"]
+    }
+  },
+  "platform_ats": [
+    {
+      "platform": "Workday",
+      "tier": "strict",
+      "verdict": "issues",
+      "issue_ids": ["ATS-WD-01", "ATS-GEN-01", "ATS-GEN-02"],
+      "notes": "Right-aligned same-line dates (ATS-WD-01) are the primary platform-specific risk for the linear-stream parser + HiredScore grade. 'data modeling' skill is only implicit (KW-01) which weakens HiredScore skill inference. PDF/acronyms are generic. 3/10 postings in the sample are Workday - operator-priority platform."
+    },
+    {
+      "platform": "Greenhouse",
+      "tier": "modern",
+      "verdict": "clean",
+      "issue_ids": [],
+      "notes": "Dominant platform for this title (5/10 sample). Name/Email/Phone/LinkedIn/Current Title (Data Engineer)/Current Company (Capital One)/Education all extractable; conventional headers; text-selectable. Residual risk is keyword scorecard coverage (KW findings), captured on the keyword axis, not here."
+    },
+    {
+      "platform": "iCIMS",
+      "tier": "strict",
+      "verdict": "issues",
+      "issue_ids": ["ATS-WD-01", "ATS-GEN-01", "ATS-GEN-02"],
+      "notes": "0 in sample but active on enterprise targets. Single-column & consistent dates are good. Copilot two-pass Role Fit is exact-keyword heavy, so bare acronyms (ATS-GEN-02) and the half-credit Apache-less terms (KW-02/03) hurt ranking. Shares the date-alignment risk (ATS-WD-01) - no separate deduction. 2024+ engine parses this simple single-column text-PDF acceptably, but DOCX preferred."
+    },
+    {
+      "platform": "Oracle",
+      "tier": "strict",
+      "verdict": "issues",
+      "issue_ids": ["ATS-WD-01", "ATS-GEN-01", "ATS-GEN-02"],
+      "notes": "0 in sample. Taleo/ORC strictest chronological builder + asks candidate to review parsed fields, so the same-line right-aligned dates (ATS-WD-01) are the key risk (each mis-parse becomes manual re-entry). DOCX strongly preferred (ATS-GEN-01); exact-term requisition matching amplifies acronym/synonym gaps. Shared findings, no double deduction."
+    },
+    {
+      "platform": "SuccessFactors",
+      "tier": "strict",
+      "verdict": "issues",
+      "issue_ids": ["ATS-WD-01", "ATS-GEN-01", "ATS-GEN-02"],
+      "notes": "0 in sample. Embedded Textkernel populates standard profile fields; extraction of name/contact/titles/companies/education is clean. Keyword-driven profile search penalizes bare acronyms (ATS-GEN-02). Shares date-alignment risk. File 88KB is well under the ~5MB cap."
+    },
+    {
+      "platform": "SmartRecruiters",
+      "tier": "modern",
+      "verdict": "clean",
+      "issue_ids": [],
+      "notes": "Parse is clean (text-based PDF, standard fields extract, 88KB << 2MB). No resume defect. The real gate is knockout screening questions - work authorization is NOT stated on the resume (normal) but the operator's application answers must stay consistent -> raised as a candidate question, not a scored finding."
+    },
+    {
+      "platform": "Lever",
+      "tier": "modern",
+      "verdict": "clean",
+      "issue_ids": [],
+      "notes": "1/10 sample. Skills are plain text (not in a table) so extraction is safe; chronological format (not functional). Note: Lever search stems but does NOT expand abbreviations, so bare acronyms (ATS-GEN-02, generic) reduce post-application discoverability - fix on the generic axis."
+    },
+    {
+      "platform": "Ashby",
+      "tier": "modern",
+      "verdict": "clean",
+      "issue_ids": [],
+      "notes": "1/10 sample. Most forgiving parser; reads full text, column count irrelevant, cites JD-criteria evidence, never auto-rejects. Strong top-third (name, target-title-led summary, skills above the fold). Make sure the must-haves surfaced via KW findings are stated explicitly so Ashby's AI can cite them."
+    }
+  ],
+  "candidate_questions": [
+    {
+      "id": "CQ-1",
+      "linked_finding": "ATS-WD-01 / SmartRecruiters",
+      "question": "What is your current US work authorization status (e.g., F-1 OPT / STEM OPT, H-1B, TN, Green Card, citizen), and any end date? It is not stated on the resume; SmartRecruiters/Workday knockout questions will ask, and the application answers must stay consistent with the resume."
+    },
+    {
+      "id": "CQ-2",
+      "linked_finding": "SEN-01 / BP-02",
+      "question": "The summary says 'Data Engineer with 5 years of experience', but Wipro (Feb 2020-Sep 2022, ~2.6 yrs) was titled 'Data Analyst'. Should '5 years' be framed as total data/analytics experience, or should we present ~3 years of Data-Engineer-titled experience? This affects the 'Expert' claim as well."
+    },
+    {
+      "id": "CQ-3",
+      "linked_finding": "STR-01",
+      "question": "The timeline shows a gap from Jun 2023 to Jun 2024. Was this your full-time MS at Saint Louis University (graduated Dec 2024)? If so, may we surface the MS start (or an education-in-progress note) to bridge the gap?"
+    },
+    {
+      "id": "CQ-4",
+      "linked_finding": "QNT-01 / all quantified bullets",
+      "question": "Several metrics are self-reported (runtime -30%/-35%, Spark/Glue +25%, throughput +40%, Snowflake cost -25%, manual effort -60%, 99.9% reliability, 100GB/500GB daily). Can you confirm each is accurate and defensible in an interview? We will not invent or inflate any number."
+    },
+    {
+      "id": "CQ-5",
+      "linked_finding": "KW-01",
+      "question": "You imply data/dimensional modeling via SCD Type 2 and Medallion architecture. Which modeling approaches have you actually built - star schema / Kimball dimensional models, data marts, 3NF, data vault? We want to state it explicitly only if true."
+    },
+    {
+      "id": "CQ-6",
+      "linked_finding": "KW-05",
+      "question": "Have you used Infrastructure as Code - Terraform, CloudFormation, ARM/Bicep, Ansible, or ArgoCD - to provision/manage data infra? Appears in ~4/10 target postings; currently no evidence on the resume."
+    },
+    {
+      "id": "CQ-7",
+      "linked_finding": "KW-06 / KW-07",
+      "question": "Do you have hands-on NoSQL (MongoDB, Cassandra, DynamoDB) and/or Kubernetes/Helm experience? Docker is already listed; Kubernetes and NoSQL are not evidenced."
+    },
+    {
+      "id": "CQ-8",
+      "linked_finding": "KW-08",
+      "question": "Any exposure to the emerging stack - GenAI/LLM data pipelines (vector DBs, embeddings, RAG), Apache Flink, Trino/Presto, a data catalog/lineage tool (OpenMetadata, DataHub, Ranger), a semantic/metrics layer, or reverse-ETL (Hightouch/Census)? Confirm only what is real; none are currently evidenced."
+    },
+    {
+      "id": "CQ-9",
+      "linked_finding": "ATS-GEN-03",
+      "question": "Confirm your contact city/state for the resume header (e.g., 'New York, NY') so location extracts cleanly on strict-tier parsers."
+    }
+  ],
+  "findings_count_by_severity": {
+    "blocking": 0,
+    "high": 1,
+    "medium": 5,
+    "low": 13,
+    "total": 19
+  },
+  "summary": "Sparsha's resume is a clean, well-structured, text-selectable single-column DE resume that already covers most must-have keywords and quantifies 12 of 17 bullets against the right themes (reliability, volume, latency, cost, runtime), so it scores 76.6/100 and is correctly aligned to the base 'Data Engineer' level. The gap to the 95 pass threshold is driven mostly by keyword_match (-10): 'data modeling'/'dimensional modeling' are only implied, Apache Airflow/Kafka/Iceberg and Kubernetes score half credit for lacking the exact term, and the entire emerging tier is absent - several of which are market-recommended/unverified and must be candidate-confirmed before the optimizer surfaces them (anti-fabrication). Secondary wins are converting to DOCX with inline dates and spelled-out acronyms (ATS +5), quantifying the 5 duty-statement bullets (+~4.4), and minor best-practice fixes - tense, the 'Expert' superlative, and weak lead verbs (+3)."
+}

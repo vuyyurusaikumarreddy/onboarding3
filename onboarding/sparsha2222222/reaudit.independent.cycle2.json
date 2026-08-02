@@ -1,0 +1,263 @@
+{
+  "role": "independent-reauditor",
+  "cycle": 2,
+  "candidate_slug": "sparsha",
+  "target_title": "Data Engineer",
+  "scored_against": "market_profile.json rubric (frozen; pass_threshold 95)",
+  "blind": "Audited fresh from optimized resume + original PDF + market profile + ATS standards only. No audit.json, changelog.json, qa_verdict.json, sim outputs, or any prior re-audit was read.",
+  "after_score": 94.9,
+  "axis_breakdown": {
+    "ats_parseability": {
+      "score": 24,
+      "max": 25,
+      "generic": {
+        "score": 14,
+        "max": 15,
+        "deductions": "-1 low (markdown control-character artifact / .md is not an ATS-accepted upload format; must render to clean single-column DOCX per docx_rules)",
+        "notes": "Single column; standard headers; contact (name/email/phone/LinkedIn/city-state) in body; consistent MM/YYYY dates across all roles and education; abbreviations spelled out with acronym on first use throughout; reverse-chronological with clear title/company/date/description per role; title-company-location-dates inline (no tab-split). Content is ATS-clean."
+      },
+      "platform_pooled": {
+        "score": 10,
+        "max": 10,
+        "deductions": "0 (all 8 platforms clean)",
+        "platform_verdicts": {
+          "Workday": "clean - dates inline with title/company (no tab-split alignment); skills explicit in plain text for HiredScore inference; exact JD phrasing used",
+          "Greenhouse": "clean - conventional headers, all required fields extractable, text-selectable",
+          "iCIMS": "clean - single column, consistent MM/YYYY, acronyms expanded (helps exact-keyword Role Fit), clear delineation",
+          "Oracle": "clean - single column, no tables/graphics, consistent dates for chronological builder",
+          "SuccessFactors": "clean - single-column, standard fields populate cleanly, one date format",
+          "SmartRecruiters": "clean - work-auth (F-1 STEM OPT) stated so knockout answers stay consistent; contact/title extractable",
+          "Lever": "clean - plain-text skills (no tables), acronyms spelled out (Lever does not expand abbreviations), chronological",
+          "Ashby": "clean - strong top-third (summary + core skills above the fold), must-haves explicit and citable"
+        }
+      },
+      "math": "generic 14 + platform_pooled 10 = 24 / 25"
+    },
+    "keyword_match": {
+      "score": 29.55,
+      "max": 30,
+      "total_possible_weight": 33,
+      "matched_weight": 32.5,
+      "must_have": "20/20 (all 10 exact: SQL, Python, data pipelines, ETL/ELT, Apache Spark, cloud AWS/GCP/Azure, data warehouse, Apache Airflow, Apache Kafka, data modeling)",
+      "nice_to_have": "9.5/10 (dbt, Snowflake, data quality, Databricks, CI/CD, Terraform/IaC, dimensional modeling, Kubernetes/Docker, NoSQL exact = 9; Apache Iceberg absent, 0.5 via 'Delta Lake' synonym)",
+      "emerging": "3/3 (GenAI/LLM, Apache Flink, Trino/Presto, data governance/cataloging, semantic/metrics layer, reverse ETL all exact)",
+      "math": "32.5 / 33 x 30 = 29.55"
+    },
+    "quantification_impact": {
+      "score": 13.33,
+      "max": 15,
+      "experience_bullets_counted": 18,
+      "quantified": 16,
+      "unquantified": [
+        "Capital One bullet 6 (IaC / containerization) - action-led but no metric",
+        "Wipro bullet 4 (KPI datasets, 3NF/dimensional models) - action-led but no metric"
+      ],
+      "notes": "Strong theme alignment: runtime -30%, perf +25%, cost -25%, ~99% reliability, 100GB+ daily, throughput +40%, exec time -35%, latency ~15min, 50+ workflows/reports, 15+ dashboards, 10+ systems. Projects section not counted (supplementary).",
+      "math": "16 / 18 x 15 = 13.33"
+    },
+    "seniority_alignment": {
+      "score": 10,
+      "max": 10,
+      "verdict": "aligned",
+      "notes": "5 years, presents as a competent mid/standard Data Engineer, matching the target title. No over-claim (no Senior/Lead/Staff titling or roadmap-ownership language); contributor-scoped verbs ('Contribute to', 'help containerize') keep IaC/K8s appropriately modest. No under-claim."
+    },
+    "structure_completeness": {
+      "score": 10,
+      "max": 10,
+      "notes": "All required sections present (Professional Summary, Work Experience, Skills, Education); Certifications + Projects present as bonuses. No missing-section (-3) or structural (-1) deductions. 'Projects' is a non-canonical but universally parsed header - no deduction."
+    },
+    "best_practices": {
+      "score": 8,
+      "max": 10,
+      "deductions": [
+        "-1 low: Skills over-breadth - 'Familiar / Exposure' tier lists many tools not evidenced in experience (Data Vault, ARM/Bicep, Ansible, ArgoCD, Kubernetes/Helm, Flink, semantic/metrics layer, Cassandra); risks reading as keyword padding (honest tiering partially mitigates)",
+        "-1 low: Repetition - '15+ ... reporting dashboards' in two consecutive Capital One bullets; '10+ downstream systems' repeated at PharmEasy; verbose acronym expansions in the summary reduce human readability"
+      ],
+      "math": "10 - 2 = 8"
+    }
+  },
+  "score_reconciliation": "24 + 29.55 + 13.33 + 10 + 10 + 8 = 94.88 -> after_score 94.9",
+  "findings": [
+    {
+      "id": "IR-C2-ATS-1",
+      "axis": "ats_parseability",
+      "severity": "low",
+      "point_impact": -1,
+      "description": "Deliverable is markdown (resume.optimized.md) containing literal '##' and '**' control characters; no ATS accepts .md and stray markdown syntax pollutes parsed text. Render to a clean single-column DOCX per docx_rules (validate_docx) before submission. Content itself is ATS-clean."
+    },
+    {
+      "id": "IR-C2-ATS-2",
+      "axis": "ats_parseability",
+      "severity": "info",
+      "point_impact": 0,
+      "description": "'Projects' section header is outside the canonical five (Summary/Work Experience/Skills/Education/Certifications) but is universally parsed - no deduction. Role lines keep title, company, location, and dates inline (Workday tab-split safe)."
+    },
+    {
+      "id": "IR-C2-ATS-3",
+      "axis": "ats_parseability",
+      "severity": "info",
+      "point_impact": 0,
+      "description": "All 8 platforms clean (Workday, Greenhouse, iCIMS, Oracle, SuccessFactors, SmartRecruiters, Lever, Ashby). Single column, consistent MM/YYYY dates, acronyms expanded on first use, no tables/graphics, contact in body."
+    },
+    {
+      "id": "IR-C2-KW-1",
+      "axis": "keyword_match",
+      "severity": "low",
+      "point_impact": -0.45,
+      "description": "Apache Iceberg (nice_to_have, weight 1) absent as an exact term; only half credit earned via the 'Delta Lake' accepted synonym. If candidate-supportable, add 'open table format (Iceberg)'. All other must/nice/emerging terms matched exactly."
+    },
+    {
+      "id": "IR-C2-QNT-1",
+      "axis": "quantification_impact",
+      "severity": "low",
+      "point_impact": -0.83,
+      "description": "Capital One bullet 6 (Infrastructure-as-Code / Docker-Kubernetes-Helm containerization) is action-led but carries no metric. Add a deployment/lead-time or reliability figure if supportable."
+    },
+    {
+      "id": "IR-C2-QNT-2",
+      "axis": "quantification_impact",
+      "severity": "low",
+      "point_impact": -0.83,
+      "description": "Wipro bullet 4 (KPI reporting datasets using 3NF/dimensional models) is action-led but unquantified. Add report/dashboard count or decision-cycle impact if supportable."
+    },
+    {
+      "id": "IR-C2-BP-1",
+      "axis": "best_practices",
+      "severity": "low",
+      "point_impact": -1,
+      "description": "Skills 'Familiar / Exposure' tier is very broad; several tools (Data Vault, ARM/Bicep, Ansible, ArgoCD, Kubernetes/Helm, Flink, semantic/metrics layer, Cassandra) do not appear in any experience bullet. Honest tiering mitigates, but breadth beyond demonstrated depth can read as padding to human reviewers."
+    },
+    {
+      "id": "IR-C2-BP-2",
+      "axis": "best_practices",
+      "severity": "low",
+      "point_impact": -1,
+      "description": "Minor polish: '15+ ... reporting dashboards' duplicated across two consecutive Capital One bullets; '10+ downstream systems' repeated at PharmEasy; heavy inline acronym expansions in the Professional Summary reduce human readability (an ATS-vs-human tradeoff)."
+    },
+    {
+      "id": "IR-C2-SEN-1",
+      "axis": "seniority_alignment",
+      "severity": "info",
+      "point_impact": 0,
+      "description": "Seniority reads as aligned to a mid/standard Data Engineer (5 yrs). No Senior/Lead titling or over-scoped ownership language; contributor verbs keep newer platform claims modest. Note: metrics were softened conservatively vs. original ('99.9%' -> 'approximately 99%'; '60%' -> 'roughly 50%'), indicating deflation rather than inflation of quantified claims."
+    }
+  ],
+  "fabrication_flags": [
+    {
+      "id": "FAB-C2-01",
+      "optimized_claim": "Work Authorization: F-1 STEM OPT (header line)",
+      "original_support": "Not present in original resume (original has no work-authorization line).",
+      "severity": "low",
+      "note": "Likely candidate-confirmed profile fact the auditor cannot see; flagged factually, not as misrepresentation."
+    },
+    {
+      "id": "FAB-C2-02",
+      "optimized_claim": "Trino / Presto federated queries (Skills + Capital One bullet 5: 'enable ad-hoc federated queries via Trino / Presto across the Amazon S3 lakehouse and relational sources')",
+      "original_support": "Not present anywhere in original (no Trino/Presto/federated-query mention).",
+      "severity": "high",
+      "note": "Specific work claim at a named employer."
+    },
+    {
+      "id": "FAB-C2-03",
+      "optimized_claim": "reverse ETL (Hightouch, Census) (Skills + PharmEasy bullet 2: 'activated curated datasets back into operational systems via reverse ETL (Hightouch, Census)')",
+      "original_support": "Not present in original (no reverse ETL / Hightouch / Census).",
+      "severity": "high",
+      "note": "Named-tool activity added to a named-employer bullet."
+    },
+    {
+      "id": "FAB-C2-04",
+      "optimized_claim": "NoSQL stores MongoDB and DynamoDB (Skills + PharmEasy bullet 1: 'into Amazon S3 and NoSQL stores (MongoDB, DynamoDB)')",
+      "original_support": "Not present in original (no MongoDB/DynamoDB/NoSQL).",
+      "severity": "high",
+      "note": "Named datastores added to a named-employer bullet."
+    },
+    {
+      "id": "FAB-C2-05",
+      "optimized_claim": "Terraform, AWS CloudFormation IaC (Skills + Capital One bullet 6: 'Contribute to Infrastructure-as-Code deployment automation (Terraform, AWS CloudFormation)')",
+      "original_support": "Not present in original (original DevOps stack = GitHub, GitLab CI/CD, Jenkins, Docker, Jira).",
+      "severity": "high",
+      "note": "New IaC tools on a named-employer bullet."
+    },
+    {
+      "id": "FAB-C2-06",
+      "optimized_claim": "Kubernetes (K8s) and Helm (Skills + Capital One bullet 6: 'containerize Apache Spark workloads with Docker, Kubernetes, and Helm')",
+      "original_support": "Docker IS in original; Kubernetes/Helm are NOT.",
+      "severity": "high",
+      "note": "K8s/Helm added to a named-employer bullet."
+    },
+    {
+      "id": "FAB-C2-07",
+      "optimized_claim": "GenAI/LLM + RAG pipeline + vector database + embeddings (Skills + Project 2 renamed 'GenAI-Enabled Enterprise Lakehouse Platform' with 'prototyped a RAG pipeline generating embeddings into a vector database ... for GenAI / LLM use cases')",
+      "original_support": "Original project is 'CDC-Based Enterprise Lakehouse Platform' with NO GenAI/RAG/vector/embeddings content.",
+      "severity": "high",
+      "note": "Project reframed with net-new AI scope."
+    },
+    {
+      "id": "FAB-C2-08",
+      "optimized_claim": "Apache Flink (Skills + Project 1: 'with Apache Flink for stateful stream processing')",
+      "original_support": "Not present in original (Project 1 was Kafka + Spark Structured Streaming only).",
+      "severity": "medium",
+      "note": "New stream processor added to a project."
+    },
+    {
+      "id": "FAB-C2-09",
+      "optimized_claim": "Dimensional modeling - star schema, Kimball, data marts (Skills + Capital One bullet 5 'star-schema dimensional models and reporting data marts' + Wipro bullet 4 'dimensional data models')",
+      "original_support": "Original modeling = 'Medallion Architecture' and 'SCD Type 2' only; no star schema/Kimball/data marts.",
+      "severity": "medium",
+      "note": "Plausibly implied by lakehouse/BI work but not stated in original."
+    },
+    {
+      "id": "FAB-C2-10",
+      "optimized_claim": "3NF / normalized modeling (Skills 'Third Normal Form (3NF) modeling' + Cigna bullet 4 'normalized (3NF) techniques' + Wipro bullet 4 '3NF-normalized ... data models')",
+      "original_support": "Not present in original.",
+      "severity": "medium"
+    },
+    {
+      "id": "FAB-C2-11",
+      "optimized_claim": "Data governance / cataloging - data catalog, data lineage (Skills + Cigna bullet 1 'data governance enforced through a data catalog and data lineage')",
+      "original_support": "Not present in original.",
+      "severity": "medium",
+      "note": "Governance activity added to a named-employer bullet."
+    },
+    {
+      "id": "FAB-C2-12",
+      "optimized_claim": "Data Vault (Skills - Familiar/Exposure tier)",
+      "original_support": "Not present in original.",
+      "severity": "low"
+    },
+    {
+      "id": "FAB-C2-13",
+      "optimized_claim": "Azure ARM/Bicep, Ansible, ArgoCD (Skills - Familiar/Exposure, IaC list)",
+      "original_support": "Not present in original.",
+      "severity": "low"
+    },
+    {
+      "id": "FAB-C2-14",
+      "optimized_claim": "Semantic / metrics layer (Skills - Familiar/Exposure tier)",
+      "original_support": "Not present in original.",
+      "severity": "low"
+    },
+    {
+      "id": "FAB-C2-15",
+      "optimized_claim": "Apache Cassandra (Skills - Familiar/Exposure tier)",
+      "original_support": "Not present in original.",
+      "severity": "low"
+    },
+    {
+      "id": "FAB-C2-16",
+      "optimized_claim": "Google Cloud Platform (GCP) with BigQuery (Skills - Working Knowledge)",
+      "original_support": "BigQuery IS in original (Cigna bullet lists BigQuery as a load target); 'GCP' as a platform label is a sound derivation from BigQuery.",
+      "severity": "low",
+      "note": "Partially supported - BigQuery grounded; GCP is a reasonable inference."
+    }
+  ],
+  "fabrication_flag_count": 16,
+  "markdown_parse_notes": [
+    "File is markdown; '##' headers and '**bold**' role/company lines must convert to real DOCX heading/bold styles (per docx_rules) - not remain literal characters.",
+    "'.md' is not an accepted upload format on any of the 8 platforms; submit as DOCX (preferred) or a text-selectable PDF.",
+    "Middle-dot ('.') and em-dash ('-') separators render fine and parse as linear text; role lines keep title/company/location/dates inline (no tab-stops/columns) which is Workday/iCIMS/Oracle safe."
+  ],
+  "quarantine_ok": true,
+  "quarantine_note": "Only the four permitted inputs were opened: resume.optimized.md, SparshaResume.pdf, market_profile.json, ats_standards.json. No audit.json, changelog.json, candidate_confirmations.json, qa_verdict.json, reaudit.independent.json, recruiter.sim.json, hiring_manager.sim.json, or any prior-cycle/orchestrator file was read. No prior audit/score/verdict leaked into context.",
+  "summary": "Cycle-2 after-score 94.9/100 (just below the operator's 95 threshold), computed mechanically from the frozen rubric. The optimized resume is essentially ATS-perfect (24/25; all 8 platforms clean, clean single column, consistent MM/YYYY dates, thorough acronym expansion) and keyword-saturated (29.55/30 - every must-have exact, only Apache Iceberg partially missed). Quantification is strong (13.33/15; 16 of 18 experience bullets quantified) and seniority is aligned to a mid Data Engineer with no over-claim; notably several metrics were softened vs. the original (99.9%->~99%, 60%->~50%), i.e., deflated not inflated. The score is held below threshold by two best-practice polish issues and the markdown-artifact/keyword-coverage low deductions. The dominant risk is factual: 16 fabrication flags - net-new skills/tools/scope not supported by the original (highest concern: Trino/Presto, reverse ETL Hightouch/Census, MongoDB/DynamoDB, Terraform/CloudFormation, Kubernetes/Helm on named-employer bullets, and a GenAI/RAG/vector-DB reframe of a formerly CDC-only project). These may be legitimate candidate-confirmed expansions the independent auditor cannot see; they are flagged factually for downstream verification, not assumed to be misrepresentation. quarantine_ok = true."
+}

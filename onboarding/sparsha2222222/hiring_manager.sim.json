@@ -1,0 +1,62 @@
+{
+  "role_simulated": "Hiring Manager — Data Engineer (mid-level IC), technically deep interviewer",
+  "would_interview": true,
+  "strongest_claims": [
+    {
+      "claim": "Build and optimize ETL/ELT pipelines using PySpark, Apache Airflow, dbt, Snowflake, and AWS Glue for high-volume financial transaction data, cutting runtime by 30% and enabling faster fraud-detection cycles.",
+      "probing_question": "Walk me through one specific pipeline: what was the original runtime and the new runtime, how did you measure the 30% (same data volume, same cluster, wall-clock or job-hours?), and which of PySpark/Airflow/dbt/Glue actually moved the number vs. just being in the stack?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "This is core, on-title work and entirely plausible, but the 30% has no visible baseline/measurement method and five technologies are bundled into one outcome — crumbles only if the candidate can't isolate what change drove the win or reconstruct the before/after numbers."
+    },
+    {
+      "claim": "Develop and maintain Apache Airflow DAGs with CDC ingestion, SLA monitoring, automated retries, and batch orchestration, sustaining approximately 99% pipeline reliability across 50+ daily data workflows.",
+      "probing_question": "How is 'reliability' defined here — DAG success rate, SLA-met rate, or data-correctness? Over what window was the ~99% computed, who owned the on-call when a DAG failed, and did YOU build the 50+ workflows or inherit/operate an existing fleet?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Ops framing is credible for a DE at a bank, but '99%' and '50+' are round and the reliability metric is undefined; defensible if the candidate can name the SLA definition and their concrete ownership, crumble-prone if it's a platform-provided number they merely observed."
+    },
+    {
+      "claim": "Provision pipeline infrastructure as code (IaC) with Terraform and AWS CloudFormation and containerize Apache Spark workloads on Kubernetes (K8s) with Helm, standardizing repeatable deployments across 50+ data workflows.",
+      "probing_question": "Did you personally author the Terraform modules and Helm charts and run the Spark-on-K8s operator, or did a platform/infra team own that while you consumed it? Why Spark on K8s rather than EMR/Glue/Databricks at Capital One, and why both Terraform and CloudFormation — which resources went to which?",
+      "crumble_risk": "HIGH",
+      "rationale": "This is platform/infra-engineer scope that in most banks sits with a dedicated team; a mid DE claiming hands-on authorship of dual-IaC plus Spark-on-K8s-with-Helm outruns the typical role. Collapses fast under 'show me a Helm chart you wrote and the operator/state-backend you managed.'"
+    },
+    {
+      "claim": "Design dimensional modeling (star schema) and reporting data marts across bronze, silver, and gold (Medallion) lakehouse layers, exposing governed metrics through a semantic / metrics layer and enabling federated analytics via Trino / Presto for 15+ downstream dashboards.",
+      "probing_question": "Which semantic-layer tool did you use (dbt Semantic Layer, Cube, LookML?) and how were metrics defined and versioned? If the gold layer is already in Snowflake, what were you federating with Trino — which catalogs/sources — and why federation instead of querying Snowflake directly?",
+      "crumble_risk": "HIGH",
+      "rationale": "Two emerging-tier technologies (semantic layer, Trino/Presto — each ~2/10 in market) stacked into a single bullet with no tool named; Trino federation on top of a Snowflake medallion is architecturally odd and reads as keyword completeness. Crumbles if the semantic layer is unnamed and Trino was a one-off POC or platform-provided."
+    },
+    {
+      "claim": "Reduce Snowflake compute cost by 25% via warehouse right-sizing, SQL optimization, and transformation refactoring while sustaining query performance for 15+ critical reporting dashboards.",
+      "probing_question": "What was the monthly Snowflake spend/credit baseline and how did you attribute the 25% to your changes specifically? Which warehouses did you resize, what did auto-suspend/clustering look like before and after, and how did you prove query performance didn't regress?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Named mechanisms (right-sizing, SQL/refactor) make this the most defensible of the optimization bullets, but the 25% still needs a credit/cost baseline and attribution story; defensible with real numbers, crumble-prone if the figure is estimated."
+    },
+    {
+      "claim": "Integrated healthcare data from APIs, relational systems, and CDC feeds into 4 cloud data platforms — Snowflake, Google BigQuery, Azure Data Lake, and AWS S3 — modeling curated tables with Data Vault and Third Normal Form (3NF) techniques.",
+      "probing_question": "In a 6-month graduate role, walk me through your Data Vault design — hubs, links, satellites, business keys — and why Data Vault AND 3NF for the same curated layer. And why land the same healthcare data across all three major clouds simultaneously; what drove a genuine multi-cloud target?",
+      "crumble_risk": "HIGH",
+      "rationale": "Data Vault is a heavyweight enterprise methodology and multi-cloud (AWS+Azure+GCP) landing is a large surface area — both claimed inside a 6-month graduate tenure. High risk that depth on Data Vault modeling and true tri-cloud ownership can't survive 'draw me your hub/link/satellite model.'"
+    },
+    {
+      "claim": "Real-Time Streaming Analytics Platform — Built Apache Kafka and Apache Spark Structured Streaming pipelines (with Apache Flink for stateful stream processing) featuring checkpointing, schema enforcement, and automated recovery ... GenAI-Enabled Enterprise Lakehouse Platform — prototyped a Retrieval-Augmented Generation (RAG) pipeline generating embeddings into a vector database.",
+      "probing_question": "For the streaming project: why both Spark Structured Streaming and Flink — what stateful problem needed Flink specifically, and what state backend / watermarking / checkpoint interval did you configure? For RAG: which vector DB, embedding model, chunking strategy, and how did you evaluate retrieval quality?",
+      "crumble_risk": "MEDIUM",
+      "rationale": "Project framing and the 'prototyped' hedge on RAG lower the stakes, but running Flink alongside Spark Structured Streaming invites a 'why both' that needs a real stateful use case; Flink/RAG/vector-DB depth is thin if these were tutorial-scale builds. Honest as projects, risky if pitched as production expertise."
+    }
+  ],
+  "breadth_assessment": {
+    "verdict": "stretched",
+    "explanation": "The core Data Engineer narrative is credible and well-quantified — PySpark/SQL, Airflow, dbt, Snowflake, AWS Glue/EMR/S3, Spark performance tuning, dimensional modeling, and cost/runtime wins map cleanly onto the market's must-haves and are anchored to concrete roles. The problem is the periphery: the Skills section reads like a keyword supermarket for what presents as a mid-level DE with roughly 3 years of real hands-on DE work (2.5 of the '5 years' are Data Analyst at Wipro). It claims hands-on across THREE modeling paradigms (dimensional/Kimball, 3NF, Data Vault, SCD2), THREE IaC frameworks plus Ansible and ArgoCD, THREE NoSQL stores (MongoDB, DynamoDB, Cassandra), THREE clouds, Kubernetes+Helm, AND the full emerging tier (Flink, Trino/Presto, vector DB/RAG, reverse-ETL Hightouch/Census, catalog/lineage, semantic/metrics layer) — most of which appear only once with no usage evidence. That is more surface area than ~3 years can support in interview depth. It does not tip fully into 'over_claimed' because the experience bullets mostly tie each technology to a specific role/industry context and the RAG claim is honestly hedged as 'prototyped' — but a technically deep interviewer will read the emerging-tier density (Trino federation over Snowflake, an unnamed semantic layer, Spark-on-K8s at a bank, Data Vault in a 6-month grad role) as breadth-for-completeness rather than demonstrated depth, and will probe exactly those seams."
+  },
+  "highest_risk_claims": [
+    "Provision IaC with Terraform AND CloudFormation and containerize Spark on Kubernetes with Helm across 50+ workflows — platform/infra-engineer scope that typically sits with a dedicated team; deep hands-on ownership is hard to defend for a mid DE at a bank.",
+    "Federated analytics via Trino/Presto plus a semantic/metrics layer over a Snowflake Medallion — two emerging-tier technologies stacked in one bullet, no tool named, and Trino federation on top of a Snowflake gold layer is architecturally questionable; reads as keyword completeness.",
+    "Data Vault + 3NF modeling landed across 4 cloud platforms (Snowflake, BigQuery, Azure Data Lake, S3) in a 6-month graduate role — advanced enterprise methodology plus genuine multi-cloud surface area compressed into a short junior tenure."
+  ],
+  "would_interview_reason": "Yes. Underneath the over-broad skills list there is a genuine, interviewable mid-level Data Engineer: the must-have core (SQL, Python/PySpark, Airflow, dbt, Snowflake, Spark optimization, AWS, dimensional modeling) is present, on-title, and quantified with the cost/runtime/reliability metrics this role rewards. The breadth is exactly what an interview exists to separate — I would bring the candidate in and spend the loop pressure-testing the three high-risk seams (Spark-on-K8s/IaC ownership, Trino+semantic layer, Data Vault/multi-cloud) to find where 'listed' diverges from 'did.'",
+  "quarantine_ok": true,
+  "quarantine_note": "Only the optimized resume, market_profile.json, and ats_standards.json were read. No original resume, audit.json, changelog.json, candidate_confirmations.json, reaudit/recruiter/qa files, or other orchestrator/prior-cycle content was accessed or encountered. No breach.",
+  "seniority_read": "Core scope aligns with a mid-level 'Data Engineer' (4-8 yr band per profile); the breadth and emerging-tier density read slightly inflated for the demonstrable ~3 years of DE hands-on, but not enough to mismatch the target title.",
+  "summary": "This is a credible mid-level Data Engineer with a strong, well-quantified core (PySpark/Airflow/dbt/Snowflake/AWS, Spark tuning, cost and runtime wins) wrapped in a skills list that over-reaches — three of everything (modeling paradigms, IaC tools, NoSQL, clouds) plus the entire emerging tier, most named once with no depth evidence. Three claims are high crumble-risk under 'walk me through exactly what YOU built': Spark-on-Kubernetes-with-Helm plus dual IaC (platform-team scope), Trino federation plus an unnamed semantic layer over Snowflake (emerging tech stacked and architecturally odd), and Data Vault modeling across four clouds inside a 6-month graduate role. I would interview — the substance is real — and use the loop to separate what was built from what was listed."
+}

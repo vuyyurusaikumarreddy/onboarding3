@@ -1,0 +1,401 @@
+{
+  "target_title": "Data Engineer",
+  "standards_version": 1,
+  "researched_on": "2026-08-01",
+  "research_notes": "Corpus deliberately biased toward high-paying, top-tier employers (big tech, well-funded scale-ups) with 2 enterprise/mid-market postings for contrast. Two postings (Autodesk/Workday, Jellyfish/Ashby) render their JD via JavaScript so full requirement text was reconstructed from search snippets + platform-confirmed URLs; keyword weighting cross-checked against 2026 aggregate market reports (Dataquest, InterviewStack, KORE1, Levels.fyi). ATS platform inferred from the application/hosting URL for each posting.",
+  "sampled_postings": [
+    {
+      "employer": "Checkr",
+      "title_as_posted": "Senior Data Engineer",
+      "seniority": "Senior (5+ yrs)",
+      "ats_platform": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/checkr/jobs/7650448",
+      "seen": "2026-08-01",
+      "comp_band": "$185,000-$218,000 (SF) / $157,000-$185,000 (Denver) base",
+      "stack_signals": ["Python", "PySpark", "SQL", "Kafka", "Spark", "Iceberg", "AWS (EKS, EMR, Glue, Athena, S3)", "ETL/ELT batch + stream", "Databricks (pref)", "Snowflake (pref)"]
+    },
+    {
+      "employer": "Anthropic",
+      "title_as_posted": "Data Engineer, Safeguards",
+      "seniority": "Senior / IC (8+ yrs preferred)",
+      "ats_platform": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5240422008",
+      "seen": "2026-08-01",
+      "comp_band": "$320,000-$405,000 base",
+      "stack_signals": ["SQL", "Python", "ETL/ELT pipelines", "BigQuery/Redshift/Snowflake", "dbt", "Airflow", "Spark", "Kafka/Pub-Sub/Kinesis (pref)", "data quality frameworks + monitoring/alerting", "Looker/Tableau/Metabase"]
+    },
+    {
+      "employer": "Alpaca",
+      "title_as_posted": "Senior Data Engineer",
+      "seniority": "Senior (5+ yrs, 2+ yrs low-latency platforms >100M events/day)",
+      "ats_platform": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6126498004",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["Python", "SQL", "Kafka", "Redpanda", "Debezium (CDC)", "Airflow", "Airbyte", "Trino/Presto", "Apache Iceberg", "GCP (Dataproc, GCS, Cloud SQL)", "Kubernetes/Docker/Helm", "Terraform/Ansible/ArgoCD", "dbt (pref)", "Hightouch reverse-ETL (pref)"]
+    },
+    {
+      "employer": "Xealth",
+      "title_as_posted": "Senior Data Engineer",
+      "seniority": "Senior (5+ yrs)",
+      "ats_platform": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/xealth/jobs/7550718003",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["Python", "PySpark", "SQL", "production data pipelines", "Kafka", "Apache Flink", "streaming pipelines"]
+    },
+    {
+      "employer": "You.com",
+      "title_as_posted": "Data Engineer",
+      "seniority": "Mid-Senior (6+ yrs)",
+      "ats_platform": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/youcom/jobs/5174616008",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["Databricks", "AWS", "Kafka", "Python (PySpark)", "SQL", "ETL/ELT pipelines", "large-scale data processing"]
+    },
+    {
+      "employer": "Autodesk",
+      "title_as_posted": "Data Engineer (Python, Spark)",
+      "seniority": "Mid (4-8 yrs)",
+      "ats_platform": "Workday",
+      "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Data-Engineer--Python--Spark-_26WD95829-1",
+      "seen": "2026-08-01",
+      "comp_band": "~$150,000-$172,000 base (Levels.fyi/Glassdoor sourced; range not in posting)",
+      "stack_signals": ["Python", "PySpark", "Spark", "Hive", "Flink", "Presto", "Iceberg", "AWS", "Snowflake", "Looker", "Power BI", "data quality/reliability/observability"]
+    },
+    {
+      "employer": "Capital One",
+      "title_as_posted": "Lead Data Engineer (Python, AWS, Spark, Kafka, SQL, Snowflake, Databricks, GenAI)",
+      "seniority": "Lead / Staff",
+      "ats_platform": "Workday",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/chicago-il/lead-data-engineer_r246221-1",
+      "seen": "2026-08-01",
+      "comp_band": "$197,300-$225,100 (McLean) / $215,200-$245,600 (NYC) base (posted)",
+      "stack_signals": ["Python", "AWS", "Spark", "Kafka", "SQL", "Snowflake", "Databricks", "GenAI", "data pipelines", "distributed systems"]
+    },
+    {
+      "employer": "Fractal Analytics",
+      "title_as_posted": "Azure Data Engineer",
+      "seniority": "Mid-Senior (4-8 yrs) - enterprise/services contrast",
+      "ats_platform": "Workday",
+      "url": "https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Azure-Data-Engineer_SR-27473",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["Azure", "Spark", "SQL", "Python", "PySpark", "data warehouse", "ETL/ELT", "system integration"]
+    },
+    {
+      "employer": "Jellyfish",
+      "title_as_posted": "Senior Data Engineer",
+      "seniority": "Senior",
+      "ats_platform": "Ashby",
+      "url": "https://jobs.ashbyhq.com/jellyfish/464c3e43-8532-40c8-a118-6ff657027e70",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["dbt", "PySpark", "Airflow", "Snowflake", "enterprise data platforms", "orchestration"]
+    },
+    {
+      "employer": "Plume",
+      "title_as_posted": "Senior Data Engineer (Data + Applied AI)",
+      "seniority": "Senior",
+      "ats_platform": "Lever",
+      "url": "https://jobs.lever.co/plume/2975acf4-0d01-45eb-8e67-b5f3445488a6",
+      "seen": "2026-08-01",
+      "comp_band": "not posted",
+      "stack_signals": ["Snowflake (advanced SQL)", "dbt", "Apache Airflow", "workflow orchestration", "Python", "Applied AI / ML data"]
+    }
+  ],
+  "keywords": {
+    "must_have": [
+      {
+        "term": "SQL",
+        "weight": 2,
+        "frequency": "10/10",
+        "acronym_pair": "Structured Query Language (SQL)",
+        "accepted_synonyms": ["ANSI SQL", "T-SQL", "PL/SQL", "Spark SQL", "advanced SQL", "production SQL", "relational queries"]
+      },
+      {
+        "term": "Python",
+        "weight": 2,
+        "frequency": "10/10",
+        "acronym_pair": "Python (PySpark)",
+        "accepted_synonyms": ["Python (PySpark)", "PySpark", "Python scripting", "Pandas"]
+      },
+      {
+        "term": "data pipelines",
+        "weight": 2,
+        "frequency": "9/10",
+        "acronym_pair": "data pipelines",
+        "accepted_synonyms": ["data pipeline", "pipeline development", "ingestion pipelines", "batch and streaming pipelines", "production-grade pipelines"]
+      },
+      {
+        "term": "ETL/ELT",
+        "weight": 2,
+        "frequency": "8/10",
+        "acronym_pair": "Extract, Transform, Load / Extract, Load, Transform (ETL/ELT)",
+        "accepted_synonyms": ["ETL", "ELT", "ETL/ELT workflows", "data transformation", "data integration", "extract transform load"]
+      },
+      {
+        "term": "Apache Spark",
+        "weight": 2,
+        "frequency": "8/10",
+        "acronym_pair": "Apache Spark (Spark)",
+        "accepted_synonyms": ["Spark", "PySpark", "Spark SQL", "distributed data processing", "big data processing"]
+      },
+      {
+        "term": "cloud platform (AWS/GCP/Azure)",
+        "weight": 2,
+        "frequency": "9/10",
+        "acronym_pair": "Amazon Web Services (AWS) / Google Cloud Platform (GCP) / Microsoft Azure",
+        "accepted_synonyms": ["AWS", "GCP", "Azure", "cloud services", "cloud data platform", "EMR", "Glue", "Athena", "S3", "Dataproc", "BigQuery"]
+      },
+      {
+        "term": "data warehouse",
+        "weight": 2,
+        "frequency": "7/10",
+        "acronym_pair": "data warehouse (DWH)",
+        "accepted_synonyms": ["cloud data warehouse", "Snowflake", "BigQuery", "Redshift", "Databricks", "data lakehouse", "lakehouse", "enterprise data warehouse"]
+      },
+      {
+        "term": "Apache Airflow",
+        "weight": 2,
+        "frequency": "6/10",
+        "acronym_pair": "Apache Airflow (Airflow)",
+        "accepted_synonyms": ["Airflow", "Airflow DAGs", "workflow orchestration", "orchestration frameworks", "Prefect", "Dagster"]
+      },
+      {
+        "term": "Apache Kafka",
+        "weight": 2,
+        "frequency": "6/10",
+        "acronym_pair": "Apache Kafka (Kafka)",
+        "accepted_synonyms": ["Kafka", "streaming", "stream processing", "real-time data", "event streaming", "Redpanda", "Kinesis", "Pub/Sub", "CDC", "Debezium"]
+      },
+      {
+        "term": "data modeling",
+        "weight": 2,
+        "frequency": "6/10",
+        "acronym_pair": "data modeling",
+        "accepted_synonyms": ["data modelling", "dimensional modeling", "schema design", "star schema", "data marts", "system architecture", "data vault"]
+      }
+    ],
+    "nice_to_have": [
+      {
+        "term": "dbt",
+        "weight": 1,
+        "frequency": "5/10",
+        "acronym_pair": "data build tool (dbt)",
+        "accepted_synonyms": ["dbt", "data build tool", "in-warehouse transformations", "transformation frameworks"]
+      },
+      {
+        "term": "Snowflake",
+        "weight": 1,
+        "frequency": "5/10",
+        "acronym_pair": "Snowflake",
+        "accepted_synonyms": ["Snowflake data warehouse", "Snowflake Data Vault"]
+      },
+      {
+        "term": "data quality",
+        "weight": 1,
+        "frequency": "5/10",
+        "acronym_pair": "data quality",
+        "accepted_synonyms": ["data quality frameworks", "data validation", "data profiling", "data cleansing", "data accuracy", "data-quality SLAs", "observability", "monitoring and alerting"]
+      },
+      {
+        "term": "Databricks",
+        "weight": 1,
+        "frequency": "4/10",
+        "acronym_pair": "Databricks",
+        "accepted_synonyms": ["Databricks", "Delta Lake", "Databricks Lakehouse"]
+      },
+      {
+        "term": "CI/CD",
+        "weight": 1,
+        "frequency": "4/10",
+        "acronym_pair": "Continuous Integration / Continuous Deployment (CI/CD)",
+        "accepted_synonyms": ["CI/CD pipelines", "continuous integration", "continuous deployment", "Git-based version control", "DevOps"]
+      },
+      {
+        "term": "Terraform / Infrastructure as Code",
+        "weight": 1,
+        "frequency": "4/10",
+        "acronym_pair": "Infrastructure as Code (IaC)",
+        "accepted_synonyms": ["Terraform", "IaC", "infrastructure as code", "ARM/Bicep", "Ansible", "ArgoCD"]
+      },
+      {
+        "term": "dimensional modeling",
+        "weight": 1,
+        "frequency": "4/10",
+        "acronym_pair": "dimensional modeling",
+        "accepted_synonyms": ["star schema", "snowflake schema", "data marts", "Kimball", "3NF", "denormalization"]
+      },
+      {
+        "term": "Apache Iceberg",
+        "weight": 1,
+        "frequency": "4/10",
+        "acronym_pair": "Apache Iceberg (Iceberg)",
+        "accepted_synonyms": ["Iceberg", "open table format", "Delta Lake", "Hudi"]
+      },
+      {
+        "term": "Kubernetes / Docker",
+        "weight": 1,
+        "frequency": "3/10",
+        "acronym_pair": "Kubernetes (K8s) / Docker",
+        "accepted_synonyms": ["Kubernetes", "K8s", "Docker", "Helm", "containerization"]
+      },
+      {
+        "term": "NoSQL",
+        "weight": 1,
+        "frequency": "3/10",
+        "acronym_pair": "NoSQL (Not Only SQL)",
+        "accepted_synonyms": ["MongoDB", "Cassandra", "DynamoDB", "document store", "key-value store"]
+      }
+    ],
+    "emerging": [
+      {
+        "term": "GenAI / LLM data infrastructure",
+        "weight": 0.5,
+        "frequency": "2/10",
+        "accepted_synonyms": ["GenAI", "LLM", "RAG", "vector database", "embeddings", "ML model monitoring", "Applied AI"]
+      },
+      {
+        "term": "Apache Flink",
+        "weight": 0.5,
+        "frequency": "2/10",
+        "accepted_synonyms": ["Flink", "stream processor", "stateful stream processing"]
+      },
+      {
+        "term": "Trino / Presto",
+        "weight": 0.5,
+        "frequency": "2/10",
+        "accepted_synonyms": ["Trino", "Presto", "distributed query engine", "federated query"]
+      },
+      {
+        "term": "data governance / cataloging",
+        "weight": 0.5,
+        "frequency": "2/10",
+        "accepted_synonyms": ["OpenMetadata", "DataHub", "Apache Ranger", "data catalog", "data lineage", "GDPR/CCPA compliance"]
+      },
+      {
+        "term": "semantic / metrics layer",
+        "weight": 0.5,
+        "frequency": "2/10",
+        "accepted_synonyms": ["semantic layer", "metrics layer", "Cube", "dbt semantic layer", "Looker LookML"]
+      },
+      {
+        "term": "reverse ETL",
+        "weight": 0.5,
+        "frequency": "1/10",
+        "accepted_synonyms": ["reverse ETL", "Hightouch", "Census", "data activation"]
+      }
+    ]
+  },
+  "title_variants": [
+    "Data Engineer",
+    "Senior Data Engineer",
+    "Lead Data Engineer",
+    "Staff Data Engineer",
+    "Data Engineer (Python, Spark)",
+    "Azure Data Engineer",
+    "AWS Data Engineer",
+    "GCP Data Engineer",
+    "Big Data Engineer",
+    "Analytics Engineer",
+    "ETL Developer / ETL Data Engineer",
+    "Data Platform Engineer / Data Infrastructure Engineer",
+    "Data Engineer/Backend Engineer"
+  ],
+  "seniority_signals": [
+    "Junior/Mid: 2-4 years; owns individual pipelines/DAGs under guidance; strong SQL + Python + one cloud.",
+    "Mid/Standard 'Data Engineer': 4-8 years; independently builds & maintains production pipelines; data quality/observability ownership (e.g. Autodesk 'Data Champion').",
+    "Senior: 5+ years building scalable/performant data platforms; leads design of large-scale batch + streaming systems; on-call for platform availability & data accuracy (Checkr, Alpaca, Anthropic).",
+    "Lead/Staff: 8-10+ years; sets roadmap 'quarter over quarter', drives architecture across distributed systems, mentors, often named-stack breadth incl. GenAI (Capital One Lead).",
+    "Scope language that signals level: 'design and operate core data platform infrastructure', 'low-latency platforms handling >100M events/day', 'shape a roadmap that meets business needs', 'drive data quality, reliability, and observability standards across platforms'."
+  ],
+  "quantification_themes": [
+    "Pipeline volume / throughput — events or records processed per day (e.g. '>100M events/day', 'hundreds of millions of events daily').",
+    "Scale of data / infrastructure — TB/PB processed, number of pipelines, tables, sources, or DAGs owned.",
+    "Latency — streaming/real-time latency reductions (low-latency ingestion, p95/p99 query latency).",
+    "Cost reduction — cloud/compute spend saved via optimization (partitioning, right-sizing, storage-format changes).",
+    "Data quality / reliability SLAs — freshness, accuracy %, incident/on-call reduction, uptime/availability %.",
+    "Performance — job runtime / query speedups (e.g. 'reduced pipeline runtime by X%').",
+    "Business impact — revenue enabled, analyst/self-serve teams unblocked, models/dashboards powered."
+  ],
+  "education_certs": [
+    "Bachelor's degree in Computer Science, Engineering, or related quantitative field (most common baseline).",
+    "Master's preferred/valued for senior IC and applied-AI-adjacent roles (not a hard gate at most tech employers).",
+    "CS fundamentals (data structures, algorithms) explicitly tested at top-tier tech (e.g. Checkr).",
+    "Cloud certifications valued but rarely required: AWS Certified Data Engineer / Data Analytics, Google Professional Data Engineer, Azure Data Engineer Associate (DP-203), Databricks Certified Data Engineer, SnowPro.",
+    "Certs weigh more in enterprise/services/consulting postings (Fractal, DXC, Deloitte) than at product-led scale-ups."
+  ],
+  "comp_bands": [
+    {
+      "band": "Market median base (US, all levels)",
+      "range": "~$128,300 median base",
+      "source": "Dataquest / InterviewStack 2026 aggregate (https://www.dataquest.io/blog/data-engineering-skills/ ; https://interviewstack.io/blog/data-engineer-skills-companies-want-2026)"
+    },
+    {
+      "band": "Mid Data Engineer (top-tier, posted/sourced)",
+      "range": "~$150,000-$185,000 base",
+      "source": "Autodesk (Levels.fyi/Glassdoor ~$150K-$172K); Checkr Denver band $157K-$185K"
+    },
+    {
+      "band": "Senior Data Engineer base (US general market)",
+      "range": "$160,000-$215,000 base; realistic mid-band $178,000-$200,000",
+      "source": "KORE1 Senior Data Engineer Salary Guide 2026 (https://www.kore1.com/senior-data-engineer-salary-guide/)"
+    },
+    {
+      "band": "Senior Data Engineer (top-tier, posted)",
+      "range": "$185,000-$218,000 base (Checkr SF); $320,000-$405,000 base (Anthropic, Safeguards)",
+      "source": "Checkr (https://job-boards.greenhouse.io/checkr/jobs/7650448); Anthropic (https://job-boards.greenhouse.io/anthropic/jobs/5240422008)"
+    },
+    {
+      "band": "Lead/Staff Data Engineer (posted)",
+      "range": "$197,300-$245,600 base (Capital One McLean/NYC)",
+      "source": "Capital One Workday posting (https://capitalone.wd12.myworkdayjobs.com/capital_one/job/chicago-il/lead-data-engineer_r246221-1)"
+    },
+    {
+      "band": "Big Tech total compensation (base + equity + bonus)",
+      "range": "Google DE $171K-$358K+ (median TC ~$276K); Microsoft DE $202K-$289K; Staff+ TC $300K-$500K+",
+      "source": "Levels.fyi (https://www.levels.fyi/companies/google/salaries/software-engineer/title/data-engineer ; https://www.levels.fyi/companies/microsoft/salaries/software-engineer/title/data-engineer)"
+    }
+  ],
+  "comp_range_summary": "$130K-$260K base for mid-to-lead at top-tier US employers (posted ranges); big-tech total comp $270K-$500K+; outlier senior IC at frontier-AI labs (Anthropic) $320K-$405K base.",
+  "platform_mix": {
+    "Greenhouse": 5,
+    "Workday": 3,
+    "Ashby": 1,
+    "Lever": 1,
+    "iCIMS": 0,
+    "Oracle": 0,
+    "SuccessFactors": 0,
+    "SmartRecruiters": 0
+  },
+  "platform_mix_notes": "For the Data Engineer title the live market skews MODERN-tier: tech product companies and scale-ups run Greenhouse (dominant), Lever, and Ashby; enterprise data teams (Autodesk, Capital One, Fractal, DXC, Fidelity, AmFam) run Workday. iCIMS / Oracle Taleo-ORC / SAP SuccessFactors do carry Data Engineer reqs (retail/healthcare/manufacturing/gov-contractor data teams) but were underrepresented in this top-paying sample. Operator priority: Greenhouse + Workday verdicts matter most for this title; Ashby/Lever second; the strict legacy trio (iCIMS/Oracle/SuccessFactors) still applies whenever an enterprise target uses one — treat their conservative-formatting rules as active even though none appeared in this sample.",
+  "rubric": {
+    "description": "Frozen scoring rubric for the Data Engineer run. Every downstream agent (resume-auditor before-score, optimizer, independent re-auditor after-score, final-qa, role-recommender) computes mechanically from THIS block. Nothing re-weights mid-run; final-qa reconciles before/after against this exact rubric.",
+    "pass_threshold": 95,
+    "pass_threshold_note": "OPERATOR OVERRIDE for this run: pass_threshold = 95 (default is 85). A resume must score >= 95/100 against this rubric to be release-eligible.",
+    "axes": {
+      "ats_parseability": 25,
+      "keyword_match": 30,
+      "quantification_impact": 15,
+      "seniority_alignment": 10,
+      "structure_completeness": 10,
+      "best_practices": 10
+    },
+    "axes_sum_check": 100,
+    "axis_rationale": "Data Engineer is a keyword/skill-dense, quantification-heavy role, so keyword_match (30) and quantification_impact (15) carry the most tunable weight; ats_parseability (25) stays high because this title's live platform mix spans strict-tier Workday and modern Greenhouse/Lever/Ashby and the resume must parse cleanly on all of them. Seniority (10), structure (10), best_practices (10) are standard. Weights match the frozen ATS-standards schema so before- and after-scores are directly comparable.",
+    "ats_split": { "generic_max": 15, "platform_pooled_max": 10 },
+    "deductions": {
+      "generic": { "critical": 6, "high": 4, "medium": 2, "low": 1 },
+      "platform_pooled": { "critical": 4, "high": 2, "medium": 1, "low": 0.5 }
+    },
+    "keyword_match": "sum(weight of matched terms) / sum(weight of all terms) x 30; exact phrasing = full credit, accepted synonym = half credit. must_have weight 2, nice_to_have weight 1, emerging weight 0.5.",
+    "quantification": "share of experience bullets that are action-led AND credibly quantified x 15. For Data Engineer, credit quantification tied to pipeline volume/throughput, latency, cost saved, data-quality/uptime SLAs, and scale (rows/tables/pipelines/sources).",
+    "seniority": { "aligned": 10, "slightly_off": 5, "mismatched": 0 },
+    "structure": "start 10; -3 per missing required section (Professional Summary, Work Experience, Skills, Education); -1 per other structural issue; floor 0.",
+    "best_practices": "start 10; -2 per high-severity violation, -1 otherwise; floor 0.",
+    "grade_bands": { "excellent": 90, "strong": 80, "needs_work": 65 },
+    "note": "Both the resume-auditor (before-score) and the independent re-auditor (after-score) compute from THIS block mechanically. Platform findings deduct once from the pooled sub-axis (platform_pooled_max 10), not once per platform they touch. All axes floor at 0. Scores are reconciled by final-qa against this frozen rubric; the market profile is written once per run and never edited afterward."
+  }
+}

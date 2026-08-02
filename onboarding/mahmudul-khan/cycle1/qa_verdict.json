@@ -1,0 +1,199 @@
+{
+  "role": "final-qa",
+  "candidate": "Mahmudul Khan",
+  "target_title": "Software Engineer",
+  "adjudicated_on": "2026-08-02",
+  "cycle": 1,
+  "verdict": "PASS",
+
+  "pass_threshold": 85,
+  "pass_threshold_source": "market_profile.json -> rubric.pass_threshold (frozen at run start)",
+
+  "scores": {
+    "score_before_reported": 65.26,
+    "score_before_reconciled": 64.63,
+    "score_after_reported": 89.7,
+    "score_after_reconciled": 89.7,
+    "delta_reconciled": 25.07,
+    "delta_vs_reported_before": 24.44,
+    "reconciled": true
+  },
+
+  "per_axis_reconciled": {
+    "before_frozen_rubric_denom_51": {
+      "keyword_coverage": 15.44,
+      "quantification": 4.69,
+      "seniority_alignment": 10,
+      "ats_formatting_generic": 11,
+      "ats_formatting_per_platform": 7.5,
+      "structure": 9,
+      "best_practices": 7,
+      "total": 64.63
+    },
+    "after": {
+      "keyword_coverage": 26.32,
+      "quantification": 9.38,
+      "seniority_alignment": 10,
+      "ats_formatting_generic": 15,
+      "ats_formatting_per_platform": 10,
+      "structure": 10,
+      "best_practices": 9,
+      "total": 89.7
+    }
+  },
+
+  "score_math_checks": {
+    "keyword_before": "earned_weight 26.25 / total_possible_weight 51 (15 must-have x2=30 + 17 nice x1=17 + 8 emerging x0.5=4) x 30 = 15.44 (audit reported 16.07 using an incorrect denom of 49)",
+    "keyword_after": "matched_weight 44.75 (must-have 30/30 + nice 13/17 + emerging 1.75/4) / 51 x 30 = 26.32 -> reconciles to reaudit",
+    "quantification_before": "5 of 16 bullets action-led + quantified / 16 x 15 = 4.69 -> reconciles",
+    "quantification_after": "10 of 16 bullets action-led + quantified / 16 x 15 = 9.38 -> reconciles",
+    "after_total": "26.32 + 9.38 + 10 + 15 + 10 + 10 + 9 = 89.70 -> reconciles",
+    "after_sensitivity": "If degree graded synonym/half: ~89.1. If AWS removed as ungrounded: ~88.5. AWS is operator-confirmed so 89.7 stands. All readings clear 85."
+  },
+
+  "formatting_gate": {
+    "script": "python3 scripts/validate_docx.py onboarding/mahmudul-khan/resume.optimized.docx",
+    "exit_code": 0,
+    "result": "PASS (clean)",
+    "errors": 0,
+    "warnings": 0,
+    "key_fields": {
+      "opened_ok": true,
+      "tables_found": 0,
+      "textboxes_found": 0,
+      "drawings_found": 0,
+      "contact_in_body": true,
+      "contact_in_header_footer": false,
+      "headers_found": ["Professional Summary", "Work Experience", "Skills", "Education", "Certifications"],
+      "nonstandard_headers": [],
+      "missing_required_headers": [],
+      "non_ats_fonts": [],
+      "date_formats_seen": {"MM/YYYY": 10, "Month YYYY": 0},
+      "mixed_date_formats": false
+    },
+    "note": "Live script output matches the changelog.preflight_validate_docx_output exactly; the optimizer self-check reconciles with reality. No CV- findings raised."
+  },
+
+  "md_docx_identity": {
+    "status": "identical",
+    "method": "Extracted all DOCX paragraphs (python-docx) and compared to resume.optimized.md section-by-section.",
+    "finding": "Every section, bullet, date, and skill line in the .docx matches the markdown character-for-character (contact, summary, 4 roles + 16 bullets, 7 skills lines, Education, Certifications). No content in the .docx that is absent from the .md and vice versa."
+  },
+
+  "closure_map": [
+    {"id": "F-01", "axis": "keyword_coverage", "severity": "high", "status": "closed", "evidence": "Standalone 'SQL (Structured Query Language)' now in Professional Summary and Skills>Languages. Operator-confirmed direct SQL. Reaudit scores SQL exact/full."},
+    {"id": "F-02", "axis": "keyword_coverage", "severity": "high", "status": "closed", "evidence": "'JavaScript (JS)' now in summary and Skills>Languages. Operator-confirmed vanilla JS/ES. Reaudit scores JavaScript exact/full."},
+    {"id": "F-03", "axis": "keyword_coverage", "severity": "high", "status": "closed", "evidence": "'Amazon Web Services (AWS)' now in summary ('cloud computing delivery on Amazon Web Services (AWS) and Microsoft Azure') and Skills>Cloud & DevOps. Operator-confirmed genuine hands-on AWS (candidate_answers). Placed in skills only, not bolted to an Azure bullet - honest placement. FF-01 CLEARED."},
+    {"id": "F-04", "axis": "keyword_coverage", "severity": "high", "status": "closed", "evidence": "'Data Structures & Algorithms' in Core Concepts and 'grounded in strong data structures and algorithms' in summary. Operator-confirmed comfortable stating DSA. FF-09 CLEARED."},
+    {"id": "F-05", "axis": "keyword_coverage", "severity": "medium", "status": "closed", "evidence": "All four half-credit synonyms upgraded to exact posting phrasing: standalone 'Git' (Skills); 'cloud computing' (summary + bullet); 'REST APIs (Representational State Transfer)' (summary + Core Concepts); 'cross-functional' (summary + lead bullet). Reaudit scores all four exact/full."},
+    {"id": "F-06", "axis": "keyword_coverage", "severity": "medium", "status": "closed", "evidence": "'Kubernetes (K8s)' (Cloud & DevOps, operator-confirmed beyond AKS), 'NoSQL (MongoDB, Redis)' (Databases), 'Problem-Solving' (Core Concepts + summary) added. Unverified Linux/C++/Go/C/Scala/GCP correctly NOT fabricated - they persist as market-recommended gaps (R-01/R-02), not evidence-backed defects."},
+    {"id": "F-07", "axis": "quantification", "severity": "high", "status": "closed", "evidence": "Senior role went from 0/6 to 3/6 quantified: 'team of 4 engineers and 2 business analysts', 'migrating 60,000 small businesses and 400,000+ users across millions of accounts', FDX APIs 'serving 400,000+ users'. All operator-confirmed REAL metrics. Residual 3 unquantified senior bullets tracked as R-03 (no defensible number exists; correctly not fabricated)."},
+    {"id": "F-08", "axis": "quantification", "severity": "medium", "status": "closed", "evidence": "WireMock suite now 'simulating 15-20 downstream dependencies'; intern bullet now 'Mentored 2 engineering interns'. Both operator-confirmed. Circuit-breaker / API-key / GHD bullets correctly left strong-verb-led but qualitative (DO-NOT-FABRICATE: no coverage%/recovery% invented)."},
+    {"id": "F-09", "axis": "seniority_alignment", "severity": "low", "status": "closed", "evidence": "'Expert in Java/Spring' softened to 'Strong in Java/Spring'; 'Senior Software Engineer' title retained (operator-confirmed, senior since ~07/2025). Axis stays aligned = 10. Residual base-vs-Senior title-noun nuance is informational (R-05), not a defect."},
+    {"id": "F-10", "axis": "ats_formatting_generic", "severity": "medium", "status": "closed", "evidence": "UB B.S. dated '01/2019 - 05/2022'; ML Specialization dated '12/2024'. Operator-supplied dates. Script confirms MM/YYYY:10, Month YYYY:0, mixed_date_formats:false. FF-07/FF-08 CLEARED."},
+    {"id": "F-11", "axis": "ats_formatting_generic", "severity": "medium", "status": "closed", "evidence": "All role-critical acronyms spelled out on first use: REST APIs (Representational State Transfer), SQL (Structured Query Language), JavaScript (JS), Continuous Integration/Continuous Delivery (CI/CD), Azure Kubernetes Service (AKS), Retrieval-Augmented Generation (RAG), Large Language Model (LLM), OAuth 2.0 (Open Authorization), Know Your Customer (KYC), Anti-Money Laundering (AML), single sign-on (SSO), regulatory technology (RegTech), Kubernetes (K8s). Reaudit generic = 15/15."},
+    {"id": "F-12", "axis": "ats_formatting_per_platform", "severity": "medium", "status": "closed", "evidence": "Delivered as clean single-column .docx (Calibri Normal). validate_docx.py opened_ok, tables/textboxes/drawings all 0. Strict-tier DOCX preference satisfied."},
+    {"id": "F-13", "axis": "ats_formatting_per_platform", "severity": "medium", "status": "closed", "evidence": "Every role now on a single inline bold line ('Senior Software Engineer, M&T Bank, Buffalo, NY - 07/2025 - Present'); no same-line left-title/right-date tab split. tables_found:0 removes Lever table-extraction risk and Workday tab-split merge risk."},
+    {"id": "F-14", "axis": "ats_formatting_per_platform", "severity": "low", "status": "resolved-by-policy", "evidence": "Per operator instruction, work-authorization line intentionally OMITTED from the resume. Candidate is US citizen/Green Card; application knockout answer 'no sponsorship required' stays consistent. Treated as resolved-by-policy, NOT open. (Reaudit R-06 confirms omission is normal, no point deduction.)"},
+    {"id": "F-15", "axis": "structure", "severity": "low", "status": "closed", "evidence": "Distinct 'Certifications' section created for the DeepLearning.AI/Stanford ML Specialization (dated 12/2024); 'Education' now holds only the formal UB degree. Reaudit structure = 10/10."},
+    {"id": "F-16", "axis": "best_practices", "severity": "low", "status": "closed", "evidence": "Current Senior role normalized to consistent present tense (Lead/Drive/Architect/Develop/Design/Secure); past roles remain past tense (Cut/Delivered/Engineered/Mentored/Migrated/etc.)."},
+    {"id": "F-17", "axis": "best_practices", "severity": "low", "status": "closed", "evidence": "Weak duty-list lead bullet rewritten to achievement-led, scope-first: 'Lead a team of 4 engineers and 2 business analysts... driving cross-functional issue resolution to deliver on schedule.'"},
+    {"id": "F-18", "axis": "best_practices", "severity": "low", "status": "closed", "evidence": "Double-period typo fixed: '...enabling them to ship critical banking modules.' (single period)."}
+  ],
+
+  "closure_summary": {"closed": 17, "resolved_by_policy": 1, "partially_closed": 0, "open": 0, "total": 18},
+
+  "new_findings_from_reaudit": [
+    {"id": "R-01", "maps_to": "F-06", "issue": "Missing nice-to-have Linux/Unix (6/13), Go (5/13), C++ (5/13), C (4/13).", "severity": "medium", "classification": "market-recommended, NOT evidence-backed; absent from original too. Correctly not fabricated. Add only if operator confirms.", "blocking": false},
+    {"id": "R-02", "maps_to": "F-06", "issue": "Missing emerging GCP (3/13), Scala (2/13), gRPC/OData (2/13), CUDA (1/13).", "severity": "low", "classification": "market-recommended, low weight (0.5 each). Do not fabricate.", "blocking": false},
+    {"id": "R-03", "maps_to": "F-07 / F-08", "issue": "6 of 16 bullets action-led but unquantified (RegTech RAG, Azure infra, OAuth SSO, circuit breaker, API-key, GHD intern module).", "severity": "medium", "classification": "Residual after quantification lift 4.69->9.38. Further gain requires operator-confirmed real numbers only (DO-NOT-FABRICATE list still in force).", "blocking": false},
+    {"id": "R-04", "maps_to": null, "issue": "Professional Summary is a dense ~6-line block with several inline acronym expansions, hurting six-second-skim readability (Ashby/Lever).", "severity": "low", "classification": "GENUINELY NEW (not in original audit). Cost one lesser best_practices deduction (9/10). Recruiter RS-9 concurs.", "blocking": false},
+    {"id": "R-05", "maps_to": "F-09", "issue": "Leads as 'Senior Software Engineer' vs a base 'Software Engineer' target; aligned per rubric (valid title_variant, evidenced) but strict exact-title platforms weight the level noun.", "severity": "low", "classification": "Informational; does not reduce seniority axis (10/10).", "blocking": false},
+    {"id": "R-06", "maps_to": "F-14", "issue": "Work-authorization/knockout not stated on resume.", "severity": "low", "classification": "Normal to omit; resolved-by-policy. Keep application answers consistent.", "blocking": false}
+  ],
+  "new_findings_severity_counts": {"high": 0, "medium": 2, "low": 4},
+
+  "fabrication_adjudication": {
+    "method": "Each reaudit fabrication_flag (all bucketed 'not-verifiable-against-original' by the BLIND reauditor) adjudicated against candidate_answers.json (operator ground truth the lenses could not see) AND the original resume.",
+    "flags": [
+      {"id": "FF-01", "severity_as_flagged": "high", "claim": "Amazon Web Services (AWS) in summary + skills.", "verdict": "CLEARED", "basis": "candidate_answers.confirmed_truthful_keywords: 'AWS - Operator confirmed genuine hands-on AWS experience (in addition to Azure). Safe to surface.' Placed in skills only, not falsely bolted to an Azure bullet."},
+      {"id": "FF-02", "severity_as_flagged": "high", "claim": "Migrating 60,000 small businesses and 400,000+ users across millions of accounts to Q2.", "verdict": "CLEARED", "basis": "candidate_answers.confirmed_metrics_REAL_use_these.q2_platform_migration: small_businesses 60000, users '400,000+', accounts 'millions'. Exact operator-confirmed figures."},
+      {"id": "FF-03", "severity_as_flagged": "medium", "claim": "FDX APIs '...multiple third-party aggregators serving 400,000+ users.'", "verdict": "CLEARED", "basis": "400,000+ users is the operator-confirmed real platform scale; candidate_answers explicitly permits citing it 'if the API genuinely serves it.' Aggregator count kept as 'multiple' (operator: 'Many' / do NOT invent a count) - DO-NOT-FABRICATE respected."},
+      {"id": "FF-04", "severity_as_flagged": "medium", "claim": "Lead a team of 4 engineers and 2 business analysts.", "verdict": "CLEARED", "basis": "candidate_answers.team_leadership: engineers_led 4, business_analysts_led 2. Exact operator-confirmed."},
+      {"id": "FF-05", "severity_as_flagged": "medium", "claim": "WireMock suite simulating 15-20 downstream dependencies.", "verdict": "CLEARED", "basis": "candidate_answers.wiremock_downstream_dependencies_simulated: '15-20'. Exact operator-confirmed."},
+      {"id": "FF-06", "severity_as_flagged": "low", "claim": "Mentored 2 engineering interns.", "verdict": "CLEARED", "basis": "candidate_answers.interns_mentored: 2. Original said plural 'interns' (>=2), consistent."},
+      {"id": "FF-07", "severity_as_flagged": "low", "claim": "UB B.S. 01/2019 - 05/2022.", "verdict": "CLEARED", "basis": "candidate_answers.dates.ub_bs: start 01/2019, end 05/2022, status completed. Exact operator-confirmed."},
+      {"id": "FF-08", "severity_as_flagged": "low", "claim": "ML Specialization 12/2024.", "verdict": "CLEARED", "basis": "candidate_answers.dates.ml_specialization: completed 12/2024. Exact operator-confirmed."},
+      {"id": "FF-09", "severity_as_flagged": "low", "claim": "'strong data structures and algorithms' / DSA competency.", "verdict": "CLEARED", "basis": "candidate_answers.confirmed_truthful_keywords: 'DSA - Operator confirmed comfortable stating DSA as a competency. Safe to surface.'"}
+    ],
+    "result": {"cleared": 9, "blocking": 0, "contradicts_original": 0},
+    "silent_change_scan": "No unlogged content changes. Every content delta between original and optimized maps to a changelog entry (F-01..F-18) or is a keyword/tense refinement of an existing grounded fact. No new technology, employer, title, degree, or date appears that is neither in the original nor operator-confirmed. Zero fabrication vectors."
+  },
+
+  "crumble_risk_assessment": {
+    "hm_counts": {"high": 3, "medium": 4, "low": 1},
+    "adjudication_principle": "Crumble-risk is BLOCKING only where a claim is an unsupported assertion (fabrication vs ground truth). Where the underlying fact is operator-confirmed-real OR is the candidate's own claim carried verbatim from the original resume (ground truth), a crumble-risk is at most a truth-preserving framing/defensibility refinement - rework-recommended or acceptable, never blocking.",
+    "items": [
+      {"id": "HM-2 / RS(borrowed-scale)", "claim": "Q2 migration 60,000 businesses / 400,000+ users / millions of accounts framed as individual impact.", "hm_risk": "high", "decision": "REWORK-RECOMMENDED, NOT BLOCKING", "why": "The numbers are REAL and operator-confirmed (FF-02) and the candidate genuinely leads this initiative (4 eng + 2 BAs). The operator's own phrasing hint sanctions attaching this scale to the candidate ('Led/drove Q2 platform migration serving 60,000...'). Program-scale-under-a-lead is a legitimate, common framing; softening the verb from 'migrating' to 'serving/within a program serving' would sharpen personal-vs-program attribution but is a polish, not a fabrication or rubric failure."},
+      {"id": "HM-3", "claim": "'Architect and scale FDX APIs... serving 400,000+ users' - 'architect' verb + 400k figure reuse.", "hm_risk": "high", "decision": "REWORK-RECOMMENDED, NOT BLOCKING", "why": "'Architected and scaled FDX APIs' is the candidate's OWN wording carried from the original resume (ground truth) and the Senior title is operator-confirmed. 400k is real. Right-sizing to 'designed and built' and not reusing 400k across two bullets would improve interview-defensibility, but nothing here is unsupported."},
+      {"id": "HM-1 / RS-4 / RS-10", "claim": "RegTech RAG pipeline + agentic workflow parsing KYC/AML/Basel III - no metrics, prod-vs-POC unclear.", "hm_risk": "high", "decision": "ACCEPTABLE (rework-optional), NOT BLOCKING", "why": "This bullet is carried essentially verbatim from the ORIGINAL resume - it is the candidate's own pre-existing claim (ground truth), not an optimizer addition; the blind reauditor did NOT raise it as a fabrication flag. Concern is interview defensibility (prototype vs production), a coaching matter. Optional truth-preserving fix: state prototype-vs-production honestly and add one real outcome ONLY if the candidate can supply it."},
+      {"id": "HM-5", "claim": "'Lead a team of 4 engineers and 2 business analysts' - technical lead vs people-management ambiguity.", "hm_risk": "medium", "decision": "REWORK-RECOMMENDED, NOT BLOCKING", "why": "Headcount operator-confirmed (FF-04). Clarifying 'technical/delivery lead' avoids implying formal people-management (which the profile reserves for Lead level). Framing polish, not fabrication."},
+      {"id": "HM-4", "claim": "'Cut latency by 30%' - no baseline/percentile/load.", "hm_risk": "medium", "decision": "ACCEPTABLE, NOT BLOCKING", "why": "Carried from original resume (candidate's own metric). Adding measurement frame is optional polish; the mechanism (WebFlux .zip parallelization) is technically coherent."},
+      {"id": "HM-6", "claim": "'20+ APIs across 12 microservices / led Java 8->21' - personal vs team ownership; throughput unquantified.", "hm_risk": "medium", "decision": "ACCEPTABLE, NOT BLOCKING", "why": "Carried from original. No fabricated throughput number was added (DO-NOT-FABRICATE respected)."},
+      {"id": "HM-7", "claim": "'zero production incidents at cutover'.", "hm_risk": "low", "decision": "ACCEPTABLE, NOT BLOCKING", "why": "Carried from original; qualify-with-proof-frame is optional polish."},
+      {"id": "RS-1 / RS-6 (lens interplay)", "claim": "Python (#1 must-have, 10/13) and AWS foregrounded in summary/skills but no bullet demonstrates production Python or AWS.", "hm_risk": "recruiter-high", "decision": "REWORK-RECOMMENDED (placement), NOT BLOCKING", "why": "Classic lens interplay: reaudit says keyword coverage is strong (both terms present/scored) while the recruiter says the depth is invisible in the bullets. Both are true. Python is genuinely in the candidate's toolkit (original skills) and AWS is operator-confirmed - so this is a PLACEMENT/evidence-depth issue, not fabrication. Truth-preserving fix: surface a Python or AWS bullet if one honestly exists, or accept skills-level listing. Recruiter still returns SHORTLIST, so it does not block the screen."}
+    ],
+    "blocking_crumble_risk_count": 0,
+    "conclusion": "Zero blocking crumble-risk. All HM high/medium items are either (a) operator-confirmed real metrics with an attribution/verb-framing refinement opportunity, or (b) the candidate's own original claims carried as ground truth. None is an unsupported assertion."
+  },
+
+  "contradictions": [
+    {"id": "QA-1", "issue": "audit.json before-score keyword_coverage used total_possible_weight = 49 (14 must-haves x2 = 28), omitting the 'Communication' must-have (weight 2). The frozen rubric has 15 must-haves = 30, so the correct denominator is 51 (matching the reaudit). This slightly INFLATED the reported before keyword axis (16.07 vs correct 15.44) and thus the before total (65.26 vs 64.63).", "severity": "low", "status": "RESOLVED", "resolution": "Reconciled before-score recomputed on denominator 51 = 64.63. Does not affect the verdict (before is well below 85 either way; after 89.7 clears it). Reconciling the before to the same denominator as the after makes the delta honest (+25.07)."}
+  ],
+  "cross_artifact_consistency": {
+    "md_vs_docx": "identical (verified paragraph-by-paragraph)",
+    "changelog_vs_reality": "every logged change present in resume.optimized.md and .docx; no silent unlogged change",
+    "employers_titles_dates_original_vs_optimized": "consistent - M&T Bank (3 roles) + GHD Group intern; Senior SWE / SWE / Associate SWE / Automation Engineer Intern; dates July 2025-Present / 2024-2025 / 2022-2024 / May-Aug 2021 preserved and reformatted to MM/YYYY (logged F-10/F-13); UB B.S. CS&E and ML Specialization unchanged as facts, only dated. No fact drift.",
+    "preflight_vs_live_script": "changelog.preflight_validate_docx_output matches the live validate_docx.py run exactly (0 errors, 0 warnings)"
+  },
+
+  "lens_summary": {
+    "independent_reaudit": {"after_score": 89.7, "after_score_reconciled": 89.7, "one_line": "89.7/100, above threshold; all 15 must-haves matched, quantification 9.38/15, all 8 platforms pass; 0 findings contradict original, 9 additions flagged for final-qa to adjudicate (all cleared)."},
+    "recruiter": {"verdict": "shortlist", "one_line": "SHORTLIST (not reject) - clears the SWE bar on skim and depth; top flag is Python/AWS depth not shown in bullets (placement, non-blocking)."},
+    "hiring_manager": {"would_interview": true, "one_line": "Would interview; strong verifiable IC core, will probe the operator-confirmed senior-scale numbers and 'architect' verb on the call - framing refinements, not fabrications."},
+    "compliance_script": {"errors": 0, "warnings": 0, "result": "clean"}
+  },
+
+  "verdict_criteria_check": {
+    "score_after_reconciled_ge_threshold": {"pass": true, "detail": "89.7 >= 85"},
+    "zero_open_critical_or_high_findings": {"pass": true, "detail": "18/18 original findings closed (F-14 resolved-by-policy); 0 CV- findings; new IR- findings are 0 high / 2 medium / 4 low"},
+    "zero_fabrication_flags": {"pass": true, "detail": "9/9 fabrication flags CLEARED against candidate_answers.json; 0 blocking"},
+    "recruiter_not_reject": {"pass": true, "detail": "recruiter verdict = shortlist"},
+    "zero_unresolved_crumble_risk": {"pass": true, "detail": "0 blocking crumble-risk; all adjudicated as operator-confirmed-real or candidate's-own-original-claim"},
+    "zero_unresolved_qa_contradictions": {"pass": true, "detail": "QA-1 resolved by reconciliation; no deliverable-affecting contradiction"}
+  },
+
+  "rework_packet": null,
+
+  "advisory_non_blocking_refinements": [
+    {"source_id": "HM-2/HM-3", "maps_to": "F-07", "item": "Distinguish personal contribution from program scale on the two 400,000+-user senior bullets; stop reusing the 400k figure across both lines; consider 'within a program serving...' framing.", "severity": "recommended", "note": "Truth-preserving; numbers stay real."},
+    {"source_id": "RS-6", "maps_to": null, "item": "Reconcile summary's Python/AWS emphasis with the Java/Azure bullets - surface a Python/AWS bullet if one honestly exists, or reorder so the demonstrated stack leads.", "severity": "recommended", "note": "Placement, not fabrication."},
+    {"source_id": "HM-1", "maps_to": null, "item": "State RegTech RAG scope honestly (prototype vs production) and add one real outcome only if the candidate can supply it.", "severity": "optional", "note": "Candidate's own original claim; interview-defensibility."},
+    {"source_id": "R-04/RS-9", "maps_to": null, "item": "Tighten the dense ~6-line summary and trim inline acronym stacking for the six-second skim.", "severity": "optional", "note": "Would recover the single lesser best_practices deduction."},
+    {"source_id": "HM-5", "maps_to": null, "item": "Clarify 'technical/delivery lead' vs people-management on the team-lead bullet.", "severity": "optional", "note": "Avoids Lead-level implication."}
+  ],
+
+  "rerun_lenses": [],
+  "rerun_lenses_note": "PASS on cycle 1 - no new resume version is produced, so no re-run is required. (Independent-reauditor + compliance script would re-run only if a rework version were generated.) The advisory refinements above are optional polish the operator may apply in a future voluntary cycle; none is required for release.",
+
+  "reconciliation_notes": [
+    "Before-score reconciled from the reported 65.26 to 64.63: the audit's keyword_coverage denominator was 49 (it omitted the 'Communication' must-have, weight 2). The frozen rubric has 15 must-haves = 30 weight, so the correct denominator is 51 (matching the reaudit). Using 51 for BOTH scores makes the delta honest: 64.63 -> 89.70 = +25.07.",
+    "After-score 89.7 independently reconciles axis-by-axis (26.32 + 9.38 + 10 + 15 + 10 + 10 + 9). Stress-tested: even if the CS degree is graded synonym/half (~89.1) or AWS were removed (~88.5), it clears 85; AWS is operator-confirmed so 89.7 stands.",
+    "All 9 fabrication flags trace to operator-confirmed facts in candidate_answers.json (AWS, SQL, JS, DSA, K8s; 60k/400k+/millions; 4 eng + 2 BAs; 2 interns; 15-20 WireMock deps; UB 01/2019-05/2022; ML 12/2024; Senior title). Zero contradict the original resume. Nothing was fabricated.",
+    "The DO-NOT-FABRICATE guardrail held: no throughput, latency %, uptime %, cost-savings %, coverage %, recovery-time %, or specific aggregator count was invented; aggregators are 'multiple' and only real scope numbers were attached to bullets.",
+    "F-14 (work authorization) is resolved-by-policy per operator instruction (US citizen/GC, omit from resume, knockout answer 'no sponsorship required') - not counted as open.",
+    "The hiring-manager's high crumble-risk items are real (operator-confirmed metrics) or the candidate's own original claims; they are truth-preserving framing/defensibility refinements for a future voluntary polish, explicitly NOT blocking. The candidate should be prepared to speak to personal-vs-program contribution, the 'architect' verb, and RAG prod-vs-POC on a screen."
+  ],
+
+  "summary": "PASS. The optimized resume scores a reconciled 89.7/100 (>= 85 threshold), up from a reconciled 64.63 (reported 65.26; corrected for the audit's keyword denominator error of 49 vs the frozen rubric's 51), an honest delta of +25.07. The deterministic DOCX compliance gate is clean (0 errors, 0 warnings) and the .docx is character-identical to the markdown. All 18 original findings are closed (F-14 resolved-by-policy); no CV- findings; new reaudit findings are all medium/low (0 high). All 9 fabrication flags CLEAR against operator ground truth (candidate_answers.json) - zero blocking, zero contradict the original, no silent/unlogged changes. Recruiter = shortlist, HM would_interview = true. The three high crumble-risk claims are operator-confirmed-real metrics or the candidate's own original wording with an attribution/verb-framing refinement opportunity - truth-preserving and non-blocking. Optional polish (personal-vs-program attribution, Python/AWS bullet placement, RAG scope, summary density) is captured as advisory only. No rework required; no lenses to re-run."
+}
